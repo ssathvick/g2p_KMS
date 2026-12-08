@@ -1,0 +1,4359 @@
+{
+  "scenarios": {
+    "context-register-overview": [
+      {
+        "service": "register",
+        "screen_key": "/en",
+        "route": null,
+        "role_key": "admin",
+        "state_keys": {}
+      }
+    ],
+    "context-register-capture-dashboard": [
+      {
+        "service": "register",
+        "screen_key": "/en",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {}
+      }
+    ],
+    "context-register-officer-dashboard": [
+      {
+        "service": "register",
+        "screen_key": "/en",
+        "route": null,
+        "role_key": "officer",
+        "state_keys": {}
+      },
+      {
+        "service": "register",
+        "screen_key": "/en",
+        "route": null,
+        "role_key": "officer",
+        "state_keys": {
+          "section": "Register your household"
+        }
+      }
+    ],
+    "context-register-review-dashboard": [
+      {
+        "service": "register",
+        "screen_key": "/en",
+        "route": null,
+        "role_key": "level2",
+        "state_keys": {}
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/",
+        "route": null,
+        "role_key": "admin",
+        "state_keys": {
+          "section": "My tasks"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en",
+        "route": null,
+        "role_key": "level1",
+        "state_keys": {
+          "section": "Register your household"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en",
+        "route": null,
+        "role_key": "level2",
+        "state_keys": {
+          "section": "Register your household"
+        }
+      }
+    ],
+    "context-register-households": [
+      {
+        "service": "register",
+        "screen_key": "/en/register/household",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-individuals": [
+      {
+        "service": "register",
+        "screen_key": "/en/register/individual",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-household-detail": [
+      {
+        "service": "register",
+        "screen_key": "/en/register/household/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-individual-detail": [
+      {
+        "service": "register",
+        "screen_key": "/en/register/individual/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-history": [
+      {
+        "service": "register",
+        "screen_key": "/en/register/individual/example/version-history",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/register/household/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "section": "Record version history"
+        }
+      }
+    ],
+    "context-register-change-create": [
+      {
+        "service": "register",
+        "screen_key": "/en/register/individual/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "recordEditor": true
+        }
+      }
+    ],
+    "context-register-submission-queues": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/",
+        "route": null,
+        "role_key": "all",
+        "state_keys": {
+          "section": "Form submissions"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "section": "Form submissions"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/",
+        "route": null,
+        "role_key": "level1",
+        "state_keys": {
+          "section": "Form submissions"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/",
+        "route": null,
+        "role_key": "level2",
+        "state_keys": {
+          "section": "Form submissions"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/",
+        "route": null,
+        "role_key": "officer",
+        "state_keys": {
+          "section": "Form submissions"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/",
+        "route": null,
+        "role_key": "admin",
+        "state_keys": {
+          "section": "Form submissions"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/",
+        "route": null,
+        "role_key": "admin",
+        "state_keys": {
+          "section": "Form submissions"
+        }
+      }
+    ],
+    "context-register-intake": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "field": "Accuracy confirmation"
+        }
+      }
+    ],
+    "context-register-individual-intake": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/individual/new/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-location": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "section": "Household location",
+          "field": "Location accuracy (metres)"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "section": "Nigeria administrative location",
+          "sectionId": "hh_survey_consent"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/submission/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "intakeEditor": true,
+          "returnedIntake": true,
+          "field": "Location source"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "State / FCT"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Local government area"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Ward"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Latitude"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Device capture time (UTC)"
+        }
+      }
+    ],
+    "context-register-gps-accuracy": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "section": "Household location",
+          "field": "Location accuracy (metres)"
+        }
+      }
+    ],
+    "context-register-consent": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "section": "Survey Consent & Enumeration",
+          "field": "Consent to share data"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Enumeration area"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Survey sponsor"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Respondent name"
+        }
+      }
+    ],
+    "context-register-consent-answer": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "section": "Survey Consent & Enumeration",
+          "field": "Consent to share data"
+        }
+      }
+    ],
+    "context-register-members": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "section": "Household Member Details"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "field": "Relationship to household head",
+          "dialog": "Add Household Member"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Date of birth"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "NIN tracking number"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Bank verification number (11 digits)"
+        }
+      }
+    ],
+    "context-register-vulnerability": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "section": "Health Insurance Coverage"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Health insurance status"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Chronic illness"
+        }
+      }
+    ],
+    "context-register-income": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "section": "Household income and coping"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Monthly household income"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Main source of household income"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Major shocks experienced"
+        }
+      }
+    ],
+    "context-register-assets": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "section": "Crops Grown"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Asset type"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Crops grown"
+        }
+      }
+    ],
+    "context-register-conditions": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "section": "Household Living & Dwelling Characteristics"
+        }
+      }
+    ],
+    "context-register-draft": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/submission/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "intakeEditor": true
+        }
+      }
+    ],
+    "context-register-returned-intake": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/submission/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "intakeEditor": true,
+          "returnedIntake": true
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/submission/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "intakeEditor": true,
+          "returnedIntake": true,
+          "intakeSection": true,
+          "section": "Review feedback"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/submission/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "intakeEditor": true,
+          "returnedIntake": true
+        }
+      }
+    ],
+    "context-register-location-source": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/submission/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "intakeEditor": true,
+          "returnedIntake": true,
+          "field": "Location source"
+        }
+      }
+    ],
+    "context-register-member-relationship": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "field": "Relationship to household head",
+          "dialog": "Add Household Member"
+        }
+      }
+    ],
+    "context-register-submission-detail": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/submission/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/submission/example",
+        "route": null,
+        "role_key": "level1",
+        "state_keys": {
+          "canReview": false
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/submission/example",
+        "route": null,
+        "role_key": "level2",
+        "state_keys": {
+          "canReview": false
+        }
+      }
+    ],
+    "context-register-intake-queue": [
+      {
+        "service": "register",
+        "screen_key": "/en/tasks/intake-form",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/tasks/intake-form",
+        "route": null,
+        "role_key": "level1",
+        "state_keys": {
+          "assignedIntakeTask": false
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/tasks/intake-form",
+        "route": null,
+        "role_key": "level2",
+        "state_keys": {
+          "assignedIntakeTask": false
+        }
+      }
+    ],
+    "context-register-review-l1": [
+      {
+        "service": "register",
+        "screen_key": "/en/tasks/intake-form",
+        "route": null,
+        "role_key": "level1",
+        "state_keys": {
+          "assignedIntakeTask": true
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/submission/example",
+        "route": null,
+        "role_key": "level1",
+        "state_keys": {
+          "canReview": true
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/tasks/intake-form/household/example",
+        "route": null,
+        "role_key": "level1",
+        "state_keys": {
+          "canReview": true,
+          "field": "Message"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/tasks/intake-form/household/example",
+        "route": null,
+        "role_key": "level1",
+        "state_keys": {
+          "section": "Review decision",
+          "duplicateView": "duplicates-intake",
+          "canReview": true,
+          "field": "Message"
+        }
+      }
+    ],
+    "context-register-review-l2": [
+      {
+        "service": "register",
+        "screen_key": "/en/tasks/intake-form",
+        "route": null,
+        "role_key": "level2",
+        "state_keys": {
+          "assignedIntakeTask": true
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/submission/example",
+        "route": null,
+        "role_key": "level2",
+        "state_keys": {
+          "canReview": true
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/tasks/intake-form/household/example",
+        "route": null,
+        "role_key": "level2",
+        "state_keys": {
+          "canReview": true
+        }
+      }
+    ],
+    "context-register-decision-note": [
+      {
+        "service": "register",
+        "screen_key": "/en/tasks/intake-form/household/example",
+        "route": null,
+        "role_key": "level1",
+        "state_keys": {
+          "canReview": true,
+          "field": "Message"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/tasks/intake-form/household/example",
+        "route": null,
+        "role_key": "level1",
+        "state_keys": {
+          "section": "Review decision",
+          "duplicateView": "duplicates-intake",
+          "canReview": true,
+          "field": "Message"
+        }
+      }
+    ],
+    "context-register-review-intake": [
+      {
+        "service": "register",
+        "screen_key": "/en/tasks/intake-form/household/example",
+        "route": null,
+        "role_key": "level2",
+        "state_keys": {
+          "canReview": false
+        }
+      }
+    ],
+    "context-register-duplicates": [
+      {
+        "service": "register",
+        "screen_key": "/en/tasks/intake-form/household/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "section": "Potential duplicates"
+        }
+      }
+    ],
+    "context-register-duplicates-intake": [
+      {
+        "service": "register",
+        "screen_key": "/en/tasks/intake-form/household/example",
+        "route": null,
+        "role_key": "level1",
+        "state_keys": {
+          "duplicateView": "duplicates-intake",
+          "canReview": true
+        }
+      }
+    ],
+    "context-register-duplicates-register": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/submission/example",
+        "route": null,
+        "role_key": "admin",
+        "state_keys": {
+          "duplicateView": "duplicates-register"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/tasks/intake-form/household/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "duplicateView": "duplicates-register",
+          "section": "Match #1"
+        }
+      }
+    ],
+    "context-register-change-task-queue": [
+      {
+        "service": "register",
+        "screen_key": "/en/tasks/change-request",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-change-detail": [
+      {
+        "service": "register",
+        "screen_key": "/en/tasks/change-request/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/incoming-messages/change-request/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/register/household/example/change-request/change",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/change-request/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-change-queue": [
+      {
+        "service": "register",
+        "screen_key": "/en/change-request",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/",
+        "route": null,
+        "role_key": "admin",
+        "state_keys": {
+          "section": "Change requests"
+        }
+      }
+    ],
+    "context-register-staff": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/registry/users",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-policy-create": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/data-policies/new",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-ingest-patterns": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/ingest-configurations/semantic-patterns",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-offline": [
+      {
+        "service": "register",
+        "screen_key": "/en/offline",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-incoming": [
+      {
+        "service": "register",
+        "screen_key": "/en/incoming-messages",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-outgoing": [
+      {
+        "service": "register",
+        "screen_key": "/en/outgoing-messages",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-approval-policies": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/awe-policy-config",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-data-models": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/data-models",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-data-policies": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/data-policies",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-form-definitions": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/intake-forms",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-form-tabs": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/intake-forms/form",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-form-sections": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/intake-forms/form/tabs/tab",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-register-definitions": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/registers",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-register-structure": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/registers/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-register-section": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/registers/example/sections/section",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-register-tab": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/registers/example/tabs/tab",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-register-score": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/registers/example/scores/score",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-registry-details": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/registry/details",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-registry-languages": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/registry/languages",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-registry-themes": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/registry/themes",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-theme-create": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/registry/themes/create",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-ingest-templates": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/ingest-configurations/templates",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-ingest-paths": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/ingest-configurations/key-paths",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-ingest-subscriptions": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/ingest-configurations/manage-subscription",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-outgoing-templates": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/outgest-configurations/templates",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-outgoing-topics": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/outgest-configurations/topics",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-record-change-list": [
+      {
+        "service": "register",
+        "screen_key": "/en/register/household/example/change-request",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/register/household/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "section": "Change requests"
+        }
+      }
+    ],
+    "context-register-state-missing": [
+      {
+        "service": "register",
+        "screen_key": "/en/myprofile",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/register/household/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "registryPageState": "Page not found",
+          "recordEditor": true
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/register/household-list",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "registryPageState": "Page not found"
+        }
+      }
+    ],
+    "context-register-registration-start": [
+      {
+        "service": "register",
+        "screen_key": "/en/",
+        "route": null,
+        "role_key": "admin",
+        "state_keys": {
+          "section": "Register your household"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "section": "Register your household"
+        }
+      }
+    ],
+    "context-register-published-registers": [
+      {
+        "service": "register",
+        "screen_key": "/en/",
+        "route": null,
+        "role_key": "admin",
+        "state_keys": {
+          "section": "Master Registry"
+        }
+      }
+    ],
+    "context-register-journey": [
+      {
+        "service": "register",
+        "screen_key": "/en/",
+        "route": null,
+        "role_key": "admin",
+        "state_keys": {
+          "section": "From capture to master record"
+        }
+      }
+    ],
+    "context-register-offline-device": [
+      {
+        "service": "register",
+        "screen_key": "/en/offline",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "section": "Prepare your device"
+        }
+      }
+    ],
+    "context-register-offline-delivery": [
+      {
+        "service": "register",
+        "screen_key": "/en/offline",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "section": "Reconnect and confirm delivery"
+        }
+      }
+    ],
+    "context-register-staff-onboarding": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/registry/users",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "section": "Onboard a staff member"
+        }
+      }
+    ],
+    "context-register-staff-responsibilities": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/registry/users",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "section": "Independent responsibilities"
+        }
+      }
+    ],
+    "context-register-policy-filters": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/data-policies/new",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "section": "Filter rules"
+        }
+      }
+    ],
+    "context-register-configuration-navigation": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/data-policies",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "configurationNav": true
+        }
+      }
+    ],
+    "context-register-state-restricted": [
+      {
+        "service": "register",
+        "screen_key": "/en/register/household/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "registryPageState": "Access restricted",
+          "recordEditor": true
+        }
+      }
+    ],
+    "context-register-state-error": [
+      {
+        "service": "register",
+        "screen_key": "/en/register/household/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "registryPageState": "We could not load this page",
+          "recordEditor": true
+        }
+      }
+    ],
+    "context-imports-operator": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {}
+      }
+    ],
+    "context-imports-approver": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "level1",
+        "state_keys": {}
+      }
+    ],
+    "context-imports-admin": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "admin",
+        "state_keys": {}
+      }
+    ],
+    "context-imports-denied": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "level2",
+        "state_keys": {
+          "denied": true
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "level2",
+        "state_keys": {
+          "denied": true,
+          "batch": true,
+          "importStatus": "Partially ingested",
+          "section": "Registry receipt"
+        }
+      }
+    ],
+    "context-imports-source": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "admin",
+        "state_keys": {
+          "tab": "Sources and mappings"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "tab": "Sources and mappings",
+          "field": "Spreadsheet column"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "tab": "Sources and mappings",
+          "field": "Field for duplicate checks"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "tab": "Sources and mappings",
+          "field": "Source name"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "tab": "Sources and mappings",
+          "field": "Destination register"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "tab": "Sources and mappings",
+          "field": "How to receive records"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "tab": "Sources and mappings",
+          "field": "Available for new imports"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "tab": "Sources and mappings",
+          "field": "Transform"
+        }
+      }
+    ],
+    "context-imports-transfers": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "admin",
+        "state_keys": {
+          "section": "Transfer history"
+        }
+      }
+    ],
+    "context-imports-access": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "admin",
+        "state_keys": {
+          "tab": "Access"
+        }
+      }
+    ],
+    "context-imports-start": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "tab": "New import",
+          "field": "Data source"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "tab": "New import",
+          "field": "Choose a beneficiary data file"
+        }
+      }
+    ],
+    "context-imports-source-choice": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "tab": "New import",
+          "field": "Data source"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "tab": "New import",
+          "importConnected": true,
+          "field": "Data source"
+        }
+      }
+    ],
+    "context-imports-fetch": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "tab": "New import",
+          "importConnected": true,
+          "field": "Data source"
+        }
+      }
+    ],
+    "context-imports-fetch-error": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "tab": "New import",
+          "importConnected": true,
+          "importFetchError": true
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Ingested by Registry",
+          "importFetchError": true
+        }
+      }
+    ],
+    "context-imports-choose-fetch": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "tab": "New import",
+          "importConnected": true,
+          "importChooseFetch": true
+        }
+      }
+    ],
+    "context-imports-expected-columns": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "tab": "New import",
+          "importConnected": true,
+          "section": "Expected columns"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "tab": "New import",
+          "section": "Expected columns"
+        }
+      }
+    ],
+    "context-imports-prepare": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "tab": "New import",
+          "batch": true,
+          "importStatus": "Draft",
+          "importConnected": true
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Draft"
+        }
+      }
+    ],
+    "context-imports-shared-fetch": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Draft",
+          "importSharedFetch": true
+        }
+      }
+    ],
+    "context-imports-receipt": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Ingested by Registry",
+          "importSharedFetch": true
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Ingested by Registry"
+        }
+      }
+    ],
+    "context-imports-receipt-after-job-failure": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Ingested by Registry",
+          "importReceivedWithError": true
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "admin",
+        "state_keys": {
+          "batch": true,
+          "section": "Registry receipt",
+          "importStatus": "Ingested by Registry",
+          "importReceivedWithError": true,
+          "importFetchError": true
+        }
+      }
+    ],
+    "context-imports-receipt-log-missing": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Ingested by Registry",
+          "importSavedWithoutLog": true,
+          "importReceivedWithError": true
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "admin",
+        "state_keys": {
+          "batch": true,
+          "section": "Registry receipt",
+          "importStatus": "Partially ingested",
+          "importSavedWithoutLog": true
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "batch": true,
+          "section": "Registry receipt",
+          "importStatus": "Ingested by Registry",
+          "importSavedWithoutLog": true,
+          "importReceiptLogRestored": true
+        }
+      }
+    ],
+    "context-imports-receipt-log-restored": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "admin",
+        "state_keys": {
+          "batch": true,
+          "section": "Registry receipt",
+          "importStatus": "Ingested by Registry",
+          "importReceiptLogRestored": true
+        }
+      }
+    ],
+    "context-imports-failed": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "level1",
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Ingestion needs attention"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Ingestion needs attention"
+        }
+      }
+    ],
+    "context-imports-review": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "return": true,
+          "field": "Reason for returning this batch"
+        }
+      }
+    ],
+    "context-imports-return-note": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "return": true,
+          "field": "Reason for returning this batch"
+        }
+      }
+    ],
+    "context-imports-awaiting-review": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Awaiting approval"
+        }
+      }
+    ],
+    "context-imports-returned-read": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Returned for correction"
+        }
+      }
+    ],
+    "context-imports-approved-read": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Approved"
+        }
+      }
+    ],
+    "context-imports-retry-read": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Ready to retry"
+        }
+      }
+    ],
+    "context-imports-submitting": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Submitting to Registry"
+        }
+      }
+    ],
+    "context-imports-unconfirmed": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Submission unconfirmed"
+        }
+      }
+    ],
+    "context-imports-queued": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Queued at Registry"
+        }
+      }
+    ],
+    "context-imports-partial": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Partially ingested"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Partially ingested",
+          "section": "Registry receipt"
+        }
+      }
+    ],
+    "context-imports-ready": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Approved",
+          "transfer": true
+        }
+      }
+    ],
+    "context-imports-transfer-conflict": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Approved",
+          "transfer": true,
+          "importTransferConflict": true
+        }
+      }
+    ],
+    "context-imports-retry": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Ready to retry",
+          "retry": true
+        }
+      }
+    ],
+    "context-imports-correct": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Returned for correction",
+          "correct": true
+        }
+      }
+    ],
+    "context-imports-partial-field": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Partially ingested"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Partially ingested",
+          "section": "Registry receipt",
+          "importFetchError": true
+        }
+      }
+    ],
+    "context-imports-partial-review": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "level1",
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Partially ingested"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "level1",
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Partially ingested",
+          "section": "Registry receipt",
+          "importFetchError": true
+        }
+      }
+    ],
+    "context-imports-partial-admin": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "admin",
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Partially ingested"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "admin",
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Partially ingested",
+          "section": "Registry receipt",
+          "importFetchError": true
+        }
+      }
+    ],
+    "context-imports-duplicate-receipt": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "all",
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Awaiting approval",
+          "section": "Review decision",
+          "importRowConflict": true
+        }
+      }
+    ],
+    "context-imports-duplicate-receipt-field": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Awaiting approval",
+          "section": "Review decision",
+          "importRowConflict": true
+        }
+      }
+    ],
+    "context-imports-duplicate-receipt-review": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "level1",
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Awaiting approval",
+          "section": "Review decision",
+          "importRowConflict": true
+        }
+      }
+    ],
+    "context-imports-duplicate-receipt-admin": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "admin",
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Awaiting approval",
+          "section": "Review decision",
+          "importRowConflict": true
+        }
+      }
+    ],
+    "context-imports-activity": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": "admin",
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Approved",
+          "section": "Activity",
+          "importRowConflict": true
+        }
+      }
+    ],
+    "context-imports-reconcile": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Partially ingested",
+          "section": "Reconcile records",
+          "field": "Issues and exclusions only"
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "section": "Reconcile records",
+          "field": "Exclude this row from the transfer"
+        }
+      }
+    ],
+    "context-imports-issues-filter": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "importStatus": "Partially ingested",
+          "section": "Reconcile records",
+          "field": "Issues and exclusions only"
+        }
+      }
+    ],
+    "context-imports-mapping-columns": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "tab": "Sources and mappings",
+          "field": "Spreadsheet column"
+        }
+      }
+    ],
+    "context-imports-mapping-duplicate-key": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "tab": "Sources and mappings",
+          "field": "Field for duplicate checks"
+        }
+      }
+    ],
+    "context-imports-test-mapping": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "tab": "Sources and mappings",
+          "section": "Test mapping with sample values"
+        }
+      }
+    ],
+    "context-imports-exclude-row": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "section": "Reconcile records",
+          "field": "Exclude this row from the transfer"
+        }
+      }
+    ],
+    "context-pbms-programmes": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programmes?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programmes?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-programme-detail": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programme-detail?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-enrollment": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#enrollment?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-disbursement": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#disbursement?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-lists": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#lists?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-verification": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#verification?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-approvals": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#approvals?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-payments": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#payments?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-eligibility": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#eligibility?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-entitlements": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#entitlements?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-benefits": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#benefits?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-programme-benefits": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programme-benefits?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-enrollment-workflow": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#enrollment-workflow?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-disbursement-workflow": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#disbursement-workflow?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-households": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#households?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-farmers": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#farmers?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-students": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#students?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-priority": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#priority?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-agencies": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#agencies?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-warehouses": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#warehouses?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-states": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#states?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-lgas": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#lgas?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-agency-benefits": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#agency-benefits?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-warehouse-benefits": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#warehouse-benefits?program_id=1",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-flow-enrollment": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programme-flow",
+        "role_key": null,
+        "state_keys": {
+          "section": "Monthly enrolment cycles"
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programme-flow",
+        "role_key": null,
+        "state_keys": {
+          "field": "Registration start"
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programme-flow",
+        "role_key": null,
+        "state_keys": {
+          "field": "Registration end"
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programme-flow",
+        "role_key": null,
+        "state_keys": {
+          "field": "Disbursement start"
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programme-flow",
+        "role_key": null,
+        "state_keys": {
+          "field": "Disbursement end"
+        }
+      }
+    ],
+    "context-pbms-flow-disbursement": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programme-flow",
+        "role_key": null,
+        "state_keys": {
+          "section": "Monthly disbursement cycles"
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programme-flow",
+        "role_key": null,
+        "state_keys": {
+          "field": "Schedule date"
+        }
+      }
+    ],
+    "context-pbms-flow-setup": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programme-flow",
+        "role_key": null,
+        "state_keys": {
+          "section": "Programme master and approval configuration",
+          "field": "Eligibility criteria"
+        }
+      }
+    ],
+    "context-pbms-eligibility-editor": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programme-flow",
+        "role_key": null,
+        "state_keys": {
+          "section": "Programme master and approval configuration",
+          "field": "Eligibility criteria"
+        }
+      }
+    ],
+    "context-pbms-flow-lists": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programme-flow",
+        "role_key": null,
+        "state_keys": {
+          "section": "Enrolment and disbursement lists"
+        }
+      }
+    ],
+    "context-pbms-flow-access": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programme-flow",
+        "role_key": null,
+        "state_keys": {
+          "section": "Programme staff access"
+        }
+      }
+    ],
+    "context-pbms-finance": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Awaiting Finance",
+          "canDecideList": true,
+          "field": "Approval comment"
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "finance",
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Awaiting Finance",
+          "canDecideList": true
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "finance",
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Awaiting Finance",
+          "canDecideList": true,
+          "field": "Supporting document"
+        }
+      }
+    ],
+    "context-pbms-approval-comment": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Awaiting Finance",
+          "canDecideList": true,
+          "field": "Approval comment"
+        }
+      }
+    ],
+    "context-pbms-audit": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Awaiting Audit",
+          "canDecideList": true
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "audit",
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Awaiting Audit",
+          "canDecideList": true
+        }
+      }
+    ],
+    "context-pbms-ceo": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Awaiting CEO",
+          "canDecideList": true
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "ceo",
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Awaiting CEO",
+          "canDecideList": true
+        }
+      }
+    ],
+    "context-pbms-decision-visible": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Awaiting CEO",
+          "canDecideList": false
+        }
+      }
+    ],
+    "context-pbms-flow-submit": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "canSubmitList": true
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "canSubmitList": true,
+          "field": "Approval comment"
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "payment",
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "canSubmitList": true
+        }
+      }
+    ],
+    "context-pbms-flow-correct": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Returned for correction",
+          "correctList": true
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Returned for correction",
+          "correctList": true,
+          "section": "Approval"
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Returned for correction",
+          "correctList": true,
+          "correctionRecorded": true,
+          "section": "Beneficiaries"
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "pbms-admin",
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Returned for correction",
+          "correctList": true,
+          "field": "Correction reason"
+        }
+      }
+    ],
+    "context-pbms-flow-correction-saved": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Returned for correction",
+          "correctList": true,
+          "correctionRecorded": true
+        }
+      }
+    ],
+    "context-pbms-flow-returned": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Returned for correction"
+        }
+      }
+    ],
+    "context-pbms-flow-resubmit-wait": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Returned for correction",
+          "canSubmitList": true,
+          "field": "Approval comment"
+        }
+      }
+    ],
+    "context-pbms-submission-comment": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Returned for correction",
+          "canSubmitList": true,
+          "field": "Approval comment"
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "canSubmitList": true,
+          "field": "Approval comment"
+        }
+      }
+    ],
+    "context-pbms-flow-resubmit": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Returned for correction",
+          "canSubmitList": true,
+          "correctionRecorded": true,
+          "section": "Approval"
+        }
+      }
+    ],
+    "context-pbms-flow-export": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Fully verified",
+          "exportList": true
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Fully verified",
+          "exportList": true,
+          "section": "Beneficiaries",
+          "paymentSubmitted": true
+        }
+      }
+    ],
+    "context-pbms-flow-payment": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Fully verified",
+          "canPayList": true
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "payment",
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Fully verified",
+          "section": "Payments",
+          "canPayList": true
+        }
+      }
+    ],
+    "context-pbms-flow-payment-wait-route": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "payment",
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Fully verified",
+          "section": "Example disbursement list",
+          "paymentRoutingMissing": true
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "payment",
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Fully verified",
+          "paymentRoutingMissing": true
+        }
+      }
+    ],
+    "context-pbms-flow-payment-read": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "audit",
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "section": "Payments"
+        }
+      }
+    ],
+    "context-pbms-flow-routing": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "section": "Payments",
+          "field": "Sponsor bank routing",
+          "canRouteList": true
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Fully verified",
+          "exportList": true,
+          "canRouteList": true
+        }
+      }
+    ],
+    "context-pbms-sponsor-routing": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "section": "Payments",
+          "field": "Sponsor bank routing",
+          "canRouteList": true
+        }
+      }
+    ],
+    "context-pbms-payment-confirm": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Confirm payment submission"
+        }
+      }
+    ],
+    "context-pbms-cycle-window-date": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programme-flow",
+        "role_key": null,
+        "state_keys": {
+          "field": "Registration start"
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programme-flow",
+        "role_key": null,
+        "state_keys": {
+          "field": "Registration end"
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programme-flow",
+        "role_key": null,
+        "state_keys": {
+          "field": "Disbursement start"
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programme-flow",
+        "role_key": null,
+        "state_keys": {
+          "field": "Disbursement end"
+        }
+      }
+    ],
+    "context-pbms-cycle-schedule-date": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programme-flow",
+        "role_key": null,
+        "state_keys": {
+          "field": "Schedule date"
+        }
+      }
+    ],
+    "context-pbms-flow-payment-submitted": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "payment",
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Fully verified",
+          "paymentSubmitted": true
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "audit",
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Fully verified",
+          "section": "Payments",
+          "paymentSubmitted": true
+        }
+      }
+    ],
+    "context-pbms-payment-progress": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Beneficiary workflow",
+          "paymentSubmitted": true
+        }
+      }
+    ],
+    "context-pbms-payment-envelopes": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Beneficiary workflow",
+          "section": "Payment envelopes",
+          "explicitStage": "Payments"
+        }
+      }
+    ],
+    "context-pbms-payment-batches": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Beneficiary workflow",
+          "section": "Payment batches",
+          "explicitStage": "Payments"
+        }
+      }
+    ],
+    "context-pbms-payment-report-envelope": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportFields": [
+            "Number Of Disbursements Reconciled"
+          ]
+        }
+      }
+    ],
+    "context-pbms-payment-report-reversal": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportFields": [
+            "Number Of Disbursements Reversed"
+          ],
+          "paymentReportReversed": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-partial": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportPartial": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-reversal-mismatch": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportPartial": true,
+          "paymentReportReversed": true,
+          "paymentReportReversalMismatch": true
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportReversed": true,
+          "paymentReportReversalMismatch": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-reversal-amount-exception": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportPartial": true,
+          "paymentReportReversed": true,
+          "paymentReportReversalMismatch": true,
+          "paymentReportReversalAmountException": true
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportReversed": true,
+          "paymentReportReversalMismatch": true,
+          "paymentReportReversalAmountException": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-pending": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportPartial": true,
+          "paymentReportPending": true
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportPending": true
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportReversed": true,
+          "paymentReportReversalMismatch": true,
+          "paymentReportPending": true
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportReversed": true,
+          "paymentReportReversalMismatch": true,
+          "paymentReportReversalAmountException": true,
+          "paymentReportPending": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-reversal-programme-admin": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "pbms-admin",
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportFields": [
+            "Number Of Disbursements Reversed"
+          ],
+          "paymentReportReversed": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-reversal-mismatch-programme-admin": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "pbms-admin",
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportReversed": true,
+          "paymentReportReversalMismatch": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-reversal-amount-exception-programme-admin": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "pbms-admin",
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportReversed": true,
+          "paymentReportReversalMismatch": true,
+          "paymentReportReversalAmountException": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-partial-programme-admin": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "pbms-admin",
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportPartial": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-reversal-payment": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "payment",
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportFields": [
+            "Number Of Disbursements Reversed"
+          ],
+          "paymentReportReversed": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-reversal-mismatch-payment": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "payment",
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportReversed": true,
+          "paymentReportReversalMismatch": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-reversal-amount-exception-payment": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "payment",
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportReversed": true,
+          "paymentReportReversalMismatch": true,
+          "paymentReportReversalAmountException": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-partial-payment": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "payment",
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportPartial": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-reversal-finance": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "finance",
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportFields": [
+            "Number Of Disbursements Reversed"
+          ],
+          "paymentReportReversed": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-reversal-mismatch-finance": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "finance",
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportReversed": true,
+          "paymentReportReversalMismatch": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-reversal-amount-exception-finance": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "finance",
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportReversed": true,
+          "paymentReportReversalMismatch": true,
+          "paymentReportReversalAmountException": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-partial-finance": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "finance",
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportPartial": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-reversal-audit": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "audit",
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportFields": [
+            "Number Of Disbursements Reversed"
+          ],
+          "paymentReportReversed": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-reversal-mismatch-audit": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "audit",
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportReversed": true,
+          "paymentReportReversalMismatch": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-reversal-amount-exception-audit": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "audit",
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportReversed": true,
+          "paymentReportReversalMismatch": true,
+          "paymentReportReversalAmountException": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-partial-audit": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "audit",
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportPartial": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-reversal-ceo": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "ceo",
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportFields": [
+            "Number Of Disbursements Reversed"
+          ],
+          "paymentReportReversed": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-reversal-mismatch-ceo": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "ceo",
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportReversed": true,
+          "paymentReportReversalMismatch": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-reversal-amount-exception-ceo": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "ceo",
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportReversed": true,
+          "paymentReportReversalMismatch": true,
+          "paymentReportReversalAmountException": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-partial-ceo": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "ceo",
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportPartial": true
+        }
+      }
+    ],
+    "context-pbms-payment-report-batch": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Payment report",
+          "paymentReportFields": [
+            "Sponsor Bank Dispatch Status"
+          ]
+        }
+      }
+    ],
+    "context-pbms-flow-history": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "section": "Verification history"
+        }
+      }
+    ],
+    "context-pbms-payment-report": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Payment status report"
+        }
+      }
+    ],
+    "context-platform-sign-in": [
+      {
+        "service": "keycloak",
+        "screen_key": "/realms/staff/protocol/openid-connect/auth",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "signIn": true,
+          "field": "Email"
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "signIn": true,
+          "field": "Email"
+        }
+      }
+    ],
+    "context-platform-sign-in-email": [
+      {
+        "service": "keycloak",
+        "screen_key": "/realms/staff/protocol/openid-connect/auth",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "signIn": true,
+          "field": "Email"
+        }
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "signIn": true,
+          "field": "Email"
+        }
+      }
+    ],
+    "context-review-case-members": [
+      {
+        "service": "g2p",
+        "screen_key": "/registration/workspace",
+        "route": null,
+        "role_key": "verifier",
+        "state_keys": {
+          "section": "Household members"
+        }
+      }
+    ],
+    "context-review-case-checks": [
+      {
+        "service": "g2p",
+        "screen_key": "/registration/workspace",
+        "route": null,
+        "role_key": "verifier",
+        "state_keys": {
+          "field": "The correction reason has been addressed."
+        }
+      },
+      {
+        "service": "g2p",
+        "screen_key": "/registration/staff",
+        "route": null,
+        "role_key": "verifier",
+        "state_keys": {
+          "field": "The household details are complete."
+        }
+      },
+      {
+        "service": "g2p",
+        "screen_key": "/registration/staff",
+        "route": null,
+        "role_key": "verifier",
+        "state_keys": {
+          "field": "I understand this approves registration only."
+        }
+      }
+    ],
+    "context-review-case-correction": [
+      {
+        "service": "g2p",
+        "screen_key": "/registration/workspace",
+        "route": null,
+        "role_key": "verifier",
+        "state_keys": {
+          "field": "The correction reason has been addressed."
+        }
+      }
+    ],
+    "context-partner-management-directory": [
+      {
+        "service": "partner-management",
+        "screen_key": "/partners",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-partner-management-partner-detail": [
+      {
+        "service": "partner-management",
+        "screen_key": "/partners/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-beneficiary-programmes": [
+      {
+        "service": "beneficiary",
+        "screen_key": "/selfservice/en/programs",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-beneficiary-registries": [
+      {
+        "service": "beneficiary",
+        "screen_key": "/selfservice/en/registries",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-state": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "State / FCT"
+        }
+      }
+    ],
+    "context-register-lga": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Local government area"
+        }
+      }
+    ],
+    "context-register-ward": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Ward"
+        }
+      }
+    ],
+    "context-register-latitude": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Latitude"
+        }
+      }
+    ],
+    "context-register-location-time": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Device capture time (UTC)"
+        }
+      }
+    ],
+    "context-register-enumeration-area": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Enumeration area"
+        }
+      }
+    ],
+    "context-register-survey-sponsor": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Survey sponsor"
+        }
+      }
+    ],
+    "context-register-survey-respondent": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Respondent name"
+        }
+      }
+    ],
+    "context-register-member-age": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Date of birth"
+        }
+      }
+    ],
+    "context-register-member-nin": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "NIN tracking number"
+        }
+      }
+    ],
+    "context-register-member-banking": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Bank verification number (11 digits)"
+        }
+      }
+    ],
+    "context-register-monthly-income": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Monthly household income"
+        }
+      }
+    ],
+    "context-register-income-source": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Main source of household income"
+        }
+      }
+    ],
+    "context-register-household-shock": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Major shocks experienced"
+        }
+      }
+    ],
+    "context-register-insurance-status": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Health insurance status"
+        }
+      }
+    ],
+    "context-register-health-response": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Chronic illness"
+        }
+      }
+    ],
+    "context-register-asset-response": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Asset type"
+        }
+      }
+    ],
+    "context-register-crops-grown": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": "field",
+        "state_keys": {
+          "field": "Crops grown"
+        }
+      }
+    ],
+    "context-register-headship": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "section": "Household headship"
+        }
+      }
+    ],
+    "context-register-programmes": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "section": "Household programmes"
+        }
+      }
+    ],
+    "context-imports-mapping-source": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "tab": "Sources and mappings",
+          "field": "Source name"
+        }
+      }
+    ],
+    "context-imports-mapping-destination": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "tab": "Sources and mappings",
+          "field": "Destination register"
+        }
+      }
+    ],
+    "context-imports-mapping-connection": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "tab": "Sources and mappings",
+          "field": "How to receive records"
+        }
+      }
+    ],
+    "context-imports-mapping-availability": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "tab": "Sources and mappings",
+          "field": "Available for new imports"
+        }
+      }
+    ],
+    "context-imports-mapping-rules": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "tab": "Sources and mappings",
+          "field": "Transform"
+        }
+      }
+    ],
+    "context-imports-batch": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true
+        }
+      },
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "importRowField": true
+        }
+      }
+    ],
+    "context-imports-file-choice": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "tab": "New import",
+          "field": "Choose a beneficiary data file"
+        }
+      }
+    ],
+    "context-pbms-flow": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programme-flow",
+        "role_key": null,
+        "state_keys": {}
+      },
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programme-flow",
+        "role_key": null,
+        "state_keys": {
+          "field": "Programme"
+        }
+      }
+    ],
+    "context-pbms-flow-open": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Disbursement approval list"
+        }
+      }
+    ],
+    "context-pbms-analytics": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programme-analytics",
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-pbms-programme-editor": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "dialog": "Edit programme"
+        }
+      }
+    ],
+    "context-awe-requests": [
+      {
+        "service": "awe",
+        "screen_key": "/requests",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-awe-detail": [
+      {
+        "service": "awe",
+        "screen_key": "/requests/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-staff-portal-services": [
+      {
+        "service": "staff-portal",
+        "screen_key": "/",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-knowledge-browse": [
+      {
+        "service": "g2p",
+        "screen_key": "/registration/knowledge",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-setup": [
+      {
+        "service": "register",
+        "screen_key": "/en/configuration/unlisted",
+        "route": null,
+        "role_key": null,
+        "state_keys": {}
+      }
+    ],
+    "context-register-identity": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/individual/new/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "section": "Identity"
+        }
+      }
+    ],
+    "context-register-survey": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "intakeSection": true
+        }
+      }
+    ],
+    "context-register-accuracy-confirm": [
+      {
+        "service": "register",
+        "screen_key": "/en/intake-form/household/new/example",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "field": "Accuracy confirmation"
+        }
+      }
+    ],
+    "context-imports-source-row-value": [
+      {
+        "service": "register",
+        "screen_key": "/en/data-imports",
+        "route": null,
+        "role_key": null,
+        "state_keys": {
+          "batch": true,
+          "importRowField": true
+        }
+      }
+    ],
+    "context-pbms-programme-selector": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": "#programme-flow",
+        "role_key": null,
+        "state_keys": {
+          "field": "Programme"
+        }
+      }
+    ],
+    "context-pbms-supporting-doc": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "finance",
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Awaiting Finance",
+          "canDecideList": true,
+          "field": "Supporting document"
+        }
+      }
+    ],
+    "context-pbms-correction-reason": [
+      {
+        "service": "pbms",
+        "screen_key": "/pbms-ui/",
+        "route": null,
+        "role_key": "pbms-admin",
+        "state_keys": {
+          "dialog": "Disbursement approval list",
+          "listStatus": "Returned for correction",
+          "correctList": true,
+          "field": "Correction reason"
+        }
+      }
+    ],
+    "context-review-case-completeness": [
+      {
+        "service": "g2p",
+        "screen_key": "/registration/staff",
+        "route": null,
+        "role_key": "verifier",
+        "state_keys": {
+          "field": "The household details are complete."
+        }
+      }
+    ],
+    "context-review-case-registration-only": [
+      {
+        "service": "g2p",
+        "screen_key": "/registration/staff",
+        "route": null,
+        "role_key": "verifier",
+        "state_keys": {
+          "field": "I understand this approves registration only."
+        }
+      }
+    ]
+  },
+  "library": {
+    "docs-register-unified-registry-model": [
+      "Find a record",
+      "Service overview"
+    ],
+    "docs-register-change-management-and-approval-workflow": [
+      "Submit for approval",
+      "Individual details",
+      "Household details"
+    ],
+    "docs-register-audit-ability-and-trace-ability": [
+      "Submit for approval",
+      "Individual details",
+      "Household details"
+    ],
+    "docs-register-documents": [
+      "Individual details",
+      "Household details",
+      "Submit for approval"
+    ],
+    "docs-register-ingestion-pipeline": [
+      "Service overview",
+      "Submit for approval"
+    ],
+    "docs-register-version-history": [
+      "Individual details",
+      "Household details"
+    ],
+    "docs-register-registry-intake": [
+      "Submit for approval",
+      "Service overview"
+    ],
+    "docs-consent-manager-consent-aware-data-sharing": [
+      "Review consent",
+      "Service overview"
+    ],
+    "docs-register-deduplication": [
+      "Find a record",
+      "Individual details",
+      "Household details",
+      "Service overview"
+    ],
+    "docs-iam-staff-ui-rbac-roles-and-permissions": [
+      "Role assignment",
+      "Account management",
+      "Service overview"
+    ],
+    "docs-register-export-register-data": [
+      "Find a record",
+      "Individual details",
+      "Household details"
+    ],
+    "docs-pbms-rule-driven-processing": [
+      "Eligibility",
+      "Benefit calculation",
+      "Programme setup"
+    ],
+    "docs-pbms-dual-cycle-management": [
+      "Enrollment",
+      "Disbursement",
+      "Programme setup"
+    ],
+    "docs-pbms-verification-workflows": [
+      "Enrollment",
+      "Disbursement",
+      "Eligibility"
+    ],
+    "docs-pbms-controlled-list-management": [
+      "Enrollment",
+      "Programme setup"
+    ],
+    "docs-pbms-reconciliation-with-sponsor-bank": [
+      "Reconciliation",
+      "Disbursement"
+    ],
+    "docs-superset-reporting-and-dashboards": [
+      "Choose dashboard",
+      "Apply filters",
+      "Service overview"
+    ],
+    "docs-pbms-create-program-fund": [
+      "Programme setup",
+      "Disbursement"
+    ],
+    "docs-pbms-create-cycle-manager-for-a-program": [
+      "Programme setup",
+      "Enrollment"
+    ],
+    "docs-registry-create-an-individual-registrant": [
+      "Record maintenance",
+      "Service overview"
+    ],
+    "docs-registry-create-a-group-and-add-individual-registrants-to-the-group": [
+      "Household membership",
+      "Record maintenance"
+    ],
+    "docs-registry-configure-id-types": [
+      "Record maintenance",
+      "Service overview"
+    ],
+    "docs-registry-configure-relationships": [
+      "Household membership",
+      "Service overview"
+    ],
+    "docs-registry-import-csv-file-to-registry-module": [
+      "Record maintenance",
+      "Service overview"
+    ],
+    "docs-pbms-configure-proxy-means-test": [
+      "Eligibility",
+      "Programme setup"
+    ],
+    "docs-pbms-verify-eligibility-of-enrolled-registrants": [
+      "Eligibility",
+      "Enrollment"
+    ],
+    "docs-pbms-deduplicate-registrants": [
+      "Eligibility",
+      "Enrollment",
+      "Programme setup"
+    ],
+    "docs-pbms-enrol-registrants-into-program": [
+      "Enrollment",
+      "Eligibility"
+    ],
+    "docs-pbms-multi-stage-approval": [
+      "Benefit calculation",
+      "Programme setup"
+    ],
+    "docs-portal-admin-configure-notification-manager": [
+      "Programme configuration",
+      "Application administration"
+    ],
+    "docs-odk-customize-the-odk-importer-configuration-based-on-the-odk-form-fields": [
+      "Prepare collection form",
+      "Submit and quality check",
+      "Collect field data",
+      "Service overview"
+    ],
+    "docs-portal-admin-import-social-registry-data-into-pbms": [
+      "Programme configuration",
+      "Application administration"
+    ],
+    "docs-iam-staff-ui-requirements": [
+      "Service overview",
+      "Account management",
+      "Role assignment"
+    ],
+    "docs-master-data-ui-concepts": [
+      "Maintain shared attributes",
+      "Service overview"
+    ],
+    "docs-master-data-ui-geography": [
+      "Location reference data",
+      "Service overview"
+    ],
+    "docs-master-data-ui-change-control": [
+      "Maintain shared attributes",
+      "Location reference data"
+    ],
+    "docs-master-data-ui-ui": [
+      "Service overview",
+      "Maintain shared attributes",
+      "Location reference data"
+    ],
+    "docs-awe-scenarios": [
+      "Assigned tasks",
+      "Review evidence",
+      "Record decision",
+      "Service overview"
+    ],
+    "docs-awe-functional-specifications": [
+      "Service overview",
+      "Assigned tasks",
+      "Review evidence"
+    ],
+    "docs-awe-sla-escalation": [
+      "Assigned tasks",
+      "Review evidence"
+    ],
+    "docs-awe-segregation-of-duties": [
+      "Record decision",
+      "Review evidence"
+    ],
+    "docs-awe-reassign-task": [
+      "Assigned tasks",
+      "Review evidence"
+    ],
+    "docs-partner-management-functional-specifications": [
+      "Partner onboarding",
+      "Service overview"
+    ],
+    "docs-partner-management-integration": [
+      "Integration access",
+      "Partner onboarding"
+    ],
+    "docs-consent-manager-verification-and-enforcement": [
+      "Review consent",
+      "Service overview"
+    ],
+    "docs-consent-manager-partner-onboarding-and-policy": [
+      "Review consent",
+      "Service overview"
+    ],
+    "docs-consent-manager-consent-lifecycle": [
+      "Consent withdrawal",
+      "Review consent"
+    ],
+    "docs-superset-importing-dashboards-on-the-superset-ui-for-openg2p-applications": [
+      "Choose dashboard",
+      "Service overview"
+    ],
+    "nigeria-guide-platform-1": [
+      "Find your service",
+      "Service overview"
+    ],
+    "nigeria-guide-platform-2": [
+      "Find your service",
+      "Service overview"
+    ],
+    "nigeria-guide-intake-3": [
+      "Household details",
+      "Household members",
+      "Submit registration"
+    ],
+    "nigeria-guide-intake-4": [
+      "Correct returned details"
+    ],
+    "nigeria-guide-review-5": [
+      "Verification checks",
+      "Approve or return",
+      "Review queue"
+    ],
+    "nigeria-guide-review-6": [
+      "Recorded activity",
+      "Review queue",
+      "Verification checks"
+    ],
+    "nigeria-guide-beneficiary-7": [
+      "Programme application",
+      "Register household"
+    ],
+    "nigeria-guide-beneficiary-8": [
+      "Application status",
+      "Programme application"
+    ],
+    "nigeria-guide-geography-9": [
+      "State record map",
+      "Location coverage"
+    ],
+    "nigeria-guide-geography-10": [
+      "Household location points",
+      "Location coverage"
+    ],
+    "nigeria-guide-staff-portal-11": [
+      "Choose service",
+      "Service overview"
+    ],
+    "nigeria-guide-staff-portal-12": [
+      "Sign-in troubleshooting",
+      "Choose service"
+    ],
+    "nigeria-guide-knowledge-13": [
+      "Browse guidance"
+    ],
+    "nigeria-guide-knowledge-14": [
+      "Edit guidance",
+      "Review and publication",
+      "Version history"
+    ],
+    "nigeria-guide-knowledge-15": [
+      "Ask local AI"
+    ],
+    "nigeria-guide-knowledge-16": [
+      "Draft with local AI",
+      "Edit guidance"
+    ]
+  }
+}

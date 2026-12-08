@@ -1,0 +1,9 @@
+{% extends 'base.html' %}{% block content %}
+<p><a href="{{prefix}}/knowledge">Knowledge library</a></p>
+<h1>G2P sandbox operating standard</h1>
+<p>Version {{standard.edition}} · Effective {{standard.effective}} · Issued by the G2P portal team</p>
+<p>Use these instructions for fictional cases in the G2P sandbox. Each section names the role that owns the decision, the steps to follow and the evidence to keep. Where earlier guide wording differs, follow this standard for the sandbox.</p>
+<p>For a missing control or a result that differs from the guide, record the guide number, role, screen, expected and observed state, and a synthetic case reference. Send the case to the section owner through the staff workspace. A KM editor proposes any change to the standard as a new version and a different team member reviews the affected guidance.</p>
+<nav aria-label="Sections"><ul>{% for key,s in standard.sections.items() %}<li><a href="#{{key}}">{{s.title}}</a></li>{% endfor %}</ul></nav>
+{% for key,s in standard.sections.items() %}<section id="{{key}}"><h2>{{s.title}}</h2><p><strong>Responsible role</strong> · {{s.owner}}</p><ol>{% for step in s.steps %}<li>{{step}}</li>{% endfor %}</ol></section>{% endfor %}
+{% endblock %}

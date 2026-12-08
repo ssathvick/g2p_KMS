@@ -1,0 +1,2422 @@
+{
+  "2ef339614ab3f187900fa7ec768dacac3ce120123ee85c40878060ed16dedd41": {
+    "guide_id": 45,
+    "version": 3,
+    "context_key": "context-staff-portal-services",
+    "source": "Staff portal navigation and service inventory · sitewide-ui",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "staff-portal",
+      "screen_key": "/",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "4827067cb75d3b95145985eb4b62a9ae1db96c364d1193f032000fd484c68fdb": {
+    "guide_id": 119,
+    "version": 3,
+    "context_key": "context-platform-service-overview",
+    "source": "Installed service inventory and stage mappings · knowledge/Screen-to-Help-Matrix.csv and knowledge/context.js",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "stage": "Service overview",
+      "service": "platform"
+    }
+  },
+  "e1a7deb0af1059963a1d13a9b56206205e586f3646ebde65e8bc39fc40bdf59c": {
+    "guide_id": 122,
+    "version": 4,
+    "context_key": "context-register-service-overview",
+    "source": "Installed service inventory and stage mappings · knowledge/Screen-to-Help-Matrix.csv and knowledge/context.js",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "stage": "Service overview",
+      "service": "register"
+    }
+  },
+  "af82042d713706da2b58f17fbbe677ef60fe2a456f975f69109ad877d4099724": {
+    "guide_id": 124,
+    "version": 3,
+    "context_key": "context-beneficiary-service-overview",
+    "source": "Installed service inventory and stage mappings · knowledge/Screen-to-Help-Matrix.csv and knowledge/context.js",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "stage": "Service overview",
+      "service": "beneficiary"
+    }
+  },
+  "4954c686f4ec595cfc661a0d8f1234d99ca3d4abf77e9f9b0869186a71e38bf8": {
+    "guide_id": 125,
+    "version": 2,
+    "context_key": "context-pbms-service-overview",
+    "source": "Installed service inventory and stage mappings · knowledge/Screen-to-Help-Matrix.csv and knowledge/context.js",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "stage": "Service overview",
+      "service": "pbms"
+    }
+  },
+  "ab63a7c5b374102612a0f9818d14e5b25a0a194f34f2508656c9686cf2eac09b": {
+    "guide_id": 129,
+    "version": 3,
+    "context_key": "context-geography-service-overview",
+    "source": "Installed service inventory and stage mappings · knowledge/Screen-to-Help-Matrix.csv and knowledge/context.js",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "stage": "Service overview",
+      "service": "geography"
+    }
+  },
+  "ffceab44177d58f31e83adbe0fea2dca0a0091b100dcde4b90d21e86a793b35b": {
+    "guide_id": 130,
+    "version": 3,
+    "context_key": "context-superset-service-overview",
+    "source": "Installed service inventory and stage mappings · knowledge/Screen-to-Help-Matrix.csv and knowledge/context.js",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "stage": "Service overview",
+      "service": "superset"
+    }
+  },
+  "bd1790f53c65eb578990b58282280879868ca4a9da812d739f872594513410d7": {
+    "guide_id": 131,
+    "version": 3,
+    "context_key": "context-master-data-ui-service-overview",
+    "source": "Installed service inventory and stage mappings · knowledge/Screen-to-Help-Matrix.csv and knowledge/context.js",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "stage": "Service overview",
+      "service": "master-data-ui"
+    }
+  },
+  "20ab0e575aac1f1d136cb2f3cd8da82acb2dbe49a17083b3fe8e9cabcdd514d6": {
+    "guide_id": 134,
+    "version": 3,
+    "context_key": "context-staff-portal-service-overview",
+    "source": "Installed service inventory and stage mappings · knowledge/Screen-to-Help-Matrix.csv and knowledge/context.js",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "stage": "Service overview",
+      "service": "staff-portal"
+    }
+  },
+  "5b9de4ccf67aaa9f3e04f6c34faabaf7230608886495b26406b5e3a79a3850f4": {
+    "guide_id": 139,
+    "version": 2,
+    "context_key": "context-knowledge-browse",
+    "source": "Knowledge scope and library filters · registration-ui/knowledge-library.html",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "g2p",
+      "screen_key": "/registration/knowledge",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "b694cf374787ba9cac90f1a25525877555086af6828796005f28af2f5cee907e": {
+    "guide_id": 211,
+    "version": 2,
+    "context_key": "context-pbms-disbursement",
+    "source": "PBMS programme screens and approval service · pbms-react/src and pbms-react/nsipa_approval/models.py",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "pbms",
+      "screen_key": "/pbms-ui/",
+      "route": "#disbursement?program_id=1",
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "d88fff8d0c73a312b40cc6f69cb1cd3ab24232945535f65d2e840ea8cb5880df": {
+    "guide_id": 212,
+    "version": 2,
+    "context_key": "context-pbms-lists",
+    "source": "PBMS programme screens and approval service · pbms-react/src and pbms-react/nsipa_approval/models.py",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "pbms",
+      "screen_key": "/pbms-ui/",
+      "route": "#lists?program_id=1",
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "1c64caa91f6b81f1563540a17563952df33a909e7d9b255ad605f89afbb77d83": {
+    "guide_id": 214,
+    "version": 2,
+    "context_key": "context-pbms-approvals",
+    "source": "PBMS programme screens and approval service · pbms-react/src and pbms-react/nsipa_approval/models.py",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "pbms",
+      "screen_key": "/pbms-ui/",
+      "route": "#approvals?program_id=1",
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "5f2d1dc8e281185ba5be863278d57d3fc2e13b46bc0e28c739fd068366caa153": {
+    "guide_id": 221,
+    "version": 2,
+    "context_key": "context-pbms-households",
+    "source": "PBMS installed record catalogue · pbms-react/src/catalog.js",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "pbms",
+      "screen_key": "/pbms-ui/",
+      "route": "#households?program_id=1",
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "49623d2c275bc7eea5c2d870beaa1f5b46781eab33c6d695792ffd8afe32c65e": {
+    "guide_id": 222,
+    "version": 2,
+    "context_key": "context-pbms-farmers",
+    "source": "PBMS installed record catalogue · pbms-react/src/catalog.js",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "pbms",
+      "screen_key": "/pbms-ui/",
+      "route": "#farmers?program_id=1",
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "4eebdc000d2ad1e1804bb5dacbc5232dfbb93afeeb9782173d1fef17eca62e15": {
+    "guide_id": 223,
+    "version": 2,
+    "context_key": "context-pbms-students",
+    "source": "PBMS installed record catalogue · pbms-react/src/catalog.js",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "pbms",
+      "screen_key": "/pbms-ui/",
+      "route": "#students?program_id=1",
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "6255979434a1b80994f6c43c817f712b3a082d45fbb27f0d2ebbbd14bd76a88b": {
+    "guide_id": 224,
+    "version": 2,
+    "context_key": "context-pbms-benefits",
+    "source": "PBMS programme screens and approval service · pbms-react/src and pbms-react/nsipa_approval/models.py",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "pbms",
+      "screen_key": "/pbms-ui/",
+      "route": "#benefits?program_id=1",
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "c71c1407bd9f78518d77bec6ae5f4ab3105c7b3c11c080114e383a031a2796bb": {
+    "guide_id": 230,
+    "version": 2,
+    "context_key": "context-pbms-agency-benefits",
+    "source": "PBMS installed record catalogue · pbms-react/src/catalog.js",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "pbms",
+      "screen_key": "/pbms-ui/",
+      "route": "#agency-benefits?program_id=1",
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "7e0b9b7ce46d3b1b1704e8e19eee32b4bfd252b1f08c5cee669f84ed516e1684": {
+    "guide_id": 317,
+    "version": 1,
+    "context_key": "context-register-overview",
+    "source": "Registry UI and approval screens · registry-ui-source",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en",
+      "route": null,
+      "role_key": "admin",
+      "state_keys": {}
+    }
+  },
+  "78375a8fa0fa03893c4128e9c5db49fa46de44ddca42c44a030f6694f593e718": {
+    "guide_id": 319,
+    "version": 1,
+    "context_key": "context-register-review-dashboard",
+    "source": "Registry UI and approval screens · registry-ui-source",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en",
+      "route": null,
+      "role_key": "level2",
+      "state_keys": {}
+    }
+  },
+  "78ad26323b3ff2b048de2cae70e5abae6495d15d3e8da14b48fc800ce9c44cee": {
+    "guide_id": 320,
+    "version": 1,
+    "context_key": "context-register-households",
+    "source": "Registry UI and approval screens · registry-ui-source",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/register/household",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "1484aeb75177532860952b40b3797afa4bdd41e723f34436ba5bccc80921dc4b": {
+    "guide_id": 321,
+    "version": 1,
+    "context_key": "context-register-individuals",
+    "source": "Registry UI and approval screens · registry-ui-source",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/register/individual",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "13c052a9ac734c4cbaf313534a2bb6526422ae3ee3b3b5c43a1653a5a054b39e": {
+    "guide_id": 322,
+    "version": 1,
+    "context_key": "context-register-household-detail",
+    "source": "Registry UI and approval screens · registry-ui-source",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/register/household/example",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "4959f0c089aa0164d7a52063902e7815a8562d81b7dac0d85ba0c220bcc49b47": {
+    "guide_id": 323,
+    "version": 1,
+    "context_key": "context-register-individual-detail",
+    "source": "Registry UI and approval screens · registry-ui-source",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/register/individual/example",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "a7a55421831fab7068bfe69fff9dc1324b87f0f7e3d2e29a677fedb3b3e66eac": {
+    "guide_id": 324,
+    "version": 1,
+    "context_key": "context-register-history",
+    "source": "Registry UI and approval screens · registry-ui-source",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/register/individual/example/version-history",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "9b71c1d141eabe2b04ce36c97a19b1bb1a641519d786e019db84d3dac447b514": {
+    "guide_id": 326,
+    "version": 1,
+    "context_key": "context-register-individual-intake",
+    "source": "Registry UI and approval screens · registry-ui-source",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/intake-form/individual/new/example",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "c34e9588d954439e4d9510288f440476e25e566869b7473610f6333691daf9e0": {
+    "guide_id": 328,
+    "version": 1,
+    "context_key": "context-register-location",
+    "source": "Registry UI and approval screens · registry-ui-source",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/intake-form/household/new/example",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "section": "Household location",
+        "field": "Location accuracy (metres)"
+      }
+    }
+  },
+  "ec36aea65e1c2eb5776c7e959296bd9701c5a39b5f5065309fc8479c3ce6e1f9": {
+    "guide_id": 332,
+    "version": 1,
+    "context_key": "context-register-assets",
+    "source": "Registry UI and approval screens · registry-ui-source",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/intake-form/household/new/example",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "section": "Crops Grown"
+      }
+    }
+  },
+  "cfcf04b583a1ec4a92f2fa669ad77bef2dda32662cceea1f621e9817e1a441de": {
+    "guide_id": 333,
+    "version": 1,
+    "context_key": "context-register-submission-queues",
+    "source": "Registry UI and approval screens · registry-ui-source",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/intake-form/household",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "0107b0155d2cac67394248218d5c0f6f5ba372eafa819a8558f4c8ff25403a7a": {
+    "guide_id": 335,
+    "version": 1,
+    "context_key": "context-register-submission-detail",
+    "source": "Registry UI and approval screens · registry-ui-source",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/intake-form/household/submission/example",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "6bac8cc806f551259d1de6c9173dc4d1bdcabf54b8d63d34f3e847a932e01559": {
+    "guide_id": 341,
+    "version": 1,
+    "context_key": "context-register-change-queue",
+    "source": "Registry UI and approval screens · registry-ui-source",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/change-request",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "03e4d1098b019316001a76703861bdaab60e67932e94f7ed6fe7827e771ab1e4": {
+    "guide_id": 344,
+    "version": 1,
+    "context_key": "context-register-change-create",
+    "source": "Registry UI and approval screens · registry-ui-source",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/register/individual/example",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "recordEditor": true
+      }
+    }
+  },
+  "8e9f9de4efa95869ed4b06ebb106a39af7108ac4d4272007bccfc5f371a4efb5": {
+    "guide_id": 346,
+    "version": 1,
+    "context_key": "context-register-incoming",
+    "source": "Registry UI and approval screens · registry-ui-source",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/incoming-messages",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "1a2b65fe6a61886626dacd6bfe4541eb7b530b7f2132724287744b765b69ae12": {
+    "guide_id": 347,
+    "version": 1,
+    "context_key": "context-register-outgoing",
+    "source": "Registry UI and approval screens · registry-ui-source",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/outgoing-messages",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "d4e19895c1729d38f031c03f90dbb85feeaefa2f61a2afd4fc09ab666d8801ce": {
+    "guide_id": 355,
+    "version": 1,
+    "context_key": "context-imports-transfers",
+    "source": "Data Imports operating guide and components · registry-ui-source/DATA-IMPORTS.md and src/features/data-imports",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": "admin",
+      "state_keys": {
+        "section": "Transfer history"
+      }
+    }
+  },
+  "b000732c39acf5f59a2135bc763f67542baa58552bc2bfaa9995fa422a0a80c0": {
+    "guide_id": 356,
+    "version": 1,
+    "context_key": "context-imports-operator",
+    "source": "Data Imports operating guide and components · registry-ui-source/DATA-IMPORTS.md and src/features/data-imports",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": "field",
+      "state_keys": {}
+    }
+  },
+  "427d8ea01f4e328d9240373c1c685d57f4e823caf872332d2a0394b472d1f248": {
+    "guide_id": 359,
+    "version": 2,
+    "context_key": "context-imports-start",
+    "source": "Live Master Registry Data Imports catalog release and 19 November Data Imports testing guide",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "tab": "New import",
+        "field": "Data source"
+      }
+    }
+  },
+  "7214ac2e33be787804c0905bf57a79f622d0a33ca29aa6eeef2bce667c4d1e82": {
+    "guide_id": 360,
+    "version": 1,
+    "context_key": "context-imports-batch",
+    "source": "Data Imports operating guide and components · registry-ui-source/DATA-IMPORTS.md and src/features/data-imports",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "batch": true
+      }
+    }
+  },
+  "a6d00bb20eefc4927d94b2be6bfe3bb439e7606fe68d9b5a07ae303d24bafdcb": {
+    "guide_id": 361,
+    "version": 1,
+    "context_key": "context-imports-reconcile",
+    "source": "Data Imports operating guide and components · registry-ui-source/DATA-IMPORTS.md and src/features/data-imports",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "batch": true,
+        "importStatus": "Partially ingested",
+        "section": "Reconcile records",
+        "field": "Issues and exclusions only"
+      }
+    }
+  },
+  "ee8f7dfd428147081d1eba8447216e3f5027bb2ad3c082495be135644ffc276c": {
+    "guide_id": 362,
+    "version": 1,
+    "context_key": "context-imports-correct",
+    "source": "Data Imports operating guide and components · registry-ui-source/DATA-IMPORTS.md and src/features/data-imports",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "batch": true,
+        "importStatus": "Returned for correction",
+        "correct": true
+      }
+    }
+  },
+  "9bee484955d684d540fc7b1ff23767e5467f381de2176befb40b11d9874add55": {
+    "guide_id": 365,
+    "version": 2,
+    "context_key": "context-imports-receipt",
+    "source": "Live Master Registry Data Imports catalog release and 19 November Data Imports testing guide",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": "field",
+      "state_keys": {
+        "batch": true,
+        "importStatus": "Ingested by Registry",
+        "importSharedFetch": true
+      }
+    }
+  },
+  "a9d215745a964c5f68248f412c108ee2fd15ee8e462e02b91749e086175a7447": {
+    "guide_id": 366,
+    "version": 1,
+    "context_key": "context-imports-unconfirmed",
+    "source": "Data Imports operating guide and components · registry-ui-source/DATA-IMPORTS.md and src/features/data-imports",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "batch": true,
+        "importStatus": "Submission unconfirmed"
+      }
+    }
+  },
+  "1e9cf4182bb8db14a357cc523a70ba6c7e6297d9a61be46afec3efc3415266c7": {
+    "guide_id": 367,
+    "version": 1,
+    "context_key": "context-imports-retry",
+    "source": "Data Imports operating guide and components · registry-ui-source/DATA-IMPORTS.md and src/features/data-imports",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "batch": true,
+        "importStatus": "Ready to retry",
+        "retry": true
+      }
+    }
+  },
+  "347ea7af3aaebe53a2d8f195aacfdbe2f68706994ec418ed15cc3ab8b367b580": {
+    "guide_id": 371,
+    "version": 2,
+    "context_key": "context-imports-activity",
+    "source": "Live Master Registry Data Imports catalog release and 19 November Data Imports testing guide",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": "admin",
+      "state_keys": {
+        "batch": true,
+        "importStatus": "Approved",
+        "section": "Activity",
+        "importRowConflict": true
+      }
+    }
+  },
+  "574e544755718ace57111a2672af3db4d2c265004debbcd25dc3503bf2ef4ccd": {
+    "guide_id": 376,
+    "version": 1,
+    "context_key": "context-pbms-analytics",
+    "source": "PBMS programme screens and approval service · pbms-react/src and pbms-react/nsipa_approval/models.py",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "pbms",
+      "screen_key": "/pbms-ui/",
+      "route": "#programme-analytics",
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "88dfafb05d33eb2729d6f2c586edf2e711e25fadb6037fc90034c413373df9d7": {
+    "guide_id": 383,
+    "version": 1,
+    "context_key": "context-pbms-flow-lists",
+    "source": "PBMS programme screens and approval service · pbms-react/src and pbms-react/nsipa_approval/models.py",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "pbms",
+      "screen_key": "/pbms-ui/",
+      "route": "#programme-flow",
+      "role_key": null,
+      "state_keys": {
+        "section": "Enrolment and disbursement lists"
+      }
+    }
+  },
+  "afc40b8c5f89d07e05cef9641efe8be621f10d510d4b2861848aad5e298c8344": {
+    "guide_id": 385,
+    "version": 1,
+    "context_key": "context-pbms-flow-open",
+    "source": "PBMS programme screens and approval service · pbms-react/src and pbms-react/nsipa_approval/models.py",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "pbms",
+      "screen_key": "/pbms-ui/",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "dialog": "Disbursement approval list"
+      }
+    }
+  },
+  "33e618b316fc442a86f1d2ec94c7c221003e0399bbf22554fddcb5f351f52302": {
+    "guide_id": 390,
+    "version": 1,
+    "context_key": "context-pbms-decision-visible",
+    "source": "PBMS programme screens and approval service · pbms-react/src and pbms-react/nsipa_approval/models.py",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "pbms",
+      "screen_key": "/pbms-ui/",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "dialog": "Disbursement approval list",
+        "listStatus": "Awaiting CEO",
+        "canDecideList": false
+      }
+    }
+  },
+  "19d52d782af72772449a66132f40feb584c75ac33e1d824616379c6ede8af90b": {
+    "guide_id": 394,
+    "version": 1,
+    "context_key": "context-pbms-flow-history",
+    "source": "PBMS programme screens and approval service · pbms-react/src and pbms-react/nsipa_approval/models.py",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "pbms",
+      "screen_key": "/pbms-ui/",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "dialog": "Disbursement approval list",
+        "section": "Verification history"
+      }
+    }
+  },
+  "f373ae442a70aa79bc3144758c84ad3514acbe9e9f47fb6b225473adcb41cbd8": {
+    "guide_id": 396,
+    "version": 1,
+    "context_key": "context-awe-detail",
+    "source": "Approval workflow screens and mapping inventory · knowledge/native-menu-inventory.json",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "awe",
+      "screen_key": "/requests/example",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "ec5c0db7dce5d7351377cee2da2097a9dd092d20a6208d9afb7726860219d411": {
+    "guide_id": 397,
+    "version": 1,
+    "context_key": "context-register-gps-accuracy",
+    "source": "Registry UI and approval screens · registry-ui-source",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/intake-form/household/new/example",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "section": "Household location",
+        "field": "Location accuracy (metres)"
+      }
+    }
+  },
+  "b73ff57e05916788d00ecd67f96c44af74ff7cfe854727fdd9a66fda26f89800": {
+    "guide_id": 399,
+    "version": 1,
+    "context_key": "context-register-accuracy-confirm",
+    "source": "Registry UI and approval screens · registry-ui-source",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/intake-form/household/new/example",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "field": "Accuracy confirmation"
+      }
+    }
+  },
+  "b0bcc0507b12acb903d5cfafd6cc5e7e094f690fbe51e5a05589df823a896271": {
+    "guide_id": 400,
+    "version": 1,
+    "context_key": "context-register-decision-note",
+    "source": "Registry UI and approval screens · registry-ui-source",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/tasks/intake-form/household/example",
+      "route": null,
+      "role_key": "level1",
+      "state_keys": {
+        "canReview": true,
+        "field": "Message"
+      }
+    }
+  },
+  "31899319d68f43e0014f54229c9d8f1858baeb8b8d1c49526aa68f59eba2689c": {
+    "guide_id": 401,
+    "version": 2,
+    "context_key": "context-imports-source-choice",
+    "source": "Live Master Registry Data Imports catalog release and 19 November Data Imports testing guide",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "requirements"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "tab": "New import",
+        "field": "Data source"
+      }
+    }
+  },
+  "dd74e90525f4d16af06a0244dd83e20eab3f172609ddb849a10bea117bfea162": {
+    "guide_id": 402,
+    "version": 2,
+    "context_key": "context-imports-file-choice",
+    "source": "Live Master Registry Data Imports catalog release and 19 November Data Imports testing guide",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "requirements"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "tab": "New import",
+        "field": "Choose a beneficiary data file"
+      }
+    }
+  },
+  "5d36a27c8ebdba19161f8964b72a7af8d6549d63b14c8ec25f478795a9e85e3b": {
+    "guide_id": 403,
+    "version": 1,
+    "context_key": "context-imports-return-note",
+    "source": "Data Imports operating guide and components · registry-ui-source/DATA-IMPORTS.md and src/features/data-imports",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "batch": true,
+        "return": true,
+        "field": "Reason for returning this batch"
+      }
+    }
+  },
+  "e5cd1a38e17f1c11bfb115f695e30a39fd4cc892ca32326f3378764458e0eca8": {
+    "guide_id": 404,
+    "version": 1,
+    "context_key": "context-imports-exclude-row",
+    "source": "Data Imports operating guide and components · registry-ui-source/DATA-IMPORTS.md and src/features/data-imports",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "batch": true,
+        "section": "Reconcile records",
+        "field": "Exclude this row from the transfer"
+      }
+    }
+  },
+  "3adf2f2532421a8148ac3ff23afab3bea0bb02ad234e6d9dfba2e738318e4fcc": {
+    "guide_id": 406,
+    "version": 1,
+    "context_key": "context-pbms-supporting-doc",
+    "source": "PBMS programme screens and approval service · pbms-react/src and pbms-react/nsipa_approval/models.py",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose"
+    ],
+    "mapping": {
+      "service": "pbms",
+      "screen_key": "/pbms-ui/",
+      "route": null,
+      "role_key": "finance",
+      "state_keys": {
+        "dialog": "Disbursement approval list",
+        "listStatus": "Awaiting Finance",
+        "canDecideList": true,
+        "field": "Supporting document"
+      }
+    }
+  },
+  "91ed76882f881b61519ea3eb2caeb70c213b05d5ddea32e1216dc2e904f656e4": {
+    "guide_id": 409,
+    "version": 1,
+    "context_key": "context-pbms-programme-selector",
+    "source": "PBMS programme screens and approval service · pbms-react/src and pbms-react/nsipa_approval/models.py",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose"
+    ],
+    "mapping": {
+      "service": "pbms",
+      "screen_key": "/pbms-ui/",
+      "route": "#programme-flow",
+      "role_key": null,
+      "state_keys": {
+        "field": "Programme"
+      }
+    }
+  },
+  "4af2a9af79dbb60374f0bb9d32c065f1dad69c329c1ef9cf2336fd0fd53f2b2c": {
+    "guide_id": 411,
+    "version": 1,
+    "context_key": "context-knowledge-service-overview",
+    "source": "Installed service inventory and stage mappings · knowledge/Screen-to-Help-Matrix.csv and knowledge/context.js",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "stage": "Service overview",
+      "service": "knowledge"
+    }
+  },
+  "c2675157b2ec7807f223a25819ab9cc5a684e86d9f0c3d65679c15b784c59150": {
+    "guide_id": 419,
+    "version": 1,
+    "context_key": "context-register-latitude",
+    "source": "Registry location controls · registry-ui-source/src/features/intake-form/components/HouseholdLocationCapture.tsx and native intake UI",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/intake-form/household/new/example",
+      "route": null,
+      "role_key": "field",
+      "state_keys": {
+        "field": "Latitude"
+      }
+    }
+  },
+  "002771874e3b5c6b662b29de8991fc4e658b604eaaee36bd4c6cf3763906258c": {
+    "guide_id": 421,
+    "version": 1,
+    "context_key": "context-partner-management-directory",
+    "source": "Authenticated Partners list · /partners",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "partner-management",
+      "screen_key": "/partners",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "4e523fab956c23e4490746a862b40a657029d412a447729b84e67e582e0c7575": {
+    "guide_id": 422,
+    "version": 1,
+    "context_key": "context-partner-management-partner-detail",
+    "source": "Partner Management detail route · /partners/{partner}",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "partner-management",
+      "screen_key": "/partners/example",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "072b6b1c6ace7d4351c14309bd39c4690be62f988d09d29e841161977b23c802": {
+    "guide_id": 423,
+    "version": 1,
+    "context_key": "context-beneficiary-programmes",
+    "source": "Authenticated beneficiary programme list · /selfservice/en/programs",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "beneficiary",
+      "screen_key": "/selfservice/en/programs",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "6679c6bdfd4b9a501c27133f44b8c00ec156788d0168f66d12879abbbabcedf6": {
+    "guide_id": 424,
+    "version": 1,
+    "context_key": "context-beneficiary-registries",
+    "source": "Authenticated beneficiary Registries page · /selfservice/en/registries",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "beneficiary",
+      "screen_key": "/selfservice/en/registries",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "2b084c21129afe0dbeab7ac4fc93517142bf8d3bec5a21a47ab48f414b0cc67b": {
+    "guide_id": 438,
+    "version": 1,
+    "context_key": "context-pbms-payment-report-pending",
+    "source": "PBMS payment workflow, Bridge status and reconciliation reports · pbms-react/src/programme-flow.jsx, workflows.jsx and workflow_api.py",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "pbms",
+      "screen_key": "/pbms-ui/",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "dialog": "Payment report",
+        "paymentReportPartial": true,
+        "paymentReportPending": true
+      }
+    }
+  },
+  "b4787a653c85141a107a4decc0a3b1c23870d862f4c5f3f300e00aed10663af2": {
+    "guide_id": 484,
+    "version": 1,
+    "context_key": "context-review-case-correction",
+    "source": "Registration workspace verification case · persona-ui/src/main.jsx",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "requirements"
+    ],
+    "mapping": {
+      "service": "g2p",
+      "screen_key": "/registration/workspace",
+      "route": null,
+      "role_key": "verifier",
+      "state_keys": {
+        "field": "The correction reason has been addressed."
+      }
+    }
+  },
+  "ea4683cb2252c502dd161848a173c13234cdf62840844f4fdf5771086ab70e90": {
+    "guide_id": 493,
+    "version": 1,
+    "context_key": "context-platform-sign-in",
+    "source": "Live NSIPA staff sign-in for Master Registry, the Registration workspace and PBMS",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "keycloak",
+      "screen_key": "/realms/staff/protocol/openid-connect/auth",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "signIn": true,
+        "field": "Email"
+      }
+    }
+  },
+  "95d296d438261993a6fb1fb217af7d02d0fee8d275617bdf38243e7a7531b2a0": {
+    "guide_id": 494,
+    "version": 1,
+    "context_key": "context-platform-sign-in-email",
+    "source": "Live NSIPA staff sign-in for Master Registry, the Registration workspace and PBMS",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "requirements"
+    ],
+    "mapping": {
+      "service": "keycloak",
+      "screen_key": "/realms/staff/protocol/openid-connect/auth",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "signIn": true,
+        "field": "Email"
+      }
+    }
+  },
+  "b2eaf034d9ed133cc63a3cf81b395636ffedcaceedebf61751c7e0b50e00fac0": {
+    "guide_id": 500,
+    "version": 2,
+    "context_key": "context-imports-prepare",
+    "source": "Live Master Registry Data Imports catalog release and 19 November Data Imports testing guide",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": "field",
+      "state_keys": {
+        "tab": "New import",
+        "batch": true,
+        "importStatus": "Draft",
+        "importConnected": true
+      }
+    }
+  },
+  "a4f55e693ec7ee3a283b39165b092ef9c6b0e23cf82d96d4de01bdd5f9fdc117": {
+    "guide_id": 501,
+    "version": 1,
+    "context_key": "context-imports-awaiting-review",
+    "source": "Live Master Registry Data Imports catalog release and 19 November Data Imports testing guide",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "batch": true,
+        "importStatus": "Awaiting approval"
+      }
+    }
+  },
+  "6db402b74a1bbaa4daf1bfe7128715dca235bde4c5ff2363ff5b77ede7480985": {
+    "guide_id": 502,
+    "version": 1,
+    "context_key": "context-imports-returned-read",
+    "source": "Live Master Registry Data Imports catalog release and 19 November Data Imports testing guide",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "batch": true,
+        "importStatus": "Returned for correction"
+      }
+    }
+  },
+  "7351fa9f0d70086ff8f0e03faf54958b628301f49bd39f9496da08f9d3430a2f": {
+    "guide_id": 503,
+    "version": 1,
+    "context_key": "context-imports-approved-read",
+    "source": "Live Master Registry Data Imports catalog release and 19 November Data Imports testing guide",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "batch": true,
+        "importStatus": "Approved"
+      }
+    }
+  },
+  "7c6d558fc70f7a444a6a63169bd333cb8a3b7dd1e897528a1002dbc573ab9840": {
+    "guide_id": 504,
+    "version": 1,
+    "context_key": "context-imports-submitting",
+    "source": "Live Master Registry Data Imports catalog release and 19 November Data Imports testing guide",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "batch": true,
+        "importStatus": "Submitting to Registry"
+      }
+    }
+  },
+  "0d5cb96c7e16a70131feedafad444405911cd42d9aa9680ca9845abeb8542bda": {
+    "guide_id": 505,
+    "version": 1,
+    "context_key": "context-imports-retry-read",
+    "source": "Live Master Registry Data Imports catalog release and 19 November Data Imports testing guide",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "batch": true,
+        "importStatus": "Ready to retry"
+      }
+    }
+  },
+  "02a302f04c81b2102c1efd5c9dd4c92ab9e69ea9da3d7d542aae705db57522a3": {
+    "guide_id": 506,
+    "version": 1,
+    "context_key": "context-imports-queued",
+    "source": "Live Master Registry Data Imports catalog release and 19 November Data Imports testing guide",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "batch": true,
+        "importStatus": "Queued at Registry"
+      }
+    }
+  },
+  "b481802c85bc1f0052b3e4785d55b027e3d25c5e3f4808696b613b9731214fae": {
+    "guide_id": 509,
+    "version": 1,
+    "context_key": "context-imports-expected-columns",
+    "source": "Live Master Registry Data Imports catalog release and 19 November Data Imports testing guide",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": "field",
+      "state_keys": {
+        "tab": "New import",
+        "importConnected": true,
+        "section": "Expected columns"
+      }
+    }
+  },
+  "ce34a19ff68cf442f32bd7109bcfd2ff10b64c32f545a8db0358cf0674826983": {
+    "guide_id": 510,
+    "version": 1,
+    "context_key": "context-imports-test-mapping",
+    "source": "Live Master Registry Data Imports catalog release and 19 November Data Imports testing guide",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "tab": "Sources and mappings",
+        "section": "Test mapping with sample values"
+      }
+    }
+  },
+  "4c92902cc1149d661a8adcd981711ca4f155c4fdccfa0043a385f1f86f71835d": {
+    "guide_id": 511,
+    "version": 1,
+    "context_key": "context-imports-issues-filter",
+    "source": "Live Master Registry Data Imports catalog release and 19 November Data Imports testing guide",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "requirements"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "batch": true,
+        "importStatus": "Partially ingested",
+        "section": "Reconcile records",
+        "field": "Issues and exclusions only"
+      }
+    }
+  },
+  "cb3125b307ead0e9b1052cbee82ee5146e60179db2edc1c4ed631aaba0f6133c": {
+    "guide_id": 515,
+    "version": 1,
+    "context_key": "context-imports-mapping-availability",
+    "source": "Live Master Registry Data Imports catalog release and 19 November Data Imports testing guide",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "requirements"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "tab": "Sources and mappings",
+        "field": "Available for new imports"
+      }
+    }
+  },
+  "3f85a154b61993bb244cb80efe9bcd2623f505fe6a2e082ffbb23b230c47f8f5": {
+    "guide_id": 516,
+    "version": 1,
+    "context_key": "context-imports-mapping-columns",
+    "source": "Live Master Registry Data Imports catalog release and 19 November Data Imports testing guide",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "requirements"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "tab": "Sources and mappings",
+        "field": "Spreadsheet column"
+      }
+    }
+  },
+  "167fdefb84b6d2d217dcdc3003c3b191e1397ec3bcccda8691165b739595956b": {
+    "guide_id": 517,
+    "version": 1,
+    "context_key": "context-imports-mapping-rules",
+    "source": "Live Master Registry Data Imports catalog release and 19 November Data Imports testing guide",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "requirements"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "tab": "Sources and mappings",
+        "field": "Transform"
+      }
+    }
+  },
+  "f4b009530ad085d0061ea96238b20eddecabbfca07ba6f6f5c9542367f11f324": {
+    "guide_id": 518,
+    "version": 2,
+    "context_key": "context-imports-mapping-duplicate-key",
+    "source": "Live Master Registry Data Imports catalog release and 19 November Data Imports testing guide",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "requirements"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "tab": "Sources and mappings",
+        "field": "Field for duplicate checks"
+      }
+    }
+  },
+  "66fdc7af9068bd0d197e70fcbe3fe9983da91391342d4b5e7cc01e0852d4068f": {
+    "guide_id": 519,
+    "version": 1,
+    "context_key": "context-imports-source-row-value",
+    "source": "Live Master Registry Data Imports catalog release and 19 November Data Imports testing guide",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "requirements"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "batch": true,
+        "importRowField": true
+      }
+    }
+  },
+  "e11f0b797a520ac56d316b658b060417b6ecf62c8eab1cc07330e46afa5f8465": {
+    "guide_id": 521,
+    "version": 9,
+    "context_key": "context-imports-fetch-error",
+    "source": "Live Master Registry Data Imports connector response and error handling",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "requirements",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": "field",
+      "state_keys": {
+        "tab": "New import",
+        "importConnected": true,
+        "importFetchError": true
+      }
+    }
+  },
+  "2049ed6311e1ac376fc6af60434899cb84e88f2bbc4972ec214e44452852ee33": {
+    "guide_id": 522,
+    "version": 1,
+    "context_key": "context-imports-transfer-conflict",
+    "source": "Hosted simultaneous browser retry and Data Bridge transfer verification",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "batch": true,
+        "importStatus": "Approved",
+        "transfer": true,
+        "importTransferConflict": true
+      }
+    }
+  },
+  "a643f1d36aae4904e87e501fc5651acf925019f2fed916bc8ccb466a4a4727c6": {
+    "guide_id": 523,
+    "version": 2,
+    "context_key": "context-imports-choose-fetch",
+    "source": "Hosted mixed connected CSV fetch and retry verification",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": "field",
+      "state_keys": {
+        "tab": "New import",
+        "importConnected": true,
+        "importChooseFetch": true
+      }
+    }
+  },
+  "a5fded09233f5d1e229037e71036a5a72f62e356476e4a6d63b4b1f18cd7ffc5": {
+    "guide_id": 524,
+    "version": 2,
+    "context_key": "context-imports-shared-fetch",
+    "source": "Hosted concurrent connected CSV fetch verification",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps",
+      "next_step"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/data-imports",
+      "route": null,
+      "role_key": "field",
+      "state_keys": {
+        "batch": true,
+        "importStatus": "Draft",
+        "importSharedFetch": true
+      }
+    }
+  },
+  "a8ccb04013987ba6d42e26273c2e6deb87d519ee6972012cbfed5ca1cd19ab61": {
+    "guide_id": 535,
+    "version": 1,
+    "context_key": "context-register-state-restricted",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/register/household/example",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "registryPageState": "Access restricted",
+        "recordEditor": true
+      }
+    }
+  },
+  "c9bfac36b28a70260f85913e1b0b15711a8c8a9b38ed58a2f0a8e7041d025543": {
+    "guide_id": 536,
+    "version": 1,
+    "context_key": "context-register-state-missing",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/myprofile",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "65814927cfdb602ef3151158913d142f8a73a7d085379480c933aad96e0ddc55": {
+    "guide_id": 537,
+    "version": 1,
+    "context_key": "context-register-state-error",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/register/household/example",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "registryPageState": "We could not load this page",
+        "recordEditor": true
+      }
+    }
+  },
+  "608d33ca4f7bbe327db58d035eed31c5583b9502010d278932d63c72a04bc309": {
+    "guide_id": 538,
+    "version": 1,
+    "context_key": "context-register-registration-start",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/",
+      "route": null,
+      "role_key": "admin",
+      "state_keys": {
+        "section": "Register your household"
+      }
+    }
+  },
+  "01ed42c5e806a9451293820a52b18d6655a8cc123446b2db63237ad4ce7942fc": {
+    "guide_id": 539,
+    "version": 1,
+    "context_key": "context-register-published-registers",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/",
+      "route": null,
+      "role_key": "admin",
+      "state_keys": {
+        "section": "Master Registry"
+      }
+    }
+  },
+  "a02911ce3ccd6902a5208658b22c544917198276b23d5528ff6f5f863269f94a": {
+    "guide_id": 540,
+    "version": 1,
+    "context_key": "context-register-registry-details",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/registry/details",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "0403c73fba43c6ec2d0d589e5e9150b94b7cd6576e34490c31fae1359a2b5bdb": {
+    "guide_id": 541,
+    "version": 1,
+    "context_key": "context-register-registry-languages",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/registry/languages",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "9f74964c5e4719bb32abd8df3bd8eba306e3bd5cb509712666c4946cba4353c2": {
+    "guide_id": 542,
+    "version": 1,
+    "context_key": "context-register-registry-themes",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/registry/themes",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "433b7de762d25883b17f87ef294b608c349b0a8ac94ed7c9b3a31f3aa5cbd69a": {
+    "guide_id": 543,
+    "version": 1,
+    "context_key": "context-register-theme-create",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/registry/themes/create",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "cc987858c612594c91a494ebc4a63fd929be1768a076f77aa07b8d41bc0a5438": {
+    "guide_id": 544,
+    "version": 1,
+    "context_key": "context-register-register-definitions",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/registers",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "1e79a00be56bf8f10c036dfc5bd39ad8000a0da716278d33cb3a1cce0d3f8c43": {
+    "guide_id": 545,
+    "version": 1,
+    "context_key": "context-register-register-structure",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/registers/example",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "bffb60dba6079a834682c96a67190b5523c1f07db420fcf41e06572e4b0c0a87": {
+    "guide_id": 546,
+    "version": 1,
+    "context_key": "context-register-register-section",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/registers/example/sections/section",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "610fd0d19263e62f2a4dbaf0223da0da4732522765fb5981aa7b47b75e97590a": {
+    "guide_id": 547,
+    "version": 1,
+    "context_key": "context-register-register-tab",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/registers/example/tabs/tab",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "5593368a3cef8b2e2ff60da09089c9ef24be2b2215b71c86544ca121ff920357": {
+    "guide_id": 548,
+    "version": 1,
+    "context_key": "context-register-register-score",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/registers/example/scores/score",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "28df5671fbcb52c95c3ab480b44564192fccf32c33fcc67849a2427962a52e3d": {
+    "guide_id": 549,
+    "version": 1,
+    "context_key": "context-register-form-definitions",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/intake-forms",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "ae56e0c64d81c22fea6d2d8739b30e36954422601e41a60a0276fcf5c303ff96": {
+    "guide_id": 550,
+    "version": 1,
+    "context_key": "context-register-form-tabs",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/intake-forms/form",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "3d60de2420ecfa8d08c6cfec46b35c76137eab9f73d9aa32656eb15a2207c2e3": {
+    "guide_id": 551,
+    "version": 1,
+    "context_key": "context-register-form-sections",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/intake-forms/form/tabs/tab",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "60c9f0551b5e541946e9b6deefe1a2ce240038225826e6eeb8e8bb40ccb78802": {
+    "guide_id": 552,
+    "version": 1,
+    "context_key": "context-register-data-models",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/data-models",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "c6e3f46f5a029a0295d394d7f5ebbcab344290c299d2c5880d796720c2b68519": {
+    "guide_id": 553,
+    "version": 1,
+    "context_key": "context-register-data-policies",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/data-policies",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "67d332b6cd88625938de89b364b78eeda33ee457e62a63c22c4c15268709220d": {
+    "guide_id": 554,
+    "version": 1,
+    "context_key": "context-register-policy-create",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/data-policies/new",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "1bb46c069d3b80fe709f917f5b4aad0860789ad55eee097fc1606a15ac72ad53": {
+    "guide_id": 555,
+    "version": 1,
+    "context_key": "context-register-approval-policies",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/awe-policy-config",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "5c9a389b2cb253864d471aaa9cb05193f3cf07b06ec3044d39a84e5d9d53682f": {
+    "guide_id": 556,
+    "version": 1,
+    "context_key": "context-register-ingest-paths",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/ingest-configurations/key-paths",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "f48e367c59d74c3d2db2611b5603e4cabd75a324a0eae1ee1bbc17f7ce1be125": {
+    "guide_id": 557,
+    "version": 1,
+    "context_key": "context-register-ingest-subscriptions",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/ingest-configurations/manage-subscription",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "02c7c27170498f0dfd0f97eb169871bed28a260cb42c3deacba5b36e988fdabc": {
+    "guide_id": 558,
+    "version": 1,
+    "context_key": "context-register-ingest-patterns",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/ingest-configurations/semantic-patterns",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "6db6a8f64eb93f8b32ff3d9051d5c3d7b118aadcddbe0c627a4e658a206edfb5": {
+    "guide_id": 559,
+    "version": 1,
+    "context_key": "context-register-ingest-templates",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/ingest-configurations/templates",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "2c679601d6cdb0f5aafa757ea3219de9c58cedfb3e48b8c2979d70107d491b55": {
+    "guide_id": 560,
+    "version": 1,
+    "context_key": "context-register-outgoing-templates",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/outgest-configurations/templates",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "e8a6e1408731d4a4266889ccfdade705de9f0e8c186c64572ca0d00b83fb6620": {
+    "guide_id": 561,
+    "version": 1,
+    "context_key": "context-register-outgoing-topics",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/outgest-configurations/topics",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  },
+  "b6dacb7ff1f29cbc6d35d074a98e368477a9e555d30bb45502affa7aa43a1758": {
+    "guide_id": 562,
+    "version": 1,
+    "context_key": "context-register-configuration-navigation",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/data-policies",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "configurationNav": true
+      }
+    }
+  },
+  "f20c1109c8f66a5cf55544de802531244d936dd7fa2c4fc98f079d5c382254e5": {
+    "guide_id": 566,
+    "version": 1,
+    "context_key": "context-register-offline-delivery",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/offline",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "section": "Reconnect and confirm delivery"
+      }
+    }
+  },
+  "4962bc2254a339a879bd631af08a84652a3f1d3525fe8d0c00483e12aacfefa1": {
+    "guide_id": 567,
+    "version": 1,
+    "context_key": "context-register-policy-filters",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/configuration/data-policies/new",
+      "route": null,
+      "role_key": null,
+      "state_keys": {
+        "section": "Filter rules"
+      }
+    }
+  },
+  "ceecd08e3179076e1fc5d461e76eabba7c0a3b758493967f71531838d1026020": {
+    "guide_id": 568,
+    "version": 1,
+    "context_key": "context-register-record-change-list",
+    "source": "Master Registry screen and controls · registry-ui-source/src",
+    "catalog_fields_confirmed": [
+      "title",
+      "purpose",
+      "steps"
+    ],
+    "mapping": {
+      "service": "register",
+      "screen_key": "/en/register/household/example/change-request",
+      "route": null,
+      "role_key": null,
+      "state_keys": {}
+    }
+  }
+}

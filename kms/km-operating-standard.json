@@ -1,0 +1,3653 @@
+{
+  "edition": "1.0",
+  "effective": "28 November 2026",
+  "sections": {
+    "review": {
+      "title": "Independent decisions",
+      "owner": "Assigned stage reviewer",
+      "steps": [
+        "Open the assigned stage and compare the submitted version, record reference, supporting fields or attachments, actor and event history. The creator and anyone who corrected that version must hand it to a different reviewer.",
+        "Record a reason for every decision. Return incomplete evidence with the missing field and the required correction. Approve only within the assigned stage. For registration, Level 1 sends to Level 2 and Level 2 may publish the household. Programme admission and payment each require their own decisions.",
+        "Keep the decision, actor, timestamp, version and next state in the case history. If no independent reviewer is assigned, leave the task queued and have the team supervisor assign one."
+      ]
+    },
+    "correction": {
+      "title": "Correcting Registry records",
+      "owner": "Registry supervisor",
+      "steps": [
+        "Before publication, the owning Field Agent corrects a returned intake, saves it and resubmits. Level 1 and Level 2 reviewers act in sequence using separate accounts.",
+        "For a published household, the linked beneficiary opens Complaints and enquiries and selects Registration correction. Staff acknowledge the reference, check the discrepancy against the master and escalate it to the Registry supervisor. The published record stays in force while the discrepancy is investigated.",
+        "Keep the case open until the custodian can show a supported master update and an independent before-and-after check, or document and communicate a reasoned no-change decision. A case receipt alone cannot close a correction. The MBR Officer reads published records and must use this case route for discrepancies.",
+        "For a specifically assigned fictional household, follow Scoped proposals on the fictional household to test a Rooms change with a separate reviewer."
+      ]
+    },
+    "admission": {
+      "title": "Programme applications and eligibility",
+      "owner": "Programme manager",
+      "steps": [
+        "Use the selected sandbox programme, its target type, current enrollment window and configured eligibility manager. Use an approved fictional household for household programmes. Check the exact identity or phone conditions enabled for that programme.",
+        "Save the application with the household and programme references. Run the configured rules and retain the inputs, rule version and outcome. The programme reviewer records admission or a reason for return. A Registry approval, a dashboard count or a submitted application alone cannot award a benefit.",
+        "If the target, criteria or required values are missing, leave the application pending and send it to the programme manager. Changes apply through a new configuration decision."
+      ]
+    },
+    "cycles": {
+      "title": "Programmes, configuration and dates",
+      "owner": "Programme manager and independent programme supervisor",
+      "steps": [
+        "The programme manager owns programme setup, forms, eligibility and entitlement manager selection. Before opening a cycle, enter its target group, currency, benefit type, start and end dates for registration and disbursement, and the scheduled run date. Use the sandbox programme record as the calendar.",
+        "Check that each window ends on or after its start, registration closes before disbursement starts, and the run falls within the disbursement window. Enroll a verified eligible test case during the configured registration window. Document the timezone and both boundary dates in the cycle record.",
+        "A separate programme supervisor records the configuration version and authorizes activation. Freeze the terms for a started cycle. Apply later changes to a new cycle; preserve the old configuration and affected references."
+      ]
+    },
+    "benefit": {
+      "title": "Entitlements and reimbursement",
+      "owner": "Programme manager and finance reviewer",
+      "steps": [
+        "For a standard entitlement use the selected programme manager's configured currency, fixed amount and per-member component. Record the eligible roster, cycle and the calculated amount. If the design or rate is missing, hold calculation. Never infer a rate from benefit history.",
+        "For sandbox reimbursement, use fictional vendors on the programme Vendors list. Match the claim to the vendor, eligible service, receipt reference and configured limit. Return duplicate or unsupported claims. A separate finance reviewer validates the calculation before it joins the payment approval list.",
+        "Retain the configuration snapshot and approved amount with the cycle or claim. Test changes on a new cycle before activation."
+      ]
+    },
+    "notifications": {
+      "title": "Beneficiary notifications",
+      "owner": "Programme communications lead",
+      "steps": [
+        "Send sandbox notices only for a recorded status change. Use the configured programme, event, recipient category, language and approved template. Preview with a fictional contact or the sandbox delivery log.",
+        "The communications lead drafts the text. A separate programme supervisor checks the event, language and destination before enabling the template. Keep the template version and resulting event reference. Leave live SMS delivery disabled for this exercise."
+      ]
+    },
+    "payment": {
+      "title": "Payment release and bank routing",
+      "owner": "Finance, Audit and final programme approver",
+      "steps": [
+        "Use a synthetic cycle and the configured sponsor bank, routing entry and currency. Finance checks counts, totals, duplicates, bank mapping and cycle reference. Audit independently checks the source list and Finance trail. The final approver records the release decision and reason.",
+        "A return stops release. Correct the identified issue on a new list version and submit it through the stages again. Only send the fully verified version through the sandbox payment control. With missing routing, leave the instruction waiting.",
+        "Keep the approved list version, payment envelope, routing reference, stage decisions and dispatch receipt together. Dispatch is acceptance for processing. Use reconciliation to determine the outcome."
+      ]
+    },
+    "reconcile": {
+      "title": "Reconciling instructions and partial payment",
+      "owner": "Finance reconciliation officer and independent auditor",
+      "steps": [
+        "Match the envelope, batch and instruction references against the sandbox receipt. Reconcile count and amount by currency and by instruction. Distinguish successful, failed, pending and reversed lines.",
+        "For a partial receipt retain successes, hold unresolved instructions and investigate only the unmatched references. Never resend the full batch or infer settlement from dispatch. Finance records the exception and Audit checks the reconciliation.",
+        "Close only when each instruction has a matched terminal outcome or a documented, separately owned open case. Preserve the original receipt and any subsequent correction."
+      ]
+    },
+    "reversal": {
+      "title": "Payment reversals and reopened cases",
+      "owner": "Finance reconciliation officer, independent auditor and final approver",
+      "steps": [
+        "Open or reopen the case against the original envelope and instruction. Identify each reversal by its transaction and event reference. Keep repeat notifications under the same event. Record expected and reported counts, amounts and currency. Hold corrective payment while a discrepancy is outstanding.",
+        "Finance traces the original and corrective receipts and records its reconciliation. Audit independently checks counts, amounts and the evidence trail. The final approver records whether to close, reopen or issue one specifically identified corrective instruction. Repeated reversals require a fresh decision each time.",
+        "Retain linked original, reversal, corrective and late-event references and the stage reasons. Exercise these steps with simulated funds only."
+      ]
+    },
+    "bank": {
+      "title": "Household payment-account mapping",
+      "owner": "Household account holder and payments verifier",
+      "steps": [
+        "Use the linked fictional household profile and its designated synthetic account holder. Verify the household is approved, match the member to the account holder and use only the sandbox bank and test account details supplied for that fixture.",
+        "Record the mapping result and a masked reference. Return mismatches or missing ownership evidence to the household. If a form requests BVN use a designated test value only where the fixture supplies one. Leave the field unanswered or return the case when none is available.",
+        "A mapping creates no entitlement and cannot release a payment. Restrict evidence to references and verification status."
+      ]
+    },
+    "consent": {
+      "title": "Consent and withdrawal",
+      "owner": "Enumerating officer or consent reviewer",
+      "steps": [
+        "Explain the sandbox purpose, the intended recipient, the fields to be shared and how to withdraw. Record the respondent's explicit choice and the applicable form or notice version before collecting or sharing optional data.",
+        "For refusal or withdrawal, stop the affected collection or future sharing, record the time, partner and scope and route any existing disclosure to the consent reviewer. Never treat a blank response as consent.",
+        "Retain the decision reference, scope and effective time. Review any new purpose or recipient as a separate request."
+      ]
+    },
+    "partner": {
+      "title": "Partner registration and access",
+      "owner": "Partner administrator and independent access approver",
+      "steps": [
+        "The partner administrator checks the fictional organization, responsible contact, requested service, data scope, consent binding and public-key fingerprint. Return incomplete or duplicate requests with a reason.",
+        "An independent access approver authorizes the specific scope and key. The administrator activates only the approved sandbox client after a successful test handshake. Keep the request, fingerprint, activation time and responsible accounts. Revoke superseded keys and never attach private keys to the register."
+      ]
+    },
+    "access": {
+      "title": "Staff accounts, delegations and sign-in",
+      "owner": "Service owner and identity administrator",
+      "steps": [
+        "The service owner authorizes the named person, service, role, record scope, expiry and business reason. A different identity administrator provisions the least-privilege role. Search existing accounts first, hand over an individual sign-in and test one allowed task with the assignee.",
+        "For application, issuer, client or callback changes, record the exact sandbox destination and rollback configuration. Have the identity administrator implement the change and the service owner verify sign-in and sign-out with a test account before wider use. Keep secrets in the identity platform.",
+        "Record the request, authorized scope, verification and expiry. Revoke access on transfer or departure. Approvers cannot approve their own work."
+      ]
+    },
+    "reference": {
+      "title": "Reference data, agencies and geography",
+      "owner": "Registry data steward",
+      "steps": [
+        "Select the active sandbox reference record by code. For geography, resolve state or FCT, then its LGA, then the matching ward. Use only an enumeration area assigned to that hierarchy. Match agency, relationship and inverse codes to their permitted record types.",
+        "Before changing a reference, check existing households, forms, mappings and reports that use it. The steward proposes a versioned addition or replacement. A separate Registry supervisor authorizes it. Preserve historical references and record the effective date.",
+        "Hold an unmatched location or agency for correction. Retain the code and hierarchy used. Treat displayed coverage as a reporting result."
+      ]
+    },
+    "capture": {
+      "title": "Household interview, roster and supporting fields",
+      "owner": "Field Agent and Registry intake reviewer",
+      "steps": [
+        "Use the assigned fictional interview and the current form choices. Record the survey sponsor shown on the assignment, the consenting respondent, one household head and the relationship of each usual resident to that head. Ask about shared residence and household arrangements. Check apparent duplicates before adding a member.",
+        "Record reported birth date or mark estimated age as the form allows. Separate issued identity numbers from tracking references. Record health coverage, shocks, living conditions, asset counts and crops as reported. Use the stated period in the field. Record the main income source as the largest reported contribution for that period.",
+        "Use unknown, declined or estimated only where offered. If a required answer cannot be established, save or return the incomplete intake. Keep sensitive values out of review notes. The reviewer checks completeness, consistency and the original field references."
+      ]
+    },
+    "income": {
+      "title": "Household income and reporting period",
+      "owner": "Field Agent and Registry intake reviewer",
+      "steps": [
+        "Use the last complete calendar month for the sandbox monthly income field. Ask the respondent for household receipts from work, self-employment and regular transfers for that month in the form currency. Count each receipt once. Exclude loans and transfers between members of the same household.",
+        "Record an estimate only if the form supports an estimate and identify it as reported. Zero means the respondent reported no income. For unknown income, use the available unknown option or save the draft for clarification. Never substitute zero for unknown.",
+        "Preserve the reporting month and source categories with the intake evidence. Income recorded here does not decide eligibility on its own."
+      ]
+    },
+    "location": {
+      "title": "Capturing a location and timestamp",
+      "owner": "Field Agent",
+      "steps": [
+        "Capture a fresh device reading with location permission, record its timestamp, source and reported accuracy together, and check the assigned ward. The sandbox accepts a device fix within 25 metres for the location exercise.",
+        "If accuracy is poorer, retry in a suitable location. If a better fix is unavailable, retain the measured accuracy, flag review and record why. Use a manual location only when the form offers it and identify its source. Never copy a timestamp or adjust coordinates to meet the threshold."
+      ]
+    },
+    "device": {
+      "title": "Offline household fieldwork",
+      "owner": "Collection supervisor and assigned Field Agent",
+      "steps": [
+        "The collection supervisor assigns the Field Agent to ODK Central project 1. Use NSIPA Master Registry Household Interview, form ID nsipa_registry_household, version 2026111304. The other household forms in the project serve different exercises.",
+        "On the assigned Android handset, open ODK Collect, scan the agent's own private setup QR, download the form online and check its version. Put the handset offline, enter a fictional household, save, reopen and finalize it. Reconnect and allow the queued form to send.",
+        "Match the Collect instance reference to the Central receipt and the native intake review queue. Retain form version, state and receipt reference only. Keep private setup codes and household values off the register."
+      ]
+    },
+    "cases": {
+      "title": "Service issues, grievances and escalation",
+      "owner": "Service desk and assigned service supervisor",
+      "steps": [
+        "Open a sandbox case with the service, affected screen, role, time, expected result and a non-sensitive reference. The service desk acknowledges it, names the owner in the handover record and checks the response and resolution due dates.",
+        "Escalate unavailable controls, overdue cases or unresolved discrepancies to the affected service supervisor. Update the originating case with the evidence, outcome and communication to the requester before resolving it. Keep the same reference on follow-up."
+      ]
+    },
+    "publishing": {
+      "title": "Beneficiary news and translated content",
+      "owner": "Content editor and independent language reviewer",
+      "steps": [
+        "A content editor drafts the sandbox announcement for a specified programme, audience, language, content type and effective date. A second reviewer competent in that language checks the meaning, dates, audience and linked action.",
+        "A delegated publisher releases the reviewed language version and checks the beneficiary screen. Leave an unreviewed translation in draft. Preserve the version, reviewer and published URL. Withdraw or correct stale notices through the same recorded process."
+      ]
+    },
+    "reporting": {
+      "title": "Dashboard, exports and AI-assisted guidance",
+      "owner": "Reporting officer or responsible KM editor",
+      "steps": [
+        "Use a named report or dashboard, set the programme, date, state and geography filters, and record the extraction time. Describe counts as the records matching those filters. Verify individual eligibility, enrollment and payment against their respective case records.",
+        "Use aggregate or fictional data in exports. A KM editor checks AI-generated claims against the current operating section and the installed screen. A second reviewer checks a changed guide before publication. Record the source, version and any discrepancy."
+      ]
+    },
+    "imports": {
+      "title": "Approved imports, mappings and transfers",
+      "owner": "Data Imports administrator, independent reviewer and transfer operator",
+      "steps": [
+        "For the synthetic bridge exercise select the active Synthetic Data Imports test only source, its configured destination and native template d8100000-0000-4000-8000-000000000003. Map Reference to synthetic_reference and Test note to note. Use the bundled fictional CSV or the sandbox connected synthetic CSV for this mapping only.",
+        "The import administrator validates the file and submits it. The independent reviewer approves the batch version. Only a separately provisioned operator with intakeSubmission:edit transfers the approved batch to the configured native job. A missing permission leaves the batch at its last valid state.",
+        "Reconcile each row to its native receipt. The reconciliation operator records an outstanding row and its reason. A separate import reviewer approves a correction or eligible alternate for that row only. Keep accepted rows and the original approval and job references."
+      ]
+    },
+    "integration": {
+      "title": "Registry integration and outgoing topics",
+      "owner": "Sandbox integration lead",
+      "steps": [
+        "Use incoming templates only for the mapped synthetic import contract. The integration lead owns the register, model, template and topic configuration. Outbound publication is disabled on the shared Registry.",
+        "Keep household registers separate from external callbacks. The team has authorized the KM243 fixture register to publish the two-field projection to its isolated subscriber. Follow the isolated delivery procedure to verify receipt.",
+        "For a routine configuration check, inspect Incoming templates and Outgoing topics with the configuration role and record the model, destination and topic state. Never count an incoming import receipt as evidence of outgoing delivery."
+      ]
+    },
+    "duplicates": {
+      "title": "Possible duplicate households",
+      "owner": "Registry reviewer",
+      "steps": [
+        "Compare the intake and possible match side by side using permitted identity references, member links, geography and source timestamps. A matching name alone is insufficient. Record which fields agree, conflict or are unknown.",
+        "Return ambiguous cases to the Field Agent for clarification. A separate Registry reviewer records whether the intake can proceed or should stay on hold. Keep both record references and the reason. Do not merge households during the comparison."
+      ]
+    },
+    "editorial": {
+      "title": "Reviewing and publishing a guide",
+      "owner": "KM editor, independent team reviewer and publisher",
+      "steps": [
+        "In the staff review register, filter for Independent editorial review. Open the guide, compare its submitted revision with the published version, and follow each linked operating section. Check the role, screen, prerequisites, decision and resulting state.",
+        "The reviewer signs in with their own account and records the guide ID, version, finding and evidence. Approve a supported revision or return it with the exact correction. The publisher releases the reviewed version. Reopen its reader page and text export to check the result.",
+        "For calibration, two assigned team reviewers independently score each of the ten listed pilot versions before reconciling scores. Keep review packets inside the sandbox and use fictional or redacted examples with local Qwen. A later guide revision requires a new source check."
+      ]
+    },
+    "scoped-proposals": {
+      "title": "Scoped proposals on the fictional household",
+      "owner": "Registry supervisor, assigned submitter and independent First Reviewer",
+      "steps": [
+        "The Registry supervisor provisions a dedicated sandbox submitter and assigns one fictional household with an expiry. Use a separate account for each independent reviewer. The sandbox grant permits a proposal to change Rooms.",
+        "The submitter chooses Open assigned household, opens the record, enters Proposed Rooms and selects Submit proposal. Retain the Registry proposal reference. A retry of the same value under the same assignment returns that proposal.",
+        "The First Reviewer opens their change-request queue and compares the proposal, the household, the New and Old room counts and the Stage 1 assignment. Record the approval request ID, task ID, stage, state and observation time. For a handoff test, leave the task open and reread the published household.",
+        "Use the Registration correction case route for beneficiary discrepancies outside the assigned sandbox exercise. The Registry Officer routes the case to the team supervisor."
+      ]
+    },
+    "isolated-delivery": {
+      "title": "Verify an isolated Registry delivery",
+      "owner": "Sandbox integration lead",
+      "steps": [
+        "Use the private KM243 register, hub and subscriber. The operator runs python3 /opt/openg2p-lab/km243/exercise.py up on the sandbox host. The internal networks have no published host ports. The versioned model KM243_EVENT_V1 projects only synthetic_reference and event_type.",
+        "Choose a fresh UUID. Run python3 /opt/openg2p-lab/km243/exercise.py send EVENT_UUID using that UUID. The subscriber completes a callback challenge before the Registry publishes to urn:openg2p:sandbox:km243:v1. Reuse the same UUID when recovering an interrupted run.",
+        "Run python3 /opt/openg2p-lab/km243/exercise.py receipt EVENT_UUID. Record the native outgoing message ID and PROCESSED status, the subscriber receipt ID and its UTC time. The hub and subscriber must report the same receipt, and the SHA-256 payload digest must match at the Registry, hub and subscriber. Return incomplete or conflicting evidence to the integration lead."
+      ]
+    }
+  },
+  "guides": {
+    "8": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "2": "4c8914f9122a95ce3658e5824d9d02dba8b728b486b0619e98e0a38cdb1beb95"
+      }
+    },
+    "9": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "2": "ce15b031f7c24ec1e77b23f67bd836c3384228e90629786f6181a34e82c37654"
+      }
+    },
+    "26": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "3": "535b5d9740c9710a917a372ca697255e7d92a70a7504fa5d9127c14de0250791",
+        "4": "6b3db513066de983226789ba0dea3a0f9f270d948f82cef3011a96f34955abc7",
+        "5": "3a173d6ecafd903804c9b42a2a731ec765ec81ed0d5d2d56432fb57404aef67f"
+      }
+    },
+    "27": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "3": "0fbfa8b1aa1169938e48fb56076aebb08e041bdf2a427fa3172b56129dd53c46",
+        "4": "bacab1738ab42ca6efdcf28eeb428ec9a90a1770f95b2e2e190a3982c130d0c4",
+        "5": "1fa9ec2c646c0921280148560e5320a419716d0b7527c33b4696eb5622210e82"
+      }
+    },
+    "62": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "3": "d21f2c222a8826d1e0a11e9765efa82c5c1dd1d3817e84c0b183eb82c762d47d",
+        "4": "31c984f590491589cd7665f23870bf2486830eae918294f02976c368a163ef29",
+        "5": "215409028f5f5ceda68c5e0a0c9600769b78be8d140f58306dc3a31a2ad2dd04"
+      }
+    },
+    "63": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "3": "7510311d1768c2edef9ac9f259c32bc540ab038fdb270b5109387d08d0fb5b40",
+        "4": "a4b372b60cbe4c0f3982d82fdf0d4243486c6097a777b4cf17fb2f2554b7c43f",
+        "5": "877bc9f4bdd097f62dc255bc779a8dab4fe1dd21c3af4d8c55c681de1cafee51"
+      }
+    },
+    "64": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "2": "938c41836802fb40ce3a99e3f6182da0f2fc92c11dffc8b56b88d5bce64f4f18"
+      }
+    },
+    "65": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "2": "4ae3390ddb4af9370c135eceebf77541b413a02450c918c81f8a46ffc163bf7b"
+      }
+    },
+    "66": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "2": "f912f2e9a16ff43e2f154f02a66c6549ec97cb495bd8b372d3b01ce52fd71b95"
+      }
+    },
+    "67": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "2": "bdd5d9d8cca07ca0e32d6f77fb85b533f611d8219bc63c20100b1cb5d189bc16"
+      }
+    },
+    "68": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "2": "e684c3f876e37e410dda9b1600165fb3c41664ebe6b4a3b537140bc85d1ab7f8"
+      }
+    },
+    "69": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "2": "7f99129b1fa80ec701c0d713fd7ecbf3e87e4d478b04320f64382d87bcf24170"
+      }
+    },
+    "93": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "3": "615e0440827faccf734e334e1da75ed96755acc8ebe9257c6d4291e2e38fd516",
+        "4": "e3cf43b8b3b3dc5ace47a4f3714bff711f5ec0c946d139c160c4d74da0f5a0d1"
+      }
+    },
+    "94": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "3": "a0a772871085a17389a69fb66a40fd1d1db571231288f0b440e12bacd66a3f88",
+        "4": "f05bc2ddf416909adce1b81e048bccf830cc6ae6ae7ed6eeb3a8df01b51713ce"
+      }
+    },
+    "95": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "3": "eae4876b1cd309bdbbe72a13466fb5b0a0a9651eb6945831ea7bec7f76428a13",
+        "4": "001665dfbd093ad18d3d696f23613c70449b5c1f1077c0065df2526de0d8f70b",
+        "5": "42432c9e397f9d64ed5aad71a936921cb6d6082160a7dfdda842e4b2a89b0bb3"
+      }
+    },
+    "96": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "3": "f20b13fdb446f289227a32d8062163175ff00235f8d6de2df3b24bd779f6fd4e",
+        "4": "37dc7b8a021f5c01f90ea5dca19e13105d855d90f20a46e3f1c4020776ebad5d",
+        "5": "6ade95a23fe11513bdd21da8bbf012adf5422f83edfd70dbed188d89c0bfd6b6"
+      }
+    },
+    "97": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "3": "dbe4b14df5e798e7a24b8db0d289438491b4ec87754f8928405c78e458207d0c",
+        "4": "16951ddc651ee0ff5ac40272eef046e02bf900433d281ef1b083553a9e770fb7",
+        "5": "d7a5c6b7c3987bc7c92c5e15d4f84ff21ef4b251436fef5af3c031bf6c27c91c"
+      }
+    },
+    "98": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "3": "1d6b490aa2b786ff5800fa52e69f6c312fe13354c41b7647545a9c5e12ed0ffd",
+        "4": "1b5714b88d5bad3179857cdfd8dc06cc1914ef0441e2192ca127eb931786a592",
+        "5": "776f7dfd93a30682406d8caf1e51acf06d07f7e3b61d2085e74bdaf5a9ec9c75"
+      }
+    },
+    "114": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "3": "345f2812ab1db273a0ecac4685c6cd4f1cd6317b1cbb13daf90984ff53065b28",
+        "4": "efaf5febc9bed81674afc59d22a6ecafedb18068e4d3351c143af133155fe191"
+      },
+      "version_sections": {
+        "4": [
+          "access",
+          "review"
+        ]
+      }
+    },
+    "115": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "3": "0224166700c88bb93402abe456c59f34affc1ff55f63d1a43152d202f588b442",
+        "4": "17f0099f82b7863672044ee327231f95ce9be9a5ec40f5427b803dc1c47a0731"
+      },
+      "version_sections": {
+        "4": [
+          "access",
+          "review"
+        ]
+      }
+    },
+    "117": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "3": "6f95f2680e37af7be98bba43e72c874cf401c190737af59a4342744a76f39931",
+        "4": "d3cb65bb5406dab3010495c9ecd288bb4427535160c42639d5017e6d14ef253d"
+      },
+      "version_sections": {
+        "4": [
+          "access",
+          "cases",
+          "review"
+        ]
+      }
+    },
+    "118": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "3": "9ea6fa250c361e451ef71c90bf094b381e7d8a0524782bf39b8365b91d66ebb1",
+        "4": "d66285f3af808c62f057d9e985daa1d5caf8c9ecf57244602b71374ebb64fb0f"
+      },
+      "version_sections": {
+        "4": [
+          "access",
+          "cases",
+          "review"
+        ]
+      }
+    },
+    "121": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "3": "94ec3000fee7571ccf19b0da61574ceb8262a64a1d25eabd8b886f54dd29d80c"
+      }
+    },
+    "213": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "2": "ee4fe655355b32f22f196f4b5d7c2b0fc5848795e6809bf69a5305934209bc60"
+      }
+    },
+    "241": {
+      "sections": [
+        "review",
+        "consent"
+      ],
+      "versions": {
+        "2": "f547b52613ebc89e483c22fac678fbb72ca15d5efcf546be8da7fb4eba484b1d"
+      }
+    },
+    "246": {
+      "sections": [
+        "review",
+        "access"
+      ],
+      "versions": {
+        "2": "433bbcac5671698041778276d04133e795e6fc927b12fdd59997eaddc2db808a"
+      }
+    },
+    "336": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "2": "5171f819f7d27067870b6190dc5ab79a54afb510f99e016cd9f6f9d4c96cd511"
+      }
+    },
+    "337": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "1": "9edfc633978ea05c418c09ec4aabee3b2d968c51059ca4b8bc6e0259dd2ed942"
+      }
+    },
+    "338": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "2": "00b88106bf8d12c53d97084d99950a09128ab5e0111bad8e5d380d7273d331b2"
+      }
+    },
+    "339": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "2": "9edaae64b704bf186cbc032c16d1bc3769b643d18c565854eccf0f7c31f12728"
+      }
+    },
+    "351": {
+      "sections": [
+        "review",
+        "consent",
+        "duplicates"
+      ],
+      "versions": {
+        "1": "cfd7e372bd8e257a6c1988d237574e7d41e5d0320ffb1414bb8d7af3ff96f0c8"
+      }
+    },
+    "482": {
+      "sections": [
+        "review",
+        "reference"
+      ],
+      "versions": {
+        "1": "433b9c5c201930e2ca0fc79dbed7b35aa9517c2c26011c5f31971204ace8e6dc"
+      }
+    },
+    "483": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "1": "3ce500c9287a1316752956a6e4c1a28eccc64957e42329fd58db7e40c7e44c55"
+      }
+    },
+    "485": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "1": "7322195760a5dfeae0a40628ef53026b698995e8e0f37ec68b416297d202d86e"
+      }
+    },
+    "564": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "1": "627d321ee9bfc0bb2f986a0f9d5d2cda14a22c3a4d2baf84dcabd0985d5afd03"
+      }
+    },
+    "13": {
+      "sections": [
+        "correction"
+      ],
+      "versions": {
+        "3": "91cafc6da2d7bec91e8875638da32554e56958243bc94c87abf1af5fc9d23b03",
+        "4": "ae577e54b12f26bbd8f3c9b369f695582ef6ed684f0b11cf732378e444bc6755",
+        "5": "a183ae60c9c4abccf2178f1c7616b9d012b8f1a14aa64a7bad071e16d4ef371f",
+        "6": "7cb24882f5b862f4b69fe798d76c16cecec99ad215af5edd9f468f7e1c094a00",
+        "7": "b640f8db0593983dd626ba455c13104c0e7d08cb45658c391a2c134f3f3da6f7",
+        "8": "5ca1b6b86dfee4bd43d5383e7fc5656a26297126f509447e8ffda4f121a342e4"
+      },
+      "version_sections": {
+        "5": [
+          "correction",
+          "review"
+        ],
+        "6": [
+          "correction",
+          "review"
+        ],
+        "8": [
+          "correction",
+          "review",
+          "scoped-proposals"
+        ]
+      }
+    },
+    "76": {
+      "sections": [
+        "correction",
+        "review"
+      ],
+      "versions": {
+        "3": "9afa0e33726faf4179f60ddc38a2d6e8474e093dfaa2eae9d7f88d41e69b32a8",
+        "4": "75ab41baca1e9d18297fc71b68a93ca5ecfcf3818eeada480052ce7c3b5ab889",
+        "5": "820149a000ef267a3101b7a3d6aaba22730f030656c29cdabd3abc2ee38a3b7c",
+        "6": "0edb9f93123577389c06c4b238170ea57abe0957203f26c32c6d0092445d7c6d",
+        "7": "ef4bc2c4a81809532523f0a6045b23c2c1faaba4b41522cba9b032f7c0084479",
+        "8": "69a4af71c895f357308133062ae945a3181066dd8fa7ad3a5546fea876058a9b"
+      },
+      "version_sections": {
+        "8": [
+          "correction",
+          "review",
+          "scoped-proposals"
+        ]
+      }
+    },
+    "77": {
+      "sections": [
+        "correction",
+        "review"
+      ],
+      "versions": {
+        "3": "3fe249dc1805dd3490c626552363ab4fec4bb6fd16e3ea7e06ed7ef231a8bfde",
+        "4": "7d869f627a8fa765d03a46dc8068a0e27fccdc32b1f21fef25b0c5094c4de0df",
+        "5": "4e90d638aa9d30f4b5f6179e30395ea2c47436dec329b25c42fba3be3019729a",
+        "6": "47c8de0ffdae4cfabae2168cd577426463f99654d32720dd0abe19eb7f9f0760",
+        "7": "3f72fd09e33c4ebbb01fa651188543d5a0564c1341afe310d441f8748d318712",
+        "8": "85884890ae8b228320baedc259a3da6f623d5207df04b0459b6253c51d046369"
+      },
+      "version_sections": {
+        "8": [
+          "correction",
+          "review",
+          "scoped-proposals"
+        ]
+      }
+    },
+    "82": {
+      "sections": [
+        "correction",
+        "review"
+      ],
+      "versions": {
+        "3": "85bee82c44e1cb8307d26adacccda38c891c985f1d2cf323d96b0623accd9e9d",
+        "4": "c47d52d2a982d2dd33576f198de4496c1b3ce739c3d1958d77c32bcf19824501",
+        "5": "f183f5af2e590a3c4d243226eddabf3ec2d519c12cca02ec6a7adc98937b1f96"
+      }
+    },
+    "83": {
+      "sections": [
+        "correction",
+        "review"
+      ],
+      "versions": {
+        "3": "dd7c29aff0a1cc6713dffc355e75f5d4f5c84eacc660f2bf5a5d69e6760660f0",
+        "4": "5bd510f918f2efdba02da8a17d1885c993c76a3c876704af2d01887bd59b9e58",
+        "5": "46afe4a581b054d32fc75f597d8f46c48f0e9393f28f865605c52cc567de137b"
+      }
+    },
+    "198": {
+      "sections": [
+        "correction"
+      ],
+      "versions": {
+        "3": "211517fecac594bd36460ba63c6e235b0c1c5796665beff6f10c087b99489f40"
+      }
+    },
+    "342": {
+      "sections": [
+        "correction"
+      ],
+      "versions": {
+        "1": "4d7a7096cc9139bd3890129a6887c27554ac88425facb57f494a0f29516ec571"
+      }
+    },
+    "343": {
+      "sections": [
+        "correction"
+      ],
+      "versions": {
+        "1": "d2aa1e02967f85527dd3f26c899f425798bff04a386f95ca644be44fe988888d"
+      }
+    },
+    "420": {
+      "sections": [
+        "correction"
+      ],
+      "versions": {
+        "1": "6f8565a264cc0c9c7b08f377ca8dd07ad4a0080eb14472128bbe309c8dc92ee8"
+      }
+    },
+    "17": {
+      "sections": [
+        "admission"
+      ],
+      "versions": {
+        "3": "3f3ed926b7b9c0198a05226d3298530d29a685d02a77ed12357de2ff508dea28",
+        "4": "1309abd0cd87bc552f86705aa28f24f677a153cedbd0b89c485a1d6fa215a552",
+        "5": "f72434066674045b994ea9b0cb07cc8504b96162909002bf0f7891c1ab2fe225"
+      }
+    },
+    "20": {
+      "sections": [
+        "admission"
+      ],
+      "versions": {
+        "2": "8613bccbc441db6c37856b00bd706734cfe5678cc5a2308645b46ac3b5e78ea2"
+      }
+    },
+    "85": {
+      "sections": [
+        "admission"
+      ],
+      "versions": {
+        "3": "f12ca5404fd294587ad6d79ec916857459c8f9d8c7d21999a7cc46a4215da516",
+        "4": "38afbd8eefb4b052b5c8cb84c40ce92fd09aba108884ccaaa70a8ccbc74256fd",
+        "5": "f7cdaac85188d570b03e04027ecbed8093a7647c8ea346f14d91c75edc6807a3"
+      }
+    },
+    "88": {
+      "sections": [
+        "admission"
+      ],
+      "versions": {
+        "2": "4bb669d1400b83d00db2fccf876991fe5ea27abcddfa066fc20bd1de29a19d76"
+      }
+    },
+    "199": {
+      "sections": [
+        "admission"
+      ],
+      "versions": {
+        "3": "e17814f6b6cbe1178b1bbf63d3e54a2ad3ae6b4f1efcda202b315af8dc95b384"
+      }
+    },
+    "218": {
+      "sections": [
+        "admission"
+      ],
+      "versions": {
+        "2": "98182debe775b3c23e8cfe306c85be5923a85966f81bf7081b3e2b40876f2e3b"
+      }
+    },
+    "301": {
+      "sections": [
+        "admission"
+      ],
+      "versions": {
+        "2": "9db3fa8c307458026994d27a0e215eab639dc693d2cb718354c7f718488662ce",
+        "3": "63b79248190f27e1e429928a6ae403626f2da803916918f790dce086b48771eb",
+        "4": "14545d8507f3905c354ba836fefe25a7c62c9027b56886ea4760db12d83df0a9"
+      }
+    },
+    "305": {
+      "sections": [
+        "admission"
+      ],
+      "versions": {
+        "2": "ca8ad9eb34ebf5470f950d7c444a5dda170529198e11601978f4f0661865232d",
+        "3": "381bbf70d9bd02ce876ca8493ec6c19327a35e2fc203056401c0bb93ef4d52d5",
+        "4": "c60fc7df5cd2f33f4bd5b3f442797c3479bd4d802b3c784ee943e5cb0122d7e2"
+      }
+    },
+    "306": {
+      "sections": [
+        "admission"
+      ],
+      "versions": {
+        "2": "b985cd48e7fffaee5c1d131ed659bcd54c89458462a01965d6c55d53afea5a0c",
+        "3": "978b23b661080e6ec28ac1cdb698b5269c1bf21a8765c06b90a9ed44557cab3b",
+        "4": "edaff2ab3cd581050d3ae55175366196a9064d11c57142620f0efebc2c8e6477"
+      }
+    },
+    "410": {
+      "sections": [
+        "admission"
+      ],
+      "versions": {
+        "2": "b5b2e60f2a23a32347a5e05102712d5db00c8c3cf74e96df6550ec75932fb12d"
+      }
+    },
+    "413": {
+      "sections": [
+        "admission",
+        "capture"
+      ],
+      "versions": {
+        "1": "87773281dcac672cc3bd2f7a38df41cd487ab988a3516933d3ef637892c1270f"
+      }
+    },
+    "21": {
+      "sections": [
+        "cycles"
+      ],
+      "versions": {
+        "3": "8c4e57a61deef844caaaed8471bc61f97798207cb0bf41a7e74813ddb8b1cab0",
+        "4": "264a8554e065cdca847f87eb7ec2750ef3df4bc4214c6983da971cbb6652ad2f",
+        "5": "d5a115f7b42cc46e422ca833ba72414beefab8e269b8843e589d42335a86a674"
+      },
+      "version_sections": {
+        "5": [
+          "cycles",
+          "admission"
+        ]
+      }
+    },
+    "28": {
+      "sections": [
+        "cycles"
+      ],
+      "versions": {
+        "3": "09bfc41733cf17df86daf410fbf436b1e8493cec8693827b73c1db9a17e2c0c1",
+        "4": "d5666b41d3e6e92487c263ede158908befc25295a38f0d6511f5cac4fef586be",
+        "5": "fc8a9dfe205eaef6b3f8642e9110a0315beaaea6d8920fd11fa3b65ca3ec322d"
+      }
+    },
+    "87": {
+      "sections": [
+        "cycles",
+        "review"
+      ],
+      "versions": {
+        "3": "f6c5fe984f772c08e0d74188d05bc73f1d9f04aed3bcbd631a359cc05fd4c627",
+        "4": "bcf12ee16171be49c194b16745391c80cc0610eb6fd51280aa75e93da5d381bc",
+        "5": "6f6a0b50747c44e88cf56fbbf031188b1e193101e2c0981a9f28bd838cb799aa"
+      }
+    },
+    "89": {
+      "sections": [
+        "cycles",
+        "review"
+      ],
+      "versions": {
+        "3": "7e0b276cc1fc71162478e882b083c0ef9f8ea212d7322bfb91366676054bd78b",
+        "4": "da165241a1371aaa568a74052e02772a6a8fed70230df1b810dde87d125f5177",
+        "5": "8f179ad24b46bed28dde1d65fe6cd94422e9004d11ddc886c9e74a659f740c3f"
+      },
+      "version_sections": {
+        "5": [
+          "cycles",
+          "admission",
+          "review"
+        ]
+      }
+    },
+    "99": {
+      "sections": [
+        "cycles",
+        "review"
+      ],
+      "versions": {
+        "3": "4662de0a533ef9851bd982d4b58a9516f5b6d39bcc4269c86bef617ad25e16ba",
+        "4": "3b5c838057ea667f1af6a3f296cc0666b986ae85d2bf36180cb30e544eb45cf1",
+        "5": "42d6483857be744ce29cafb10cc6881f6667055f65fd7594a4ba599aeca8dbd4"
+      }
+    },
+    "100": {
+      "sections": [
+        "cycles",
+        "review"
+      ],
+      "versions": {
+        "3": "b0dc3d65c0a36ba674e4849221dbccebc6051e355538ccc90ac9e96605f9f977",
+        "4": "f06bbbd386385709378eca9fcaf26beb9a93b6cbf2e7bde50a5b23c289ad0394"
+      },
+      "version_sections": {
+        "4": [
+          "admission",
+          "review",
+          "cycles"
+        ]
+      }
+    },
+    "127": {
+      "sections": [
+        "cycles"
+      ],
+      "versions": {
+        "3": "bffc375e76b7b4c178e293fb8dd1b7a63b2f83b1253fad664f6a95904cbc73d8"
+      }
+    },
+    "210": {
+      "sections": [
+        "cycles"
+      ],
+      "versions": {
+        "2": "65bc47d01d14b71f5742c50452dffd844181e8a13866d33076021c7308c4e6bb"
+      }
+    },
+    "225": {
+      "sections": [
+        "cycles",
+        "benefit"
+      ],
+      "versions": {
+        "2": "fd78d6b945d9f8275638fd7ee1028358b9bc3d039f7f7b42648d54a58ed27dff"
+      }
+    },
+    "296": {
+      "sections": [
+        "cycles"
+      ],
+      "versions": {
+        "2": "b5564f122c99dd1a5e3052cfb8f059118cff5a90c5d573fec354eea78e6b9c49",
+        "3": "60e506e1e621500596ef087fae422387088eaed45a1e09187b3a488627358a74",
+        "4": "f9944aa2c4e853a1f8d9e9b1722f54086fc56bf397979fe968772704fddc8e2a"
+      }
+    },
+    "374": {
+      "sections": [
+        "cycles"
+      ],
+      "versions": {
+        "1": "9da6d03302df4e4faf19df29e6c224028e10d5df5588782fb07932a1a8353277"
+      }
+    },
+    "380": {
+      "sections": [
+        "cycles"
+      ],
+      "versions": {
+        "2": "17e7bb1fe70eec862d72dd6755d2991c1cd22da13ee457eddb8f830d143fcb56"
+      }
+    },
+    "381": {
+      "sections": [
+        "cycles"
+      ],
+      "versions": {
+        "1": "55e4d512ba16e3196da62de52271b01ee6c1a46a962f46a72043e8f60caff551"
+      }
+    },
+    "465": {
+      "sections": [
+        "cycles"
+      ],
+      "versions": {
+        "1": "ddba3e6b02a2d1990e9bf063e43ad02d04c0b142bcdca8bf627cc758b501ebda"
+      }
+    },
+    "466": {
+      "sections": [
+        "cycles"
+      ],
+      "versions": {
+        "1": "61a15c056d1936110ee94ae543fc9adc7abb521b7b64b16dced3a147bf740aea"
+      }
+    },
+    "22": {
+      "sections": [
+        "benefit"
+      ],
+      "versions": {
+        "3": "1d4bd50dfbf3f447d8fa0fb6b2353ad37aaca3dc9599bb28461a210ef393ecfb",
+        "4": "95c9da6dcfb15831c7f5cef42492dd574c2921c293503f13767e72c173d4a098",
+        "5": "160f24cc290d33ffeb6879c53b9d596a6ad8f22d9bc50fb522eb34873911fbf5"
+      }
+    },
+    "90": {
+      "sections": [
+        "benefit",
+        "review"
+      ],
+      "versions": {
+        "3": "683bfb58762f5707c76c162dae8810b8bbd83714681ec81d86e011fa8bae58fa",
+        "4": "a7699b2f3c89754c75c58d6b3c8ebc9032f36488eb7b9f3f9bd9162ee6f146b6",
+        "5": "194ece4820c0f04e9be467a8a3ad31e886c667847d13de652f28d275bcd3c8a7"
+      }
+    },
+    "235": {
+      "sections": [
+        "benefit",
+        "cases"
+      ],
+      "versions": {
+        "2": "91bc779063d941fbb4514fe1c6a73d96ac083da19bfbc5117bfa6ffb02c81cc2"
+      }
+    },
+    "310": {
+      "sections": [
+        "benefit"
+      ],
+      "versions": {
+        "2": "01f2ee2512a4454ef2ee20c31d1ab454b0babc7e7c4d37eceea2ff8f9303fd00",
+        "3": "33b6ad8f25b783b19053035d10a926f64d4c0e9b5c5d0c36f447416fd09392fe",
+        "4": "29e5f0fa07944119db247c44c949d0fb48d6559ba2cec58f197f4986f611c723"
+      }
+    },
+    "316": {
+      "sections": [
+        "benefit"
+      ],
+      "versions": {
+        "2": "3e0db8fcd8708a23fa92910a2a206e28494fdff2107ffc1e0be169017e4750f8",
+        "3": "3ff00af6defb0446f027d8487ace060a3f3d3c4892edbfaedb7a7ba4892c38db",
+        "4": "b202208e9341cadcf1e5d0fd4e7b74e194334121e9f829fd6875021ad8b4c4fb"
+      }
+    },
+    "307": {
+      "sections": [
+        "notifications"
+      ],
+      "versions": {
+        "2": "3339531a505eaaf99524b66d631731221380b3c821f68bdb10d2ae247d9111bc",
+        "3": "677eb021c615aee4a48b7b4e0d03802a540fa001696de000063ca65fd3c654ec",
+        "4": "ffe9300b87dd9d28c379eefad8afd92f076b12a9ddaa1a4a2c9ca3399171a225"
+      }
+    },
+    "23": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "2": "75f765928e92f4920f1577c14200768b7512e36a62f07600f8b9e22465a088a9"
+      }
+    },
+    "91": {
+      "sections": [
+        "payment",
+        "review"
+      ],
+      "versions": {
+        "2": "99cc3b3f2a2edf817d19a6743f812c1feff7a3877fab271f083f1ea26eb30ba8"
+      }
+    },
+    "227": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "2": "8016aca15f5b5905a9e44c84ca314243372cf49f4fa121dea015323c95f68a58"
+      }
+    },
+    "386": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "4": "6ea9fbff7c859e089f4fb087bf8d56b447540efa2f8a3fa29ba53f382deb9121"
+      }
+    },
+    "387": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "4": "d020fa2326ab63df08681989b1d0fb1590c319834cae49210395afd191c90e14"
+      }
+    },
+    "388": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "4": "c1987f2aa97ef7a8b6a9eaac597bf53c8939b0e74e99c26d7c3d59ffcb585b8b"
+      }
+    },
+    "389": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "4": "2a44d70b6c8919bff33fd66fa7ba9b61964ef49cf32ce8c121531a26248d3af1"
+      }
+    },
+    "391": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "2": "e17dd8af360652c8e14fcf82ff2648cdccdd31c41e6002a4937c73fcd33aa0a7"
+      }
+    },
+    "393": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "1": "f0049cda4a1c66e89703e1ebe1461c9f8d205f4890719de69b7ccc746055af1e"
+      }
+    },
+    "395": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "2": "5079778ae9166221815b701c08de84cc20c73b9b50be27d4d1af7b89c5b84eca"
+      }
+    },
+    "408": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "1": "5b2c268b96b9f5f9949a7810ab04b531a122b994d948cb36aea7112cab50cde7"
+      }
+    },
+    "415": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "2": "62bdda7d2ac024e9ac1b4e4abc1a6bdc2dbfae66b7d9655e67157fffc6b8d841"
+      }
+    },
+    "430": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "1": "c2deb92e4e3a76815717ec107a92c2da956b8c17a9668feeabc82535499f9b33"
+      }
+    },
+    "431": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "4": "af99796aa39c92083eaadea886df22b094890ca48ad99d75bb223ba7ba6c2e66"
+      }
+    },
+    "437": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "1": "8963dd58d69d6d45b970786487787e5f321986473f27a41a96d6233f5062e90f"
+      }
+    },
+    "24": {
+      "sections": [
+        "reconcile"
+      ],
+      "versions": {
+        "3": "4cae5034c9656ab80507b268c31b1dfd56e9bb64a49389a978bf8fdf9efcb957",
+        "4": "11956185ac18cbb18ccbd7c276fef537f9c57ef7baa2deb442581d99c67edba8"
+      }
+    },
+    "92": {
+      "sections": [
+        "reconcile",
+        "review"
+      ],
+      "versions": {
+        "3": "8268cc9864c4a4be12e405a623fb52a0e5398af16c9844040439d1fb1f9710f8",
+        "4": "893472e691a0f59697d04d5ae2fad3d43b560ffb27af720be674ab38862ed0c2"
+      }
+    },
+    "436": {
+      "sections": [
+        "reconcile"
+      ],
+      "versions": {
+        "3": "5a029a4004278a6cc319ded30d2eb799183ae70c1b8184ee8dfe83b40ddf2c07"
+      }
+    },
+    "486": {
+      "sections": [
+        "reconcile"
+      ],
+      "versions": {
+        "1": "9cafaaa2ee131d46cb3100c3d25faa826ee94e77d185d0eae0ae86ba130a2ec8",
+        "2": "1ebe3fcc62ffa915e1d0f79d1d86e63ed4aca53068d0d2460042fb320135cd63"
+      }
+    },
+    "487": {
+      "sections": [
+        "reconcile"
+      ],
+      "versions": {
+        "1": "6f8d599589d7f25af85bfbf2bb0a3ecd4168a0940f1bb5b0d72978f9394d1949",
+        "2": "e8b270c046e192d984b591891ab3697932bcf899b671a54c633f5c1843ac7b89"
+      }
+    },
+    "488": {
+      "sections": [
+        "reconcile"
+      ],
+      "versions": {
+        "1": "62ae2fbc2545b9e67b04575a82c5601bde766957754c717a53eb361e7a06523d",
+        "2": "8e616eb619d42c31a0c3febb0a645ad105e223abb751cc632dab5ba52d775b6b",
+        "3": "e25f9f3b9b77386e183a6c4aa534b007326bb7db99e4fea64eb9933a8944aa64"
+      }
+    },
+    "489": {
+      "sections": [
+        "reconcile"
+      ],
+      "versions": {
+        "1": "dc461ccd67d8d6bbadc7228f9fdbd4f4b50fb910f32fae906fa91fdf149bbc00",
+        "2": "b351fc6252e7f8d08f855391ebcba9d8f7aa9165411f9c1768d6ce3b4e550f4f"
+      }
+    },
+    "490": {
+      "sections": [
+        "reconcile"
+      ],
+      "versions": {
+        "1": "aab613d7dfbd34e3b0864a571f6e75bfa18cd3928fbf7a2f253078f23b4ea03f",
+        "2": "1a891f5130d066884add631ff2fd4c0ad2dd9e8b7576656bf78053118e28bace"
+      }
+    },
+    "491": {
+      "sections": [
+        "reconcile"
+      ],
+      "versions": {
+        "1": "1103e90e6888fcd1ed50e80dc5020c999db75ea2919077099913516d67b25e0a",
+        "2": "288c88ed6af42945901f397f2de90ed4a257179c77d1d27dfd311b560edd12ce"
+      }
+    },
+    "492": {
+      "sections": [
+        "reconcile"
+      ],
+      "versions": {
+        "1": "04bd809be420187df8357ad4e2ec74d3103821b4063e69d48050fc9f3b0fb52b"
+      }
+    },
+    "439": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "10": "f762604a97dafa9ff37410b6d55a92b08ed8c8c5f4924d13ed6771e4d8a64b44"
+      }
+    },
+    "440": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "9": "8cbfd9f62242ac71a0aeb3e36a5b5cd770401fdcfb0f6bb3d9017a0de4ea65fe"
+      }
+    },
+    "441": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "9": "b687ded4574a7c13f97e241c584b3221b7d0cc8a1c7ac563189a5eae12968be5"
+      }
+    },
+    "442": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "11": "841b173a5af988df19f80e6b18735765e9d494b8242ccbd6c66dd130bb2c22d8"
+      }
+    },
+    "443": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "10": "e82da33cd8b90cd41c87005307aa2cd3e4bf6f345ad8457ccd9194adf7c52fca"
+      }
+    },
+    "444": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "9": "4392c2d09cebbc6abf5c5bdf81605774cdc89836ef2543a0802abc49f7dd5387"
+      }
+    },
+    "445": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "2": "3f9c05e016efb3435536993d793d05053c449ff3560c2cc06d45eebcfc37c30b"
+      }
+    },
+    "446": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "4": "8f6874e86a598ec44fcbee7315e6153b266b30f094137bd16b95d87d246cea50"
+      }
+    },
+    "447": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "2": "7750026352467131049a3d425a8a6cfb5e7fe7444d050cfaa328659c46c3cce9"
+      }
+    },
+    "448": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "5": "2039b4bb16f045317bb2df532f94324b33cc6e9795888212ffa8fc140fb92a22"
+      }
+    },
+    "449": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "2": "96c99e3b29670dcc49dee7bed58dfb4b4f6f3bae1d070d507c2e1d04cab79241"
+      }
+    },
+    "450": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "3": "4d38543a8abb6f2bad1b4e08a7eeae07a2292a4419a9a4fcb2263a9990167a27"
+      }
+    },
+    "451": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "5": "b9196bcd201348aa02528bd3224070874cadfbb21c4deb7d0b97e9e3d1827ac0"
+      }
+    },
+    "452": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "1": "21d57b4b1d9aaa8b87e4420d8f36c1f89b597613718a3c2553852fca643d1ab5"
+      }
+    },
+    "453": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "1": "a1acc092dfe416c278e6d6601e0da5f322e7b65d9d8d167842ce6fe234046961"
+      }
+    },
+    "454": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "1": "adfee5f5e9ebda0072bb2bad0744736d84c0abdbf3b43be8a8828f0d31b79b4c"
+      }
+    },
+    "455": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "1": "8aba09766335dfde48a0f407cce66f603af8a6abfcdecd59d03f738c20d4f91c"
+      }
+    },
+    "456": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "1": "8bd508bc3a51c3710a2d9483aca97bbb19a3079218fd0e4d955473b3cb8a7c2f"
+      }
+    },
+    "457": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "1": "326046d9ebd74a7374a499e60d6eb3c86e8632c01feef1fe50cb24da751c3cec"
+      }
+    },
+    "458": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "2": "914a3b54e77c8d01c3e65e8ba0ebcdcbbe0239ea70320cf6c26f3012692fec68"
+      }
+    },
+    "459": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "1": "d8f94eb83f2199557abd58c34f8e3ce7d3386a5884d71a29870b22dac7363266"
+      }
+    },
+    "460": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "1": "f1344dd08f9d0494e70771cb2a0496bd1770fc9a5b96d1cb88511702ba1a16af"
+      }
+    },
+    "461": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "1": "9218e96481c02dfd3f44c1faf88d722ce0ba9509d1511e5949b14a5e754bf5ab"
+      }
+    },
+    "462": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "1": "ff6c3efc833ce85dead7995e6471fb062f2a295e0720caff2531878107f14e2d"
+      }
+    },
+    "463": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "1": "992b3481e144db478e911ed4aa8f68a6e1bef18267038e75a95db3b88101a6e2"
+      }
+    },
+    "464": {
+      "sections": [
+        "reversal"
+      ],
+      "versions": {
+        "1": "ef026af34ca7fd149c808a2745a985ed620daa240e398c869c16d74d45c28712"
+      }
+    },
+    "234": {
+      "sections": [
+        "bank"
+      ],
+      "versions": {
+        "4": "2e70e681f17527a4085a0d2ae24d76ec5f659e75238c257dae12fa7ca75b0ea2"
+      }
+    },
+    "496": {
+      "sections": [
+        "bank"
+      ],
+      "versions": {
+        "1": "e083c402a6bed091cfbd967831f2e61e4c0206ab2fbf37a6b27bd7f7e076471b"
+      }
+    },
+    "43": {
+      "sections": [
+        "consent"
+      ],
+      "versions": {
+        "3": "e96643deb1a5f3f9d494e4613163a66350e80330013643496869eed96c089f85",
+        "4": "0d45c912ff48757aefa8f7d4b3064a0cd63fb9323fb3a4873ce78c7232bdb8a9"
+      }
+    },
+    "44": {
+      "sections": [
+        "consent"
+      ],
+      "versions": {
+        "2": "e8bd45f3155c9069e8d8e54599069959f99171016c308be95acfe84a61079956"
+      }
+    },
+    "133": {
+      "sections": [
+        "consent"
+      ],
+      "versions": {
+        "3": "64819948c0c6ee022fecdaae05d635c6823c5ba1b3adf6279656d6d56c04e6a6"
+      }
+    },
+    "260": {
+      "sections": [
+        "consent"
+      ],
+      "versions": {
+        "2": "1c6ae90e9421c8b145aacb73d2141818ca8cdb7c6138ebe3654efed5261d6727"
+      }
+    },
+    "261": {
+      "sections": [
+        "consent"
+      ],
+      "versions": {
+        "2": "ab77060339c6912dbfa83bc2ebb4911655ac1e018c229fcbc1f6bad6826c4288"
+      }
+    },
+    "262": {
+      "sections": [
+        "consent"
+      ],
+      "versions": {
+        "2": "d40559fe4f9d9ae9f3ba2be4b8b4a58aa8a1d7c4d19231f24ad15b1deb9732f1"
+      }
+    },
+    "327": {
+      "sections": [
+        "consent"
+      ],
+      "versions": {
+        "1": "33a77bd98b10369f238ccb7ac69ff2048becb7d401b2228e0db5f7dc4f06f6e1"
+      }
+    },
+    "398": {
+      "sections": [
+        "consent"
+      ],
+      "versions": {
+        "1": "d1f62454adb4bac52ba0c2a6d49d7af13a79c50f13e9902c13ac768f3561b31a"
+      }
+    },
+    "41": {
+      "sections": [
+        "partner"
+      ],
+      "versions": {
+        "3": "a58293ec4d7ad0e0e20858e8bd5ecbcca2f3b7a42625c3e04c6c67aaf3e61733",
+        "4": "5337fcf6e398728e00a797a1908a1819acb7891c022c462406f72dbe104048f3",
+        "5": "29a5889e4939010b9cbcfe5a057068b3bf098f80a896d428482a41ab6c4b6eae"
+      }
+    },
+    "132": {
+      "sections": [
+        "partner"
+      ],
+      "versions": {
+        "3": "e49b8c7b5bf55cc8528b8259cdd5b749ed13a2dc9f421dcaa2447b4e027facbf"
+      }
+    },
+    "263": {
+      "sections": [
+        "partner"
+      ],
+      "versions": {
+        "2": "1aaa7e52cdd215f6a430b38be6828ebd18957753a634b515baac57a1f3bfc505"
+      }
+    },
+    "47": {
+      "sections": [
+        "access"
+      ],
+      "versions": {
+        "3": "6dc7fef7d868207676125199004139237bf0acc2057920c8369e6cc10909be4c",
+        "4": "95aabf60a69a9f1d1ea9cee442e3835869aae01d3c85ff8cd627eded4920d1b4",
+        "5": "0c5d03fe355add7d68d09c5bdb2e71ed762688d3387abd0a1d16c056beea9bf1"
+      }
+    },
+    "48": {
+      "sections": [
+        "access"
+      ],
+      "versions": {
+        "2": "fd984be654925093fe6e7bd97e7f91f0cec680abb4ae3fe3a512e7ef89f557ce"
+      }
+    },
+    "135": {
+      "sections": [
+        "access"
+      ],
+      "versions": {
+        "3": "9cb00245dc9863d024ccfca839ac034d3df995110565405afcdc6990365607d6"
+      }
+    },
+    "265": {
+      "sections": [
+        "access"
+      ],
+      "versions": {
+        "2": "15f3d07d9e308f2436438ffb8dfc9f21c9de04bcc048d7811820f384ea5698be"
+      }
+    },
+    "266": {
+      "sections": [
+        "access"
+      ],
+      "versions": {
+        "2": "a58e19e499d37ee313897adce6a5c769338c8921276192e9e201bef26c3119a4"
+      }
+    },
+    "348": {
+      "sections": [
+        "access"
+      ],
+      "versions": {
+        "1": "bc3a7543bec083eded285a2f36bb71a2b5074a8e4486b5a59fd264633afaacf7"
+      }
+    },
+    "369": {
+      "sections": [
+        "access"
+      ],
+      "versions": {
+        "1": "1829da78512fb1e5103325669f0117ad0aa8b768586297497aca08918c0f75fe"
+      }
+    },
+    "384": {
+      "sections": [
+        "access"
+      ],
+      "versions": {
+        "1": "65c61c139e24fed993902e39ffa27ebb3e285b8d4969bab00d419c7e72deacf4"
+      }
+    },
+    "563": {
+      "sections": [
+        "access"
+      ],
+      "versions": {
+        "1": "f21a842aa2095a7ecc2a2304afa64d0eb948b8dca4d251785d7e74d574c46eba"
+      }
+    },
+    "107": {
+      "sections": [
+        "reference",
+        "review"
+      ],
+      "versions": {
+        "2": "cf19dce9d0d8926e59f7e573eb97e8d4f5b3146f746061228f1b16889687fd78"
+      }
+    },
+    "108": {
+      "sections": [
+        "reference",
+        "review"
+      ],
+      "versions": {
+        "2": "ae6270dab06ea9dd5221b5c10a892567c348b8cb342afb57954cbb76cddbcaa2"
+      }
+    },
+    "109": {
+      "sections": [
+        "reference",
+        "review"
+      ],
+      "versions": {
+        "3": "add72c7bf99f1849e442520a3fea73f757d0d9f0ec9cdb2120e20eb54e0fd2cd",
+        "4": "ed012e41c2336c13ee3aa8ca5c3be4315b095aa6824f2e0b78ae080406d6e9a3"
+      },
+      "version_sections": {
+        "4": [
+          "reference",
+          "reporting",
+          "review"
+        ]
+      }
+    },
+    "123": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "4": "a9a061ae3fb4af1945c95bc0b7e4113ab8821377b80ef4eb6eecab90313c0663"
+      }
+    },
+    "226": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "2": "4d57c3ec6310719fc1c99665034623f02e215dec18ea14d5263921780a42b8fa"
+      }
+    },
+    "228": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "2": "20852328a2255b10c3d6729bdd873ec910f8fa2573aac921c8f9bc2bdeb7bf9f"
+      }
+    },
+    "229": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "2": "3d6523aff295bef6d0fdf5668fc4b537fc35768f02621bbbaa27e1455dab3c87"
+      }
+    },
+    "416": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "1": "9c2b0c26afec2c2487020207d6122ebef3e3fdd2eb1d619238c0c21506b9b566"
+      }
+    },
+    "417": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "1": "e5a830e99c4c789919becb5626121bbda1d4ed9e872f36557612c232b55ac624"
+      }
+    },
+    "418": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "1": "0e480530866bd803750affad717ff8011a487269bab95e403e2cf0f7367be6e6"
+      }
+    },
+    "471": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "1": "a3c31d942ef5cc01200ebf293c8cd23f00bb3711249685f366e7a62bcf7182fb"
+      }
+    },
+    "16": {
+      "sections": [
+        "capture"
+      ],
+      "versions": {
+        "4": "34b6ffa693f90d72f588ea7492c76f6d2cbe85652e961d050755c3c2bdec1957"
+      }
+    },
+    "31": {
+      "sections": [
+        "capture",
+        "consent"
+      ],
+      "versions": {
+        "3": "ce252932cf97e573ed26c8d2bf8772029f9cc339bf423eb80fabec1be9e6a634",
+        "4": "0ae51dc4dd7099b82e827f210913827e0dd6a5aa98c698afb56fdc89cfad0d59",
+        "5": "4e25843bd2c08c0faa40b676694215458e7690e8812245797f21985314b35617"
+      },
+      "version_sections": {
+        "5": [
+          "capture",
+          "consent",
+          "device"
+        ]
+      }
+    },
+    "71": {
+      "sections": [
+        "capture",
+        "review"
+      ],
+      "versions": {
+        "3": "ed56e715a437e590a4cb1a1e2cbb142017c558f1381a7f45556ce6294b0c4e10",
+        "4": "3ddd8ae7d5ad5af974dffee1eba4b658e32274cfbf0d1021cf844901221a8961"
+      }
+    },
+    "72": {
+      "sections": [
+        "capture",
+        "review"
+      ],
+      "versions": {
+        "3": "91815503222b5c3addc4179ab9d2034b97e40e7ee1bb134ee6da3e9681937841",
+        "4": "c6b05cc9e38b0c70d086e51956ba29621d34d0276174fd1292ab49ba01f4b7b0",
+        "5": "503ea1b020e277524d8d63afc445ed42f543e689d0664df005992abefd989848"
+      },
+      "version_sections": {
+        "5": [
+          "capture",
+          "correction",
+          "review"
+        ]
+      }
+    },
+    "73": {
+      "sections": [
+        "capture",
+        "review"
+      ],
+      "versions": {
+        "3": "e430ebc564fa4b7eacdc27168c789e212710aaca596a07af7a3786806e92d87e",
+        "4": "7faaf8339685b072036b3c321b410a6b5756ef530468b3dce079eca09fd70ecc",
+        "5": "97d1a6c54e1c0870f15823cb64e9ab7a68e08720aa31b0dd5670bf9a3297fba7"
+      },
+      "version_sections": {
+        "5": [
+          "capture",
+          "correction",
+          "review"
+        ]
+      }
+    },
+    "75": {
+      "sections": [
+        "capture",
+        "review"
+      ],
+      "versions": {
+        "3": "15f2424485c3e219fbb803be35d7e3781a26722577286dd893836661437330f4",
+        "4": "48d5ca128025c08c8ec45987428768c35ebd020587bbf3b83930f66506b757c4",
+        "5": "f572ca6580dda1866816cdc8cdad700560c51605745d48f5b2677166f8696d7e"
+      },
+      "version_sections": {
+        "5": [
+          "capture",
+          "correction",
+          "reference",
+          "review"
+        ]
+      }
+    },
+    "79": {
+      "sections": [
+        "capture",
+        "review"
+      ],
+      "versions": {
+        "3": "53fa88f7f7ce344a133785cbf219f890bcec9c957b68026d4eda7d865337f1f7",
+        "4": "e55b8c9c16b8361c5623e1e34085e89d7dd629b252a7cb1b4216abab2838f64c",
+        "5": "732eb81d5b799ee54c70bdf66638cf76e64bb240d543c28fb728e39717fa318f"
+      },
+      "version_sections": {
+        "5": [
+          "capture",
+          "correction",
+          "review"
+        ]
+      }
+    },
+    "80": {
+      "sections": [
+        "capture",
+        "review"
+      ],
+      "versions": {
+        "3": "e26816370f7a26bb93a952fa3ca8e8b31f5fe841e50c5d2db9d5e903f72b8e6c",
+        "4": "0ff8b013428b1c5051d6c693d3c32ef47cbee4cc7395bfcb661fc49a2e5869b7",
+        "5": "079e96f20545afa8f6c1b4a70d441777a629648dcaac9ce3bad84406c363d15c"
+      },
+      "version_sections": {
+        "5": [
+          "capture",
+          "correction",
+          "review"
+        ]
+      }
+    },
+    "103": {
+      "sections": [
+        "capture",
+        "review"
+      ],
+      "versions": {
+        "3": "ff79ddf2ba4e0dcdaf02296aecd9853c9f11808c912a4ca4cdf5bf4ffa7f7e97",
+        "4": "433616f7047a009f48550b2eb49023315350106cc461ce717661b05a6efa0621",
+        "5": "e567ecf74d7eaad21c7e259d13f96c696becbc2baa8871173a393edf3ee07899"
+      },
+      "version_sections": {
+        "5": [
+          "capture",
+          "consent",
+          "device",
+          "review"
+        ]
+      }
+    },
+    "104": {
+      "sections": [
+        "capture",
+        "consent"
+      ],
+      "versions": {
+        "3": "db27634c51129d43f73bec7ee8ea57b65ec82510fc06144cb64296cf4abfc99e",
+        "4": "c182b29380e2aa4afe9298e47a98f017402ddeac55e0832be1411cc9172a8b7a",
+        "5": "55b564c9f8d8fc242e74802aeaf01facb1530ed2d2bd38f6e20cf98c73f583f8"
+      },
+      "version_sections": {
+        "5": [
+          "capture",
+          "consent",
+          "device"
+        ]
+      }
+    },
+    "120": {
+      "sections": [
+        "capture",
+        "consent"
+      ],
+      "versions": {
+        "3": "da8187f8968f70010eaef5dcf59f6f73e63d9e2ebbbb44739d64e187267b6a12"
+      }
+    },
+    "325": {
+      "sections": [
+        "capture"
+      ],
+      "versions": {
+        "1": "2fb44ade3090bdad044ed9ac44a8b531515fb0ef2f78e4598cc7aff3dab3592f"
+      }
+    },
+    "329": {
+      "sections": [
+        "capture"
+      ],
+      "versions": {
+        "1": "dc96e049e54ff08b23641b4cbfc8e61cc4ec89912d41f49c91c098190f7aa81e"
+      }
+    },
+    "330": {
+      "sections": [
+        "capture"
+      ],
+      "versions": {
+        "1": "834dbb3f9d04b32eb2b86c8dbe9bf34f58aaf2db332fa9a04f96dcc2cb1c63af"
+      }
+    },
+    "352": {
+      "sections": [
+        "capture",
+        "bank"
+      ],
+      "versions": {
+        "1": "02346b13ff2374306232a84568630328da77ce39a79c1da4f3dc571b8da8fe93"
+      }
+    },
+    "353": {
+      "sections": [
+        "capture"
+      ],
+      "versions": {
+        "1": "bdd20c53e0c8c7ec63c796fcf00b2afbc356472e009d4a259cba6e7bc04c167e"
+      }
+    },
+    "354": {
+      "sections": [
+        "capture"
+      ],
+      "versions": {
+        "1": "3af86281795137bbfc14c09d0810b8cc9e8cdf307a8650dc512495595669b79c"
+      }
+    },
+    "412": {
+      "sections": [
+        "capture"
+      ],
+      "versions": {
+        "1": "3619679298732cff878a6dd18cd9fc2e7d85818da7e7647116c572e0f73b1b4b"
+      }
+    },
+    "472": {
+      "sections": [
+        "capture",
+        "consent"
+      ],
+      "versions": {
+        "1": "acf062b0c1290b3842205cecb57580a8bbacd13217633d477f320165724cda7e"
+      }
+    },
+    "473": {
+      "sections": [
+        "capture"
+      ],
+      "versions": {
+        "1": "659eec4088f07a8a0910df84bfa32cb6a92af2fc894e9f7e8598f5048e323c2b"
+      }
+    },
+    "474": {
+      "sections": [
+        "capture"
+      ],
+      "versions": {
+        "1": "38e0caa715a6e95c4469bd36d1fb494245015413364a768c7ccfdfa393ddfc9f"
+      }
+    },
+    "475": {
+      "sections": [
+        "capture"
+      ],
+      "versions": {
+        "2": "6a815a1417d38f19a09c2079e53e496ad9c914563f1356821d8a437d72ea47b6"
+      }
+    },
+    "476": {
+      "sections": [
+        "capture"
+      ],
+      "versions": {
+        "2": "33a876c6dfddf6bed01c6a1432363421186cd72d443ffcaebea7be5c6e801f09",
+        "3": "002f7a60ff726fdb9000c1df915a59905929b080fb084be0990f93cd9dda49c2",
+        "4": "07d3be1a686df4bc720d2db7900504f70d5750a6da12200fec831220973655cb"
+      }
+    },
+    "478": {
+      "sections": [
+        "capture"
+      ],
+      "versions": {
+        "1": "65cdc6bdf2d965d8ed24987509b517077b464c566ce96478fcf3abdc191c6f12"
+      }
+    },
+    "479": {
+      "sections": [
+        "capture"
+      ],
+      "versions": {
+        "2": "774693e07c71eed505a60d7217d46ca3a2b34c1a2590878e2ba33a5046264e7a"
+      }
+    },
+    "480": {
+      "sections": [
+        "capture"
+      ],
+      "versions": {
+        "1": "dda2b35f7521b044e071cdf9409318d5fea71f90e57eab0682958666109efb56"
+      }
+    },
+    "497": {
+      "sections": [
+        "capture",
+        "income"
+      ],
+      "versions": {
+        "1": "8a5101e16d88d4881774ffeef2efbd49cef2b32cd300e06a72373de5445c92c2"
+      }
+    },
+    "498": {
+      "sections": [
+        "capture"
+      ],
+      "versions": {
+        "1": "338115f797fcd51526ca6e0bd7914777883370c3fc50a5480f5db7a36176aaa1"
+      }
+    },
+    "499": {
+      "sections": [
+        "capture"
+      ],
+      "versions": {
+        "1": "8e42935f5edb50183087fb863c7cba601e6f37910536b61bba141cb974ff743b"
+      }
+    },
+    "331": {
+      "sections": [
+        "income"
+      ],
+      "versions": {
+        "1": "e1b5a926cd38c0c6a27d5f4b8d875723d5fcfa227d8bba023364f6c42fb03f63"
+      }
+    },
+    "477": {
+      "sections": [
+        "income"
+      ],
+      "versions": {
+        "1": "6a6747738ebb47128446ef279d97f91951bc7d2128689d3a63590bdb8db66d7c"
+      }
+    },
+    "470": {
+      "sections": [
+        "location"
+      ],
+      "versions": {
+        "1": "d6d4c03f51bc96f8a96cdf98cc7416ae0734fa1518f2c8b4a663332e881fc092"
+      }
+    },
+    "495": {
+      "sections": [
+        "location"
+      ],
+      "versions": {
+        "1": "41ac843e629c62568d3a73aaf9ecabdf959cc90d439b5d7dbc2d3f04137031a2"
+      }
+    },
+    "30": {
+      "sections": [
+        "device"
+      ],
+      "versions": {
+        "3": "e772ccca2eb57d2105dcbff212fb2462f7b8b0fb38a276b28818a9114ffa5c1a",
+        "4": "37b99fd15e6fabda6f12d979efd8848cf574875087feaf53f7519450999151b6",
+        "5": "12ddc7878a9766af8275f894c55cd3d2d468194606a46cce6cb7624d80f72639"
+      }
+    },
+    "101": {
+      "sections": [
+        "device",
+        "review"
+      ],
+      "versions": {
+        "3": "fb5e9c24e1f791b7127d7ff276c375ff3d1637d72341b9ee28873c1183720e84",
+        "4": "3adf25c5b93d6633bcaa3aba54f461a496560b7993b657d9a0040c0e55f80609",
+        "5": "a2ef955a423eeaf170f207da93795d60467b93cbf4ce8c2525cb1ab528f5f8d8"
+      }
+    },
+    "102": {
+      "sections": [
+        "device"
+      ],
+      "versions": {
+        "3": "c7f4a01a68f427558857be22fba4abb2f5467882023aa7cc8e2cc8c7ddef9312",
+        "4": "0536da53f3e0e61b6a523b188691443d2955c48b9c47e10736dd7a6d755325bc",
+        "5": "f868628298646afbd4d77cc6c4ca94380624b43018c67b96cd595f5a431376af"
+      }
+    },
+    "106": {
+      "sections": [
+        "device",
+        "review"
+      ],
+      "versions": {
+        "3": "8ee1d1218cb382d02d8b37472aea04ef99d9b1082839d84b982da4107284b86d",
+        "4": "4ede6e11d3d8aceb15f281ae716e762b9c11299b3e42bf4f1b37177db7dfd61b",
+        "5": "2cf24435b6b5e3f88ed9e968fc2ce6a04a18e8c31de2e3599aa57bc4c62e2670"
+      }
+    },
+    "128": {
+      "sections": [
+        "device"
+      ],
+      "versions": {
+        "3": "aa06022ed6f531c4a0ed3a15f65511a7748e874170547f880224a23c890d48da"
+      }
+    },
+    "345": {
+      "sections": [
+        "device"
+      ],
+      "versions": {
+        "1": "e9eeb47b91c972a1a871757f317273617feecab7265b02813f4ae4cff59a3f33"
+      }
+    },
+    "565": {
+      "sections": [
+        "device"
+      ],
+      "versions": {
+        "1": "86aafcace76c2f6798b7202879965d92efa037117969c8c947f6e880148716e7",
+        "2": "26e3e7887067cb2d2ab0c288e8867a82726c2ea3cf32ce35cf7bdfe694271b45",
+        "3": "e7c28a1b517173b92e00302a56d0d493336f826db6f1888d011eeaf4e8ba3868",
+        "4": "446f073ac49c76e26017634b560742d07e22cf8627fa419705538ccfd74fd448"
+      }
+    },
+    "236": {
+      "sections": [
+        "cases"
+      ],
+      "versions": {
+        "4": "5f29bcf8e31d59cc168fca95a433de962a8f11cc36a9fdd72352660c93cba895"
+      }
+    },
+    "268": {
+      "sections": [
+        "cases"
+      ],
+      "versions": {
+        "2": "790aa497151dacfcb911d5ed1aec670935ff42e76779af4d0517016596549fce"
+      }
+    },
+    "272": {
+      "sections": [
+        "cases"
+      ],
+      "versions": {
+        "2": "f2785681d2f6500821eed614c970c0609db3587f8ed2a9cf47b06f4fb3d090bc"
+      }
+    },
+    "238": {
+      "sections": [
+        "publishing"
+      ],
+      "versions": {
+        "4": "d5e3e82594b6be0b749812284124006e27c100fb7247cc3309acef95a8a83f75"
+      }
+    },
+    "256": {
+      "sections": [
+        "publishing"
+      ],
+      "versions": {
+        "2": "494f4cd6fe77e57252648cfe96324b2a63355e3fecbffbaf8d884ccb1436e5e3"
+      }
+    },
+    "110": {
+      "sections": [
+        "reporting",
+        "review"
+      ],
+      "versions": {
+        "3": "6e14663f3067baef75f9be6db4c9b26d6717560e09a11eabb816d14f2f2dd03c",
+        "4": "d79321d0d7ccbf3c569f4043ef2a5f3bbc5769682df78ea9171bdcf4ec0da75e"
+      }
+    },
+    "111": {
+      "sections": [
+        "reporting",
+        "review"
+      ],
+      "versions": {
+        "3": "f502e2da23128bd2a7c4616fdc521c49a32c32bac20b8ce2273db886a875a9a5",
+        "4": "0b06c91ffbd4ff14d5fc2eb29543c24d8f7de1e12726f12a31bbd0b1a09db15d"
+      }
+    },
+    "112": {
+      "sections": [
+        "reporting",
+        "review"
+      ],
+      "versions": {
+        "3": "1ba19ab1fef0f9388494f14f5101dfb2ca6818e65eefee893308028b29edde29",
+        "4": "277db8860e224a38875e8e59c1b0a259f218d0caa60a192d0d1ec10282cbe622",
+        "5": "593a9072c39a944c774d5219fdf4f39e968dab4bcb7e7a40a0758da0592b58af"
+      }
+    },
+    "143": {
+      "sections": [
+        "reporting"
+      ],
+      "versions": {
+        "3": "489090cbdfd7fd4da60b9ddda2e4277ad14d466f228f018d2ced986f57441f22"
+      }
+    },
+    "193": {
+      "sections": [
+        "reporting",
+        "review"
+      ],
+      "versions": {
+        "3": "67828b3e79bd1c1440c09f2df0c19b9dd7edf1bf38457c96a47ce4aaecf4ad59"
+      }
+    },
+    "207": {
+      "sections": [
+        "reporting"
+      ],
+      "versions": {
+        "3": "fc0873bf0347f0c31729104448a3ab00e926681e328c6595c520f7e5369c1f83"
+      }
+    },
+    "208": {
+      "sections": [
+        "reporting",
+        "review"
+      ],
+      "versions": {
+        "3": "713501d5b64feb7d1f84546735e088fbc24c308c1096f7d330c585681fbb2ca4"
+      }
+    },
+    "273": {
+      "sections": [
+        "reporting"
+      ],
+      "versions": {
+        "2": "e158b2fa710b53148e2e0fc5de063aba0f8313072f89d29d8a6f7cd6a87bc0ee"
+      }
+    },
+    "357": {
+      "sections": [
+        "imports",
+        "review"
+      ],
+      "versions": {
+        "1": "19a819067c9e93eaad07d5a49e2f1e17b8ae7fb6d81f3baf1ddff1cbc118ba1d"
+      }
+    },
+    "358": {
+      "sections": [
+        "imports"
+      ],
+      "versions": {
+        "1": "90d87c7880d03c8eaca36cdc22b35da288656d328b5220c6c43e292714502e47"
+      }
+    },
+    "363": {
+      "sections": [
+        "imports"
+      ],
+      "versions": {
+        "1": "1b9fdd8d22df48e94769247057c6ac5147f13fc42331ad25f61f7d6841484a88"
+      }
+    },
+    "368": {
+      "sections": [
+        "imports"
+      ],
+      "versions": {
+        "2": "c8cc1ab4897550e6554489d6e13daef7585db25babca00bf4e5a152bc109c46e"
+      }
+    },
+    "372": {
+      "sections": [
+        "imports",
+        "review"
+      ],
+      "versions": {
+        "3": "8e120dae9da3d394d38bedce4ca215a5b81ad02238f354ec414fa1d2742e626c"
+      }
+    },
+    "507": {
+      "sections": [
+        "imports",
+        "review"
+      ],
+      "versions": {
+        "3": "7255a2d165227de8786317892f128fef3499af92f43ac599bfd42687fa5ac8d2"
+      }
+    },
+    "508": {
+      "sections": [
+        "imports"
+      ],
+      "versions": {
+        "3": "7f7b93dff0bc4be9c2fc12de3181a998789c8b673c20ffa024b4376c5796327a"
+      }
+    },
+    "512": {
+      "sections": [
+        "imports"
+      ],
+      "versions": {
+        "1": "49d52cccedcf5c00b7082abdc9a781829e90d3199a18fc9b20841694d53b3a4f"
+      }
+    },
+    "513": {
+      "sections": [
+        "imports"
+      ],
+      "versions": {
+        "1": "49a3c396e6b89eef18352fb2490904b86916895bc67db5744456b13a508ea423"
+      }
+    },
+    "520": {
+      "sections": [
+        "imports"
+      ],
+      "versions": {
+        "5": "49fd027428b950bda869df7d95d6a0a1141e429c0f7b05c10e36db1750c791b7"
+      }
+    },
+    "525": {
+      "sections": [
+        "imports"
+      ],
+      "versions": {
+        "2": "e0d74e589a21fafeb534190e351f51c2a8b5e9f0e9502f6f9b1b88a5f2f372d6"
+      }
+    },
+    "531": {
+      "sections": [
+        "imports"
+      ],
+      "versions": {
+        "5": "6b97383526d8e3fc95652d6fe85ddd6ef29a65243759f1d2b5483b878e995458"
+      }
+    },
+    "243": {
+      "sections": [
+        "integration"
+      ],
+      "versions": {
+        "2": "d7080a941d220cfdd7ae51fe1ee019133c4723141ff3e0952567137d0308923c",
+        "3": "795212786364f5f74578bef00b81318266f95c4101613a29328ec3bec6ad715d",
+        "4": "db28994f2af9cf812f6dcd6412294f4c183c705ff01d7298d3068a772ec54b74",
+        "5": "5c36c38ba1cf3906ad4abc6074112576aa416c7ee6efd268e5e56a206f074c99"
+      },
+      "version_sections": {
+        "5": [
+          "integration",
+          "isolated-delivery"
+        ]
+      }
+    },
+    "349": {
+      "sections": [
+        "integration"
+      ],
+      "versions": {
+        "1": "b171d12759e3fcf98a92fe12409fbb2233a792331df8d925f2393883f865879f",
+        "2": "e84427c0ca52d3b9b2167a50ff29afd5137e7d411eaef9370c002e81b012f8bf",
+        "3": "1b6f4c7b598f18041a412a4b3c80b03eb7316ae58bad33ed8b96c5641581ff1a"
+      },
+      "version_sections": {
+        "3": [
+          "integration",
+          "imports"
+        ]
+      }
+    },
+    "340": {
+      "sections": [
+        "duplicates"
+      ],
+      "versions": {
+        "1": "4617e4559ac0f16e952e2bc516d54c2bb2a996022c5eed4292f58cdbe42e6f68"
+      }
+    },
+    "468": {
+      "sections": [
+        "duplicates"
+      ],
+      "versions": {
+        "3": "152e76515763a33db5e3bb8630730ad5892426492fbd255077b4554d8742d21b",
+        "4": "05161ee750d60e661a29895a884c6b22e4c5e3594ed3c842b6bc2d3df7221aac"
+      },
+      "version_sections": {
+        "4": [
+          "duplicates",
+          "review"
+        ]
+      }
+    },
+    "469": {
+      "sections": [
+        "duplicates"
+      ],
+      "versions": {
+        "3": "d02783953e752b8907069e93c316675478e4f471e1e2b49881c9508fc4c648e5",
+        "4": "8922ea7ef16cff4fc678ff6e2df5d8192c101a6b21f8a79fe2447900b913628a"
+      },
+      "version_sections": {
+        "4": [
+          "duplicates",
+          "review"
+        ]
+      }
+    },
+    "219": {
+      "sections": [
+        "benefit"
+      ],
+      "versions": {
+        "2": "67b8922d202d3c6d4c681d6315feca6d5e563dfdeaba6637e339e521e0a988e7"
+      }
+    },
+    "11": {
+      "sections": [
+        "capture"
+      ],
+      "versions": {
+        "3": "a93fdecf2daefc389bf54bdc206d4c2e53a683837bd2bb01ddc366d74b93a5c1",
+        "4": "67cde0f85d7dad82952bcddb28f3bb610aa5a22c3d95e5a8ab87b6f5d52e1c7f",
+        "5": "0a5df6b89cfd6d742a1390a3af1ddbfa83901e3bafc647f2989a7af7b71e923b"
+      },
+      "version_sections": {
+        "5": [
+          "capture",
+          "correction"
+        ]
+      }
+    },
+    "84": {
+      "sections": [
+        "capture"
+      ],
+      "versions": {
+        "4": "4d87847fce888fd821f825b853b969f34500d0047cad33bf0752eb667e5e7fa8",
+        "5": "5fd37848906fc8d76815911cd0909660473e91832ee4229b621357cb8ba45125"
+      },
+      "version_sections": {
+        "5": [
+          "capture",
+          "review"
+        ]
+      }
+    },
+    "195": {
+      "sections": [
+        "capture"
+      ],
+      "versions": {
+        "3": "9bc1b3dbe9a3466546c2bf0d357d2e768f2d592a700e2b8c157c80a92a3cf040",
+        "4": "1f1191ab627e182676b25e9fc3ce3adf2204c22ec15447e918778b2372e0c9ec"
+      },
+      "version_sections": {
+        "4": [
+          "capture",
+          "review"
+        ]
+      }
+    },
+    "318": {
+      "sections": [
+        "capture"
+      ],
+      "versions": {
+        "2": "49ebcb3811039f07a7f0c6841ffd6d84de269071f9ab8bc50c2272770bba1506"
+      }
+    },
+    "481": {
+      "sections": [
+        "capture"
+      ],
+      "versions": {
+        "1": "640f4068b07dfbdbaffd181bc32794b1fbe7dae094c4abeaf3cc45929d3e5683"
+      }
+    },
+    "25": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "3": "a2fccebae86b282b4c01bacf558b929c326c1a4ff640c5aea649b3bc8c9fae40"
+      }
+    },
+    "126": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "3": "6fbc7bf5c544aca1f4ca766c4579a6ac08037d5c43378bd0fd907a1075b5e409"
+      }
+    },
+    "245": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "2": "d775eb6592c17bf38dd2b3a318d4f14e225058d3aaeeb8cc484f5380bb68b736"
+      }
+    },
+    "248": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "2": "2451673ba1d77630390071b4e5d1b82136ba3315eaabcc85c79c9e1e72d59c15"
+      }
+    },
+    "405": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "2": "830ff32ebad3d635a3714d376c5151e5d1eecdabc8463dd2a4fac1e38a3b556a"
+      }
+    },
+    "407": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "1": "60a2fa128982dd6f1b6c181ca95ce3c956b5c3a47e83845cfb44b4ce7448451e"
+      }
+    },
+    "425": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "1": "725f32c75ddb236eab35dcaf9d4fc1fe6b150fe90abd19fb7c570d47fe82f3da"
+      }
+    },
+    "426": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "1": "133f3814984d40c53cf2066c5cac575f07b191d61ed8df25083f77202adcc953"
+      }
+    },
+    "427": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "1": "2e1fa2c5400503367ff7f90f47ac18795c9f994d04face18d3f34f3a769079d2"
+      }
+    },
+    "428": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "2": "64c18597e220568ab34fb68c4dd5b41bf9dda4cdbffc9d7b1be84d9398e47a41"
+      }
+    },
+    "429": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "1": "345f6caa130a7a749f7770f5dabfc91a61350b6cb8d76d852bfd17b6fcb659ea"
+      }
+    },
+    "35": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "3": "ce47d6a322f6ea1939b856e57589ff37ab7703964c27d0c7c05c7843bc0157b1",
+        "4": "eb048bfe0d94f4212282634a981c1acaa6a20670d6ebe68b9b6c7019a387d6ff"
+      },
+      "version_sections": {
+        "4": [
+          "reference",
+          "reporting"
+        ]
+      }
+    },
+    "201": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "3": "9e1869d61da704b0a21fcd2d7caee9c3da096abac0373c5c36109a528dee98fc"
+      }
+    },
+    "264": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "2": "fdd4e7752a9c592c5bda73e8619bb7889bc7b5b6916066119d20dbd010c8aad0"
+      }
+    },
+    "200": {
+      "sections": [
+        "reporting"
+      ],
+      "versions": {
+        "3": "2d07aca844a5d1d76898b1c51ade00c25b8aa32371ca9d322d8bb5a52b183983"
+      }
+    },
+    "239": {
+      "sections": [
+        "reporting"
+      ],
+      "versions": {
+        "2": "b709db203f071e0778b3b4da72ddb3faf0f319522c4baa0f2eb3e58aa1694eff",
+        "3": "d6637924cc6fe1a9ba7432fd3d1f42e43d3cbea94092eb9f21ea35700d5a8c5e"
+      }
+    },
+    "249": {
+      "sections": [
+        "reporting"
+      ],
+      "versions": {
+        "2": "394e5ed524f6425b578222f6bc7f27f6faddef48b49fadce25d59a9cad6bb588"
+      }
+    },
+    "252": {
+      "sections": [
+        "reporting"
+      ],
+      "versions": {
+        "2": "3cc2c7f1f659b8a68df452850fcabc9b8b7fbfdabbd8ef32ee0696b0d2a359fb"
+      }
+    },
+    "257": {
+      "sections": [
+        "reporting"
+      ],
+      "versions": {
+        "2": "6ec8359e4b131191e1370fdc633e893d81c6ea0eba76ffa80a9da2bf7d78073f"
+      }
+    },
+    "258": {
+      "sections": [
+        "reporting"
+      ],
+      "versions": {
+        "2": "1a0eda8cecd4cd0063046dc62164dabdfe972c3c1a604d2cf9691cb77fded295"
+      }
+    },
+    "259": {
+      "sections": [
+        "reporting"
+      ],
+      "versions": {
+        "2": "4ef6915c5522c343e4f4ec563ccf35cd4537044bd22dd58b4da1cf8501f78a2b"
+      }
+    },
+    "269": {
+      "sections": [
+        "reporting"
+      ],
+      "versions": {
+        "2": "f07fecc5811bbbe8141a6ac93ea318490e98b6bee0d866125b4ae55777e8bce6"
+      }
+    },
+    "271": {
+      "sections": [
+        "reporting"
+      ],
+      "versions": {
+        "2": "b0e0d428d77245e5f6b41bb149b0aa6137d56886d3174c2624f8b45b89ca2ca6"
+      }
+    },
+    "209": {
+      "sections": [
+        "cycles"
+      ],
+      "versions": {
+        "3": "df307d3366fa9da42dbb00bfa47c8f2886769826055910720e77ea180c99ed88"
+      }
+    },
+    "308": {
+      "sections": [
+        "cycles"
+      ],
+      "versions": {
+        "2": "38ceec4caf0f480b363941b98a472e5ce2469d24d9b8f364975e2e55921ea273",
+        "3": "fa12957a933ad9312fa80c7f7fb990fed21756f383fd4a77532c17cc001c75e9",
+        "4": "04e0b715c4d466589eb652f1021438c1ee2ed77081e501495de0c310eece9b53"
+      }
+    },
+    "309": {
+      "sections": [
+        "cycles"
+      ],
+      "versions": {
+        "2": "334f2e1740cdf971bc2e6b8b467ed766bd53acf7be833b7c58423d7f12176258",
+        "3": "be91149a816a62adf51775bb3559fdf7d2ebe629dc4793ad895cf2632c51a2d4",
+        "4": "e545c3f883d028de8b99a35faddaf316ee4d5c47b0d5729c8029cedd7c208b72"
+      }
+    },
+    "373": {
+      "sections": [
+        "cycles"
+      ],
+      "versions": {
+        "1": "e2690b5a966d3ed34488814b7d38eff41c508e2ba1e42d468bee77bd6ef63589"
+      }
+    },
+    "377": {
+      "sections": [
+        "cycles"
+      ],
+      "versions": {
+        "1": "674df1d05a7e41857673dd47216529a19853f4e245b07a82bbb261efc61a6ae2"
+      }
+    },
+    "382": {
+      "sections": [
+        "cycles"
+      ],
+      "versions": {
+        "1": "9fd5e1317b4acc2a73d9fe6e934c5b9ef48cb05ab833343924d7300148577790"
+      }
+    },
+    "215": {
+      "sections": [
+        "reconcile"
+      ],
+      "versions": {
+        "2": "b1864e6399224f1a394cd3b9d566b401f4bde3e1e202d002aefbbd1ddcd7b9db"
+      }
+    },
+    "216": {
+      "sections": [
+        "reconcile"
+      ],
+      "versions": {
+        "2": "f1854ba6f80c96bbbcd4094d2d327b1eb790edc7aba679f9d05e190e84767fb2"
+      }
+    },
+    "375": {
+      "sections": [
+        "reconcile"
+      ],
+      "versions": {
+        "1": "fcc89c34bdedf35f8e557e72dea81fbee22ef9c13583246c2d3fa5c8721fbd69"
+      }
+    },
+    "414": {
+      "sections": [
+        "reconcile"
+      ],
+      "versions": {
+        "1": "310ff4968ecb295d94f721f0be79d4d1c96f2b04d8f7de139a1607aab8cd38cd"
+      }
+    },
+    "432": {
+      "sections": [
+        "reconcile"
+      ],
+      "versions": {
+        "3": "85547c1b659d5ff0841eb8d29c1b155ccf890b80350c3815a105ab14d7cfc077"
+      }
+    },
+    "433": {
+      "sections": [
+        "reconcile"
+      ],
+      "versions": {
+        "1": "af51ea7e258c807d8d5de4deac5d0aad319aaf681f67ba94383607b91a6505a1"
+      }
+    },
+    "434": {
+      "sections": [
+        "reconcile"
+      ],
+      "versions": {
+        "1": "3d91d8ef4af44d150c1cc85286a97488ff5a003fbce6e3617bb6dcbe1839d9a6"
+      }
+    },
+    "435": {
+      "sections": [
+        "reconcile"
+      ],
+      "versions": {
+        "1": "b68dab7611ab74b7fa55989ba1a21c9245ebaa23601e295ac748e76a2d9f98e0"
+      }
+    },
+    "217": {
+      "sections": [
+        "access"
+      ],
+      "versions": {
+        "2": "4e0cbc37eb9be48c4e416f8ac4c9807846c5f897ff27531324e4ac2886c6ddda"
+      }
+    },
+    "267": {
+      "sections": [
+        "access"
+      ],
+      "versions": {
+        "2": "33c31f0d3cda84e0d53f2828a5132511eceff53fe21353a1ba66219b62665bab"
+      }
+    },
+    "270": {
+      "sections": [
+        "access"
+      ],
+      "versions": {
+        "2": "403672b951cf0b382e34e26e5a1679ed2d518303b0328d74670aed06f81b9cdf"
+      }
+    },
+    "350": {
+      "sections": [
+        "access"
+      ],
+      "versions": {
+        "1": "f9e6b42f2720e294ad4fb160e33e26679b1a764a4638226929af8e7a409fa100",
+        "2": "479caa37c26997f05d7c49390c07ac593ed69840523ee1fd1fb78be5428059e9"
+      }
+    },
+    "370": {
+      "sections": [
+        "access"
+      ],
+      "versions": {
+        "1": "460c8b7e000582fdfc8a5532d8103094213b2b8ac6d900718492d06d5d34c421"
+      }
+    },
+    "220": {
+      "sections": [
+        "admission"
+      ],
+      "versions": {
+        "2": "9fd972766660377309973c5b13fa26bb6ba8245d7e8040f144e071c7f16b99d2"
+      }
+    },
+    "254": {
+      "sections": [
+        "admission"
+      ],
+      "versions": {
+        "2": "f6614390dbda99ca3079f5ee345ba945450c86ab4d91b7f23b5e42147a7af0d5"
+      }
+    },
+    "231": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "2": "667cbe208abde24df770e1b5a549c930045b2dd29e4422dc62bce362e21bd528"
+      }
+    },
+    "298": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "2": "e9a151b1f07bc969b350dbbf48fc34b8d3702037030c4ba781781f4ef79e9b47",
+        "3": "ee9167dbe44dc3cd72a79ca62b868d7093c9bf3cef98a984022becf308c70b00"
+      }
+    },
+    "299": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "2": "5b7920bc8317afd04b5acf50e327c4141ce691ceeaa099f23e7253d7cd7cdc6a",
+        "3": "6dd6ba77894474e134f2ff030b5f56026ee56d730e1fe91461e982094d9b78e0"
+      }
+    },
+    "300": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "2": "e684974b756299c9b9dd85dd971b33c1771348d85ea541333534e2cc5aeb8af3",
+        "3": "1d81da15883f39c66c43304d89a83033b7b4a939ae33f0e88f56a32bce37dfc1"
+      }
+    },
+    "311": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "2": "74376018dd750177d00427c30b82610dccbe9a5847aadaaba6a598cd1fbb03a1",
+        "3": "d9532e6066b1977557c8afd1e07a7f35077dc57f96b29b001485010bae2605f9",
+        "4": "131e374cd035c797975574e3e3531ddc3a8e7be699bce8a8d3324608bf5d4767"
+      }
+    },
+    "312": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "2": "d57c08e9214f27a9604466667eecab45e97dac21717987b72e0e46fa9b13c304",
+        "3": "8b8ede8ec1e9b5e20b6b6f8914ebb3946617d4481a5e8a87131c5b768b9b43ae"
+      }
+    },
+    "378": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "1": "1bd1a0e777eb86d618e7ee4a2f054a50415f34c0c14212f183371f557e58bf32"
+      }
+    },
+    "379": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "1": "7d64b4c99f9046ba516c324efbb3baa7a7aa8409a053680ad9b438be461a31d6"
+      }
+    },
+    "392": {
+      "sections": [
+        "payment"
+      ],
+      "versions": {
+        "1": "ef935d21d82e6c526ae3e0761b0aeeffc746ff0de38a936a43e81c391697e72a"
+      }
+    },
+    "237": {
+      "sections": [
+        "notifications"
+      ],
+      "versions": {
+        "4": "b7424e224e73d03db27a9f4b74fb10b255108af748ef9b5d0fe457ae218fcd38"
+      }
+    },
+    "247": {
+      "sections": [
+        "integration"
+      ],
+      "versions": {
+        "2": "c0da60bfa0f3fc7667a07c405afa6b1144c281cadac1b8a9fee80dff009acad3"
+      }
+    },
+    "250": {
+      "sections": [
+        "partner"
+      ],
+      "versions": {
+        "2": "2cab20267ebf494129dcff22d4fede78f22f932088b98596b75e49f5aaa87777"
+      }
+    },
+    "251": {
+      "sections": [
+        "device"
+      ],
+      "versions": {
+        "2": "7f0ca3e785133a1a08df4e668f20eabd2c7c9c4e2e2471a5dd40f75d7326691d",
+        "3": "d975436aabe59d881b5faa7574a813aed54f6f7c213193dfab1527d214aacbfd"
+      }
+    },
+    "255": {
+      "sections": [
+        "device"
+      ],
+      "versions": {
+        "2": "873b3243ca115289a7ed95777ad24b2de33179130a48987925d3778c22fad599",
+        "3": "829c5b6f61b376be02a89189f8213900a4372b30f6e722838c387d47b65877ae"
+      }
+    },
+    "253": {
+      "sections": [
+        "cases"
+      ],
+      "versions": {
+        "2": "bb71af59abff6a8c4b45d718b2995087a85bd62cc5fa86eb368eb9c7b85693d4"
+      }
+    },
+    "297": {
+      "sections": [
+        "benefit"
+      ],
+      "versions": {
+        "2": "bcc8de6b854324041f7a29512b1a09818c69c201fe72de31dee40ab16ead561b"
+      }
+    },
+    "302": {
+      "sections": [
+        "duplicates"
+      ],
+      "versions": {
+        "2": "055ae005c7728c172b8648f8be270b8de1954b22a373510258fd34f8378a7907",
+        "3": "d8f43f31363a253d44fb638622fb1ae937a5dce4cc7869a7362024a4c62e4347",
+        "4": "b3ae1363d5e4ad6982aa8b495c63f762a60543eba8f8ae142d6da5c745cdfacb"
+      }
+    },
+    "303": {
+      "sections": [
+        "duplicates"
+      ],
+      "versions": {
+        "2": "2d96f27677046a3824a22804c97e5a5a57518d2d95e9d69d79112fe0945ec123",
+        "3": "72345f1f0f77388576723b231e64eab8ab16827dfca2aaa3acb603e617aba968",
+        "4": "d888a601003c594d4d36932448d22ea7a1e3976ae524b5685ab0139ceda33cb0"
+      }
+    },
+    "304": {
+      "sections": [
+        "duplicates"
+      ],
+      "versions": {
+        "2": "ae24271ff2d1e1fac0d1954b619f9b1bdb6a7e907dff70d26031183a4961b5c8",
+        "3": "8789b5677b12c6369046a050e73d2b6b7e7c6f4a27b5314f0dea58f741de11ca",
+        "4": "85d6fbbb3ddc1bd8330ccbbea215519d1ba581574294ec6dd5ae67fee48007c1"
+      }
+    },
+    "334": {
+      "sections": [
+        "correction"
+      ],
+      "versions": {
+        "1": "b8c7909f9c34c104f51836ee067587e0592a012ad93283896dd5cb85d073033d"
+      }
+    },
+    "467": {
+      "sections": [
+        "correction"
+      ],
+      "versions": {
+        "1": "4ae5a631272273a2b65a00cfafd66871f1d1dc876fc004113f7ac23952355cbb"
+      }
+    },
+    "364": {
+      "sections": [
+        "imports"
+      ],
+      "versions": {
+        "2": "7f81d64507c18031a476d853af5e93dbc9869434dd299309d2d0b8dff01612d3"
+      }
+    },
+    "514": {
+      "sections": [
+        "imports"
+      ],
+      "versions": {
+        "2": "ae9264b929286fd14a9bd3359d9980765ae3ae465567dbf2c950fc81d5dac9eb"
+      }
+    },
+    "526": {
+      "sections": [
+        "imports"
+      ],
+      "versions": {
+        "2": "accb525069310d6bdcdba7685056bcfb69196e02ff49337a6877974cbc522163"
+      }
+    },
+    "527": {
+      "sections": [
+        "imports"
+      ],
+      "versions": {
+        "2": "854166ed08987316673da8805ec7f93d1bf7daa90caaecf38de734f706ccf588"
+      }
+    },
+    "528": {
+      "sections": [
+        "imports"
+      ],
+      "versions": {
+        "4": "9517f591ffb475f2e8aef7573f17cd55355ef44ce654353bf1b6f84097b6c8d4"
+      }
+    },
+    "529": {
+      "sections": [
+        "imports"
+      ],
+      "versions": {
+        "6": "d43d75e99b8564a70493c6e37aee4ff626011fd2e5efef9552edf7b205f81dd2"
+      }
+    },
+    "530": {
+      "sections": [
+        "imports"
+      ],
+      "versions": {
+        "6": "503d17e5cce6f4ae15290aba429200fda7ab45b2d02109bfb37cdf825f69bfab"
+      }
+    },
+    "532": {
+      "sections": [
+        "imports"
+      ],
+      "versions": {
+        "1": "581cbd1833234bf6659d2c69a614b8728613d18fe0bf82728caa0dfdf16abbba"
+      }
+    },
+    "533": {
+      "sections": [
+        "imports"
+      ],
+      "versions": {
+        "7": "6c63172207fb1700be9b6a22c1170d1574207a7028e9ad4b1aac6e53253a086c"
+      }
+    },
+    "534": {
+      "sections": [
+        "imports"
+      ],
+      "versions": {
+        "9": "11811ce78bc55e8836d119a108173412cbcad2df94444accee46c17138d29480"
+      }
+    },
+    "240": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "2": "d9f244e6fb94b7b38f92468f3e3e50cbaf8bad11d7c63f3c1ae78c63c350c495"
+      }
+    },
+    "1": {
+      "sections": [
+        "access"
+      ],
+      "versions": {
+        "4": "8ab4c700039b756f29fff2b3eeb863852bb39ef5e82c8920288bd0bb77a2ac33"
+      }
+    },
+    "2": {
+      "sections": [
+        "access"
+      ],
+      "versions": {
+        "4": "da367bca8bd210a991969e6e221d083e58ab2948829adb0a1d399b70f2eda940"
+      }
+    },
+    "3": {
+      "sections": [
+        "capture",
+        "reference",
+        "income"
+      ],
+      "versions": {
+        "5": "4778c0f1896751916ecb8d98940e3612e3859c8091e63d947dcae6f77da22b53"
+      }
+    },
+    "5": {
+      "sections": [
+        "review",
+        "capture"
+      ],
+      "versions": {
+        "4": "8d188dc9cabebe72da35a9530e33b8baedc4fb18078eb2cee9a0271fa422407a",
+        "5": "6f61457d8db63acfcd727a0a4af92e3b9e01af84899a907113f6009be61e1b06"
+      }
+    },
+    "6": {
+      "sections": [
+        "correction",
+        "review"
+      ],
+      "versions": {
+        "4": "386bc31b74054b954e18d1d75b2c721450d3420e46a564d8b17105259fa6d472"
+      }
+    },
+    "7": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "5": "f2f82f091c01237a36d2d21c08e78d4b3c6cbaeb2517f88fa5b6c5d65ddba046"
+      }
+    },
+    "10": {
+      "sections": [
+        "capture",
+        "review"
+      ],
+      "versions": {
+        "4": "6f263dfd92c71f397d7b52475d89a6f66a4413946d855e10af22cf94648069c2"
+      }
+    },
+    "12": {
+      "sections": [
+        "capture",
+        "correction",
+        "reference"
+      ],
+      "versions": {
+        "5": "0f44597465fd76ca2e7dc7d0465a2ff1ac0a0402d8936164896f844685084468"
+      }
+    },
+    "14": {
+      "sections": [
+        "capture",
+        "correction"
+      ],
+      "versions": {
+        "5": "00814d6aea5fba02482058b503cadd0823f51fff94321394eb5128d709ccc49b"
+      }
+    },
+    "15": {
+      "sections": [
+        "correction"
+      ],
+      "versions": {
+        "5": "b2192806ff5b74cfbab23c51245b5b602a9c9bd84e088a4041c563b2f3436af5"
+      }
+    },
+    "18": {
+      "sections": [
+        "admission"
+      ],
+      "versions": {
+        "4": "2af735deeaf6324489353f3de8a65087097f482f315c3349e95b1472c6c25842"
+      }
+    },
+    "19": {
+      "sections": [
+        "cycles"
+      ],
+      "versions": {
+        "5": "2de74b4644441b0b1b6f2273dd3fb75a03d0e2a86313f09781e4e66125f1e598"
+      }
+    },
+    "29": {
+      "sections": [
+        "admission",
+        "review"
+      ],
+      "versions": {
+        "4": "5f53a3f68e3195ae0165cd079801121edb4ecdd90abfd93c38f2f56cad5687f4"
+      }
+    },
+    "32": {
+      "sections": [
+        "device"
+      ],
+      "versions": {
+        "5": "dab4f28d98b9fe6ac0dce2224ff52d8a3313a43d8175b73002646b2642bffdc1"
+      }
+    },
+    "36": {
+      "sections": [
+        "reporting"
+      ],
+      "versions": {
+        "4": "5a8c1b400f047b3d801713652aefbe765de5716256532f1ec847a3ea82a4601e"
+      }
+    },
+    "37": {
+      "sections": [
+        "reporting"
+      ],
+      "versions": {
+        "4": "0ccda020a458e89c5dd1f28b68b97bb8f82084fdc8c7297c017edafe27065da6"
+      }
+    },
+    "38": {
+      "sections": [
+        "reporting"
+      ],
+      "versions": {
+        "5": "48f7b1f5f143ea78b6d758364b0d485e458b99b6838565a88958fcf2d2119630"
+      }
+    },
+    "39": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "5": "f67596bfa84da5780791ebb551a267fcfc8c7d04b6e2f99e0c97e36cfda8ece3"
+      }
+    },
+    "40": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "5": "422dc84aa72a95d7addcc10889ceb5454118bae1aa9d3a5152ececa60d85f159"
+      }
+    },
+    "42": {
+      "sections": [
+        "partner"
+      ],
+      "versions": {
+        "4": "2b81fef4598f9650ed5b377a67b8e23e3947ab323b33d7b1b2000c7ee6d0b193"
+      }
+    },
+    "46": {
+      "sections": [
+        "access",
+        "cases"
+      ],
+      "versions": {
+        "4": "7006bdc46a6189956e9a13734a4ad4bc20a13968cdc57292f543ea0b31c86a81"
+      }
+    },
+    "53": {
+      "sections": [
+        "capture",
+        "reference",
+        "income"
+      ],
+      "versions": {
+        "5": "79f8abb7d18cc32a6699f0c2d5b3c92051dec7ce1441e9ee6089579eda68b980"
+      }
+    },
+    "54": {
+      "sections": [
+        "capture",
+        "reference",
+        "income"
+      ],
+      "versions": {
+        "5": "7536cfb0939bd552cb4a5a2514869bcc026218a726aaece76abb458c43261bdb",
+        "6": "7db9ebcccfbcb9b268179b9112365121d12081b683af9ce30305cd10cb8bd10c"
+      }
+    },
+    "57": {
+      "sections": [
+        "review",
+        "capture"
+      ],
+      "versions": {
+        "4": "5c995ad1fe8ad340fe40a608ac7e86a7569ed1dc889b3a36a2a14994e0753855",
+        "5": "5e4e96433fc59832472488abcd71dff617618dcb83ef5044c27849206be37531"
+      }
+    },
+    "58": {
+      "sections": [
+        "review",
+        "capture"
+      ],
+      "versions": {
+        "4": "d87af9ecb8fd68c41023eb072d0659ff25a12813818d54939eb834d2705d41ca",
+        "5": "efd94b85ad3510502dc9ff9aaab6197fe7e5cac727dc808647a114885b1c245b"
+      }
+    },
+    "59": {
+      "sections": [
+        "correction",
+        "review"
+      ],
+      "versions": {
+        "4": "b99256211f36aa9f1c7f7f5066bce84265c890ebd4be826c86792c6194779317"
+      }
+    },
+    "60": {
+      "sections": [
+        "correction",
+        "review"
+      ],
+      "versions": {
+        "4": "370b2a80acf0d177d5e2e47b4621dbfa6dee14be8f6ebcf50876f6665d3ba72a"
+      }
+    },
+    "61": {
+      "sections": [
+        "review"
+      ],
+      "versions": {
+        "5": "57a2eb380eecbd06b46a7a1b95d13f171b2685b5b1b40de770d5c1c430165b5e"
+      }
+    },
+    "70": {
+      "sections": [
+        "capture",
+        "review"
+      ],
+      "versions": {
+        "4": "5501ba4890fac8d445da3b3eb796fd0326ce98c556d1ab4c2f5a977b9302925e"
+      }
+    },
+    "74": {
+      "sections": [
+        "capture",
+        "correction",
+        "reference"
+      ],
+      "versions": {
+        "5": "a1ce7200821446131f1b2a63518f17f4a596a519c36dfe48949dec1fc1846a4c"
+      }
+    },
+    "78": {
+      "sections": [
+        "capture",
+        "correction"
+      ],
+      "versions": {
+        "5": "97c1b6c29f06195944d6eb6f906954ee29065c409ef2daccdfee27138cea03f1"
+      }
+    },
+    "81": {
+      "sections": [
+        "correction"
+      ],
+      "versions": {
+        "5": "54c54f6fbdb6e948a4ac4f396be041a3432af9bb9058689b2af5410ec44f4a00"
+      }
+    },
+    "86": {
+      "sections": [
+        "admission"
+      ],
+      "versions": {
+        "4": "097ac29b45af79f25d9a825ba8f39735557a4beb923e3bdb35e90f1646d86ba2"
+      }
+    },
+    "105": {
+      "sections": [
+        "device"
+      ],
+      "versions": {
+        "5": "63dc9ef9fcc0a160e9ca906ad2a78cf60c7b6a33eb7f1547cac3020f53e99c37"
+      }
+    },
+    "113": {
+      "sections": [
+        "access"
+      ],
+      "versions": {
+        "4": "f641f42f2ad5336bc37ec3d0b279ecc874cc838aad041ae8d0c87453ea2d4954"
+      }
+    },
+    "116": {
+      "sections": [
+        "access",
+        "cases"
+      ],
+      "versions": {
+        "4": "3c72edbbc3492178520f02e90af18dd654258156cb4d145af36671235ac368ca"
+      }
+    },
+    "274": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "4": "ddde243718492b5f24e69d8f93e54babb8edae3019daf9dd7a4fcbefa63e36d8"
+      }
+    },
+    "275": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "4": "80432039cc143b8b84fe48416cf06aeb755757159b0af0922637c46bd8e01119"
+      }
+    },
+    "276": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "4": "90891caba943a694ff4ff52c8b38168985df52a769afe6fdb6b3393058e26a49"
+      }
+    },
+    "277": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "4": "6adcfc4bf6afc161771e7c59cd11cd1639ed5cd34e1343582d9a9c88b6187b60"
+      }
+    },
+    "278": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "4": "5d8f324c01aa43a7417a5f0892dd8097d76644b7234687117d6b46243b86d097"
+      }
+    },
+    "279": {
+      "sections": [
+        "capture",
+        "correction"
+      ],
+      "versions": {
+        "4": "fc3081d43cda93af92cd01bbaee71c7b4eea38f6c1f60d0ae45001c1cd1127e0"
+      }
+    },
+    "280": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "4": "81d336184d2273f767520bd81372a17018b8001e58a062e4f5896a50ead50566"
+      }
+    },
+    "281": {
+      "sections": [
+        "capture",
+        "correction"
+      ],
+      "versions": {
+        "4": "510a575af72b2b423c0cb67bf01aeb84a64b4f333f612c615a586634e2003d5f"
+      }
+    },
+    "282": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "4": "e54e2092d11a069b18a9f0a370bf75e1b9e839835f847329aaf4b13c62ca2ba5"
+      }
+    },
+    "283": {
+      "sections": [
+        "duplicates"
+      ],
+      "versions": {
+        "4": "bc96d9da47e9e46923b5493a493ad677a43c6c5921a8d70fb068d5696596c3de"
+      }
+    },
+    "284": {
+      "sections": [
+        "duplicates"
+      ],
+      "versions": {
+        "4": "c363339572edc35bfdeccb40deed07f29888c4872ff0e96a24984d31e782be1a"
+      }
+    },
+    "285": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "4": "004b29cb594f672b3043cec5885df45228368616a6281e6b29c32b2d403bcddd"
+      }
+    },
+    "286": {
+      "sections": [
+        "capture",
+        "correction"
+      ],
+      "versions": {
+        "4": "abe2a87fa7a714f7fa69dd26581de256b973d3102cde2491eae2faa4a58b142c"
+      }
+    },
+    "287": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "4": "12565c816472dddbb7d1dc44c896e71d97217428b69b995b559a5f45e8785269"
+      }
+    },
+    "288": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "4": "30db63e505f1fe216b8da543c3be2cfe05fad27e1e5f9432ad4cac5a29d204af"
+      }
+    },
+    "289": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "4": "c5b4cbe1637f63a43781326201c0765dd0d4cde32805c3ce433c84bf4471640a"
+      }
+    },
+    "290": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "4": "4eeea565f58a1d81772627b4b82da129af83ff7fc19f510f678a278db425484f"
+      }
+    },
+    "291": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "4": "aa3366060f8f031216e6eab6448b28e7f30708b114b2201d10bcceb2a6abdb00"
+      }
+    },
+    "292": {
+      "sections": [
+        "capture",
+        "correction"
+      ],
+      "versions": {
+        "4": "854f38ae134df1eab73bb0e9cf23acfc10aa4de9c9fe3aa03ec139271b010e71"
+      }
+    },
+    "293": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "4": "c50a83b01ab0fa6e597bddd02a0ead09ed35333c161f48b7145672eca6e1cb05"
+      }
+    },
+    "294": {
+      "sections": [
+        "capture",
+        "correction"
+      ],
+      "versions": {
+        "4": "2e5e5b92e21d14528eccdf2bfe9a92a44bbfb4d35942808cc787713e5448ca55"
+      }
+    },
+    "295": {
+      "sections": [
+        "reference"
+      ],
+      "versions": {
+        "4": "8571dd935582019afc266167f1979bb2be108cb04457129e410b1a14a914ef90"
+      }
+    },
+    "313": {
+      "sections": [
+        "payment",
+        "reconcile"
+      ],
+      "versions": {
+        "3": "31fd4f4ba6a581be6b85995b123525dec493805e5e451f4aba6660ae9b73ccc6"
+      }
+    },
+    "314": {
+      "sections": [
+        "payment",
+        "reconcile"
+      ],
+      "versions": {
+        "3": "7413f39e04ce1d3adf2ea483c81a2db5bb39525bce33c0f33871c147c8b2dd49"
+      }
+    },
+    "315": {
+      "sections": [
+        "payment",
+        "reconcile"
+      ],
+      "versions": {
+        "3": "9f3302c1db8f325e2fcce027bf4b9146a9ffc62199a2f033c8270e745fe6c847"
+      }
+    }
+  }
+}
